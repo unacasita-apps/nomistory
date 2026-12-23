@@ -1,0 +1,5405 @@
+{
+  "schemaVersion": 1,
+  "genre": "sake",
+  "note": "自前上乗せ辞書。さけのわブランドIDに、読み・別名・商品名を出典付きで足す。事実の名称のみ、説明文・画像は入れない。",
+  "entries": [
+    {
+      "brandId": "sake:109",
+      "brandName": "新政",
+      "brewery": "新政酒造",
+      "readingKana": "アラマサ",
+      "aliases": [
+        "Aramasa"
+      ],
+      "products": [
+        {
+          "name": "No.6",
+          "readingKana": "ナンバーシックス"
+        },
+        {
+          "name": "亜麻猫",
+          "readingKana": "アマネコ"
+        },
+        {
+          "name": "陽乃鳥",
+          "readingKana": "ヒノトリ"
+        }
+      ],
+      "source": "https://visitor.goodmenu.io/ja/m/menu_ign2t3g782eyhj-akari",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:144",
+      "brandName": "十四代",
+      "brewery": "高木酒造",
+      "readingKana": "ジュウヨンダイ",
+      "aliases": [
+        "Juyondai"
+      ],
+      "products": [
+        {
+          "name": "本丸",
+          "readingKana": "ホンマル"
+        },
+        {
+          "name": "龍月",
+          "readingKana": "リュウゲツ"
+        },
+        {
+          "name": "双虹",
+          "readingKana": "ソウコウ"
+        }
+      ],
+      "source": "https://gourmet-note.jp/posts/3647?amp=1",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1121",
+      "brandName": "仙禽",
+      "brewery": "せんきん",
+      "readingKana": "センキン",
+      "aliases": [
+        "Senkin"
+      ],
+      "products": [
+        {
+          "name": "モダン仙禽",
+          "readingKana": "モダンセンキン"
+        },
+        {
+          "name": "クラシック仙禽",
+          "readingKana": "クラシックセンキン"
+        },
+        {
+          "name": "雪だるま",
+          "readingKana": "ユキダルマ"
+        }
+      ],
+      "source": "https://jsake.jp/items/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:660",
+      "brandName": "而今",
+      "brewery": "木屋正酒造",
+      "readingKana": "ジコン",
+      "aliases": [
+        "Jikon"
+      ],
+      "products": [
+        {
+          "name": "千本錦",
+          "readingKana": "センボンニシキ"
+        },
+        {
+          "name": "朝日",
+          "readingKana": "アサヒ"
+        },
+        {
+          "name": "酒未来",
+          "readingKana": "サケミライ"
+        }
+      ],
+      "source": "https://banshaku-zukan.com/2026/12/20/jikon-tokubetsu-junmai/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:19",
+      "brandName": "田酒",
+      "brewery": "西田酒造店",
+      "readingKana": "デンシュ",
+      "aliases": [
+        "Denshu"
+      ],
+      "products": [
+        {
+          "name": "百四拾",
+          "readingKana": "ヒャクヨンジュウ"
+        },
+        {
+          "name": "古城錦",
+          "readingKana": "コジョウニシキ"
+        }
+      ],
+      "source": "https://item.rakuten.co.jp/hakataimoto/c/0000000125/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:792",
+      "brandName": "風の森",
+      "brewery": "油長酒造",
+      "readingKana": "カゼノモリ",
+      "aliases": [
+        "Kaze no Mori"
+      ],
+      "products": [
+        {
+          "name": "ALPHA",
+          "readingKana": "アルファ"
+        },
+        {
+          "name": "秋津穂",
+          "readingKana": "アキツホ"
+        },
+        {
+          "name": "露葉風",
+          "readingKana": "ツユハカゼ"
+        }
+      ],
+      "source": "https://www.shiawasewine-c.com/apps/note/47113",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1033",
+      "brandName": "作",
+      "brewery": "清水清三郎商店",
+      "readingKana": "ザク",
+      "aliases": [
+        "Zaku"
+      ],
+      "products": [
+        {
+          "name": "雅乃智",
+          "readingKana": "ミヤビノトモ"
+        },
+        {
+          "name": "恵乃智",
+          "readingKana": "メグミノトモ"
+        },
+        {
+          "name": "玄乃智",
+          "readingKana": "ゲンノトモ"
+        }
+      ],
+      "source": "https://sipory.jp/blog/zaku-guide",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2602",
+      "brandName": "AKABU",
+      "brewery": "赤武酒造",
+      "readingKana": "アカブ",
+      "aliases": [
+        "赤武"
+      ],
+      "products": [
+        {
+          "name": "SNOW EXTRA",
+          "readingKana": "スノーエクストラ"
+        },
+        {
+          "name": "SEA",
+          "readingKana": "シー"
+        },
+        {
+          "name": "AIR",
+          "readingKana": "エアー"
+        }
+      ],
+      "source": "https://sakelapis.com/b/100012",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:258",
+      "brandName": "鳳凰美田",
+      "brewery": "小林酒造",
+      "readingKana": "ホウオウビデン",
+      "aliases": [
+        "Hououbiden"
+      ],
+      "products": [
+        {
+          "name": "碧判",
+          "readingKana": "アオバン"
+        },
+        {
+          "name": "赤判",
+          "readingKana": "アカバン"
+        },
+        {
+          "name": "Black Phoenix",
+          "readingKana": "ブラックフェニックス"
+        }
+      ],
+      "source": "https://ikedasaketen.com/shop/1555031229.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1616",
+      "brandName": "冩楽",
+      "brewery": "宮泉銘醸",
+      "readingKana": "シャラク",
+      "aliases": [
+        "Sharaku",
+        "写楽"
+      ],
+      "products": [
+        {
+          "name": "純愛仕込",
+          "readingKana": ""
+        },
+        {
+          "name": "なごしざけ",
+          "readingKana": "ナゴシザケ"
+        },
+        {
+          "name": "播州愛山",
+          "readingKana": "バンシュウアイザン"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/372/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:975",
+      "brandName": "鍋島",
+      "brewery": "富久千代酒造",
+      "readingKana": "ナベシマ",
+      "aliases": [
+        "Nabeshima"
+      ],
+      "products": [
+        {
+          "name": "New Moon",
+          "readingKana": "ニュームーン"
+        },
+        {
+          "name": "Blossoms Moon",
+          "readingKana": "ブロッサムズムーン"
+        },
+        {
+          "name": "Harvest Moon",
+          "readingKana": "ハーベストムーン"
+        }
+      ],
+      "source": "https://nihonsyu-master.blog.jp/archives/46768781.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:819",
+      "brandName": "紀土",
+      "brewery": "平和酒造",
+      "readingKana": "キッド",
+      "aliases": [
+        "KID"
+      ],
+      "products": [
+        {
+          "name": "無量山",
+          "readingKana": "ムリョウザン"
+        }
+      ],
+      "source": "https://jp.sake-times.com/special/news/sake_iwc2025-medal",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:887",
+      "brandName": "獺祭",
+      "brewery": "獺祭",
+      "readingKana": "ダッサイ",
+      "aliases": [
+        "Dassai"
+      ],
+      "products": [
+        {
+          "name": "磨き二割三分",
+          "readingKana": "ミガキニワリサンブ"
+        },
+        {
+          "name": "磨き三割九分",
+          "readingKana": "ミガキサンワリキュウブ"
+        },
+        {
+          "name": "45",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://thetv.jp/release/96299/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1179",
+      "brandName": "花陽浴",
+      "brewery": "南陽醸造",
+      "readingKana": "ハナアビ",
+      "aliases": [
+        "Hanaabi"
+      ],
+      "products": [
+        {
+          "name": "美山錦",
+          "readingKana": "ミヤマニシキ"
+        },
+        {
+          "name": "八反錦",
+          "readingKana": "ハッタンニシキ"
+        },
+        {
+          "name": "山田錦",
+          "readingKana": "ヤマダニシキ"
+        }
+      ],
+      "source": "https://www.kyoto-satoshi.com/sake",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:522",
+      "brandName": "黒龍",
+      "brewery": "黒龍酒造",
+      "readingKana": "コクリュウ",
+      "aliases": [
+        "Kokuryu"
+      ],
+      "products": [
+        {
+          "name": "石田屋",
+          "readingKana": "イシダヤ"
+        },
+        {
+          "name": "二左衛門",
+          "readingKana": "ニザエモン"
+        },
+        {
+          "name": "しずく",
+          "readingKana": "シズク"
+        }
+      ],
+      "source": "https://allabout.co.jp/gm/gc/225119/2/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:626",
+      "brandName": "醸し人九平次",
+      "brewery": "萬乗醸造",
+      "readingKana": "カモシビトクヘイジ",
+      "aliases": [
+        "Kuheiji"
+      ],
+      "products": [
+        {
+          "name": "別誂",
+          "readingKana": "ベツアツラエ"
+        },
+        {
+          "name": "彼の地",
+          "readingKana": "カノチ"
+        },
+        {
+          "name": "EAU DU DESIR",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://inuisaketen.co.jp/catalog/nihonshu.pdf",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:202",
+      "brandName": "飛露喜",
+      "brewery": "廣木酒造本店",
+      "readingKana": "ヒロキ",
+      "aliases": [
+        "Hiroki"
+      ],
+      "products": [
+        {
+          "name": "黒ラベル",
+          "readingKana": "クロラベル"
+        },
+        {
+          "name": "かすみざけ",
+          "readingKana": "カスミザケ"
+        }
+      ],
+      "source": "https://www.kyoto-satoshi.com/sake",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3722",
+      "brandName": "信州亀齢",
+      "brewery": "岡崎酒造",
+      "readingKana": "シンシュウキレイ",
+      "aliases": [
+        "Shinshu Kirei"
+      ],
+      "products": [
+        {
+          "name": "ひとごこち",
+          "readingKana": "ヒトゴコチ"
+        },
+        {
+          "name": "ヘキサゴン",
+          "readingKana": "ヘキサゴン"
+        },
+        {
+          "name": "プレミアムゴールド",
+          "readingKana": "プレミアムゴールド"
+        }
+      ],
+      "source": "https://sakelapis.com/b/101564",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:884",
+      "brandName": "東洋美人",
+      "brewery": "澄川酒造場",
+      "readingKana": "トウヨウビジン",
+      "aliases": [
+        "Toyo Bijin"
+      ],
+      "products": [
+        {
+          "name": "壱番纏",
+          "readingKana": "イチバンマトイ"
+        },
+        {
+          "name": "醇道一途",
+          "readingKana": "ジュンドウイチズ"
+        },
+        {
+          "name": "地帆紅",
+          "readingKana": "ジパング"
+        }
+      ],
+      "source": "https://allabout.co.jp/gm/gc/225119/2/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:73",
+      "brandName": "雪の茅舎",
+      "brewery": "齋彌酒造店",
+      "readingKana": "ユキノボウシャ",
+      "aliases": [
+        "Yuki no Bosha"
+      ],
+      "products": [
+        {
+          "name": "美酒の設計",
+          "readingKana": "ビシュノセッケイ"
+        },
+        {
+          "name": "秘伝山廃",
+          "readingKana": "ヒデンヤマハイ"
+        },
+        {
+          "name": "製造番号酒",
+          "readingKana": "セイゾウバンゴウシュ"
+        }
+      ],
+      "source": "https://jsake.jp/items/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1217",
+      "brandName": "栄光冨士",
+      "brewery": "冨士酒造",
+      "readingKana": "エイコウフジ",
+      "aliases": [
+        "Eiko Fuji",
+        "榮光冨士"
+      ],
+      "products": [
+        {
+          "name": "森のくまさん",
+          "readingKana": "モリノクマサン"
+        },
+        {
+          "name": "闇鳴秋水",
+          "readingKana": "ヤミナルシュウスイ"
+        },
+        {
+          "name": "ALCHEMIST",
+          "readingKana": "アルケミスト"
+        }
+      ],
+      "source": "https://www.kigawaya.com/sake/eikou/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:19567",
+      "brandName": "光栄菊",
+      "brewery": "光栄菊酒造",
+      "readingKana": "コウエイギク",
+      "aliases": [
+        "Koueigiku"
+      ],
+      "products": [
+        {
+          "name": "Hello! KOUEIGIKU",
+          "readingKana": "ハローコウエイギク"
+        },
+        {
+          "name": "月影",
+          "readingKana": "ツキカゲ"
+        },
+        {
+          "name": "黄昏Orange",
+          "readingKana": "タソガレオレンジ"
+        }
+      ],
+      "source": "https://www.shiawasewine-c.com/apps/note/51201",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1349",
+      "brandName": "総乃寒菊",
+      "brewery": "寒菊銘醸",
+      "readingKana": "フサノカンキク",
+      "aliases": [
+        "Fusa no Kankiku"
+      ],
+      "products": [
+        {
+          "name": "Identity",
+          "readingKana": "アイデンティティ"
+        },
+        {
+          "name": "Adapt",
+          "readingKana": "アダプト"
+        },
+        {
+          "name": "Blue Sapphire",
+          "readingKana": "ブルーサファイア"
+        }
+      ],
+      "source": "https://www.syusendo-horiichi.co.jp/SHOP/17923.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:12",
+      "brandName": "陸奥八仙",
+      "brewery": "八戸酒造",
+      "readingKana": "ムツハッセン",
+      "aliases": [
+        "Mutsu Hassen"
+      ],
+      "products": [
+        {
+          "name": "ISARIBI",
+          "readingKana": "イサリビ"
+        },
+        {
+          "name": "V1116",
+          "readingKana": ""
+        },
+        {
+          "name": "ピンクラベル",
+          "readingKana": "ピンクラベル"
+        }
+      ],
+      "source": "https://nippon-osake.com/mutsu-hassen/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:10872",
+      "brandName": "楽器正宗",
+      "brewery": "大木代吉本店",
+      "readingKana": "ガッキマサムネ",
+      "aliases": [
+        "Gakki Masamune"
+      ],
+      "products": [
+        {
+          "name": "別撰",
+          "readingKana": "ベッセン"
+        },
+        {
+          "name": "純醸",
+          "readingKana": "ジュンジョウ"
+        }
+      ],
+      "source": "https://www.hotpepper.jp/strJ003984857/drink/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3242",
+      "brandName": "みむろ杉",
+      "brewery": "今西酒造",
+      "readingKana": "ミムロスギ",
+      "aliases": [
+        "Mimuro Sugi"
+      ],
+      "products": [
+        {
+          "name": "Dio Abita",
+          "readingKana": ""
+        },
+        {
+          "name": "ろまん",
+          "readingKana": "ロマン"
+        },
+        {
+          "name": "木桶菩提酛",
+          "readingKana": "キオケボダイモト"
+        }
+      ],
+      "source": "https://www.shiawasewine-c.com/apps/note/47113",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:45799",
+      "brandName": "産土",
+      "brewery": "花の香酒造",
+      "readingKana": "ウブスナ",
+      "aliases": [
+        "Ubusuna"
+      ],
+      "products": [
+        {
+          "name": "穂増",
+          "readingKana": "ホマセ"
+        },
+        {
+          "name": "香子",
+          "readingKana": "カバシコ"
+        },
+        {
+          "name": "山田錦",
+          "readingKana": "ヤマダニシキ"
+        }
+      ],
+      "source": "https://www.ana.co.jp/int/inflight/guide/pdf/202603/sfo_nrt_nh007_f_202603_d.pdf",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1481",
+      "brandName": "花邑",
+      "brewery": "両関酒造",
+      "readingKana": "ハナムラ",
+      "aliases": [
+        "Hanamura"
+      ],
+      "products": [
+        {
+          "name": "陸羽田",
+          "readingKana": "リクウデン"
+        },
+        {
+          "name": "酒未来",
+          "readingKana": "サケミライ"
+        },
+        {
+          "name": "美郷錦",
+          "readingKana": "ミサトニシキ"
+        }
+      ],
+      "source": "https://azumarikishi.co.jp/media/hanamura",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:156",
+      "brandName": "くどき上手",
+      "brewery": "亀の井酒造",
+      "readingKana": "クドキジョウズ",
+      "aliases": [
+        "Kudoki Jozu"
+      ],
+      "products": [
+        {
+          "name": "ばくれん",
+          "readingKana": "バクレン"
+        },
+        {
+          "name": "Jr.",
+          "readingKana": "ジュニア"
+        },
+        {
+          "name": "禁じ手",
+          "readingKana": "キンジテ"
+        }
+      ],
+      "source": "https://nihonsyu-master.blog.jp/archives/47644893.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:454",
+      "brandName": "羽根屋",
+      "brewery": "富美菊酒造",
+      "readingKana": "ハネヤ",
+      "aliases": [
+        "Haneya"
+      ],
+      "products": [
+        {
+          "name": "煌火",
+          "readingKana": "キラビ"
+        },
+        {
+          "name": "翼",
+          "readingKana": "ツバサ"
+        }
+      ],
+      "source": "https://sake-guide.com/brands/haneya",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:58",
+      "brandName": "伯楽星",
+      "brewery": "新澤醸造店",
+      "readingKana": "ハクラクセイ",
+      "aliases": [
+        "Hakurakusei"
+      ],
+      "products": [
+        {
+          "name": "残響",
+          "readingKana": "ザンキョウ"
+        },
+        {
+          "name": "零響",
+          "readingKana": ""
+        },
+        {
+          "name": "道場六三郎",
+          "readingKana": "ドウジョウロクサブロウ"
+        }
+      ],
+      "source": "https://jp.sake-times.com/special/news/sake_iwc2025-medal",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:933",
+      "brandName": "酔鯨",
+      "brewery": "酔鯨酒造",
+      "readingKana": "スイゲイ",
+      "aliases": [
+        "Suigei"
+      ],
+      "products": [
+        {
+          "name": "象",
+          "readingKana": "ショウ"
+        },
+        {
+          "name": "寅",
+          "readingKana": "トラ"
+        },
+        {
+          "name": "高育54号",
+          "readingKana": "コウイクゴジュウヨンゴウ"
+        }
+      ],
+      "source": "https://furusato.jreast.co.jp/furusato/products/detail/C960/C960-6929966",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:30227",
+      "brandName": "天美",
+      "brewery": "長州酒造",
+      "readingKana": "テンビ",
+      "aliases": [
+        "Tenbi"
+      ],
+      "products": [
+        {
+          "name": "白天",
+          "readingKana": "ハクテン"
+        },
+        {
+          "name": "黒天",
+          "readingKana": "コクテン"
+        },
+        {
+          "name": "辛天",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://inuisaketen.co.jp/catalog/nihonshulist.pdf",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1754",
+      "brandName": "たかちよ",
+      "brewery": "高千代酒造",
+      "readingKana": "タカチヨ",
+      "aliases": [
+        "Takachiyo",
+        "高千代"
+      ],
+      "products": [
+        {
+          "name": "59Takachiyo",
+          "readingKana": "ゴクタカチヨ"
+        }
+      ],
+      "source": "https://corne-sake.hatenablog.com/archive/2022/02",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:932",
+      "brandName": "亀泉",
+      "brewery": "亀泉酒造",
+      "readingKana": "カメイズミ",
+      "aliases": [
+        "Kameizumi"
+      ],
+      "products": [
+        {
+          "name": "CEL-24",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://ranking.net/rankings/best-sake/dc9fca2c",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3235",
+      "brandName": "あべ",
+      "brewery": "阿部酒造",
+      "readingKana": "アベ",
+      "aliases": [
+        "Abe"
+      ],
+      "products": [
+        {
+          "name": "ブラック",
+          "readingKana": "ブラック"
+        },
+        {
+          "name": "イエロー",
+          "readingKana": "イエロー"
+        },
+        {
+          "name": "ブルー",
+          "readingKana": "ブルー"
+        }
+      ],
+      "source": "https://sakaguramiyamoto.site/ja/abe-jp/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3581",
+      "brandName": "Ohmine",
+      "brewery": "大嶺酒造",
+      "readingKana": "オオミネ",
+      "aliases": [
+        "大嶺"
+      ],
+      "products": [
+        {
+          "name": "3粒",
+          "readingKana": "サンツブ"
+        },
+        {
+          "name": "2粒",
+          "readingKana": "フタツブ"
+        },
+        {
+          "name": "1粒",
+          "readingKana": "ヒトツブ"
+        }
+      ],
+      "source": "https://ranking.net/rankings/best-sake/dc9fca2c",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:287",
+      "brandName": "尾瀬の雪どけ",
+      "brewery": "龍神酒造",
+      "readingKana": "オゼノユキドケ",
+      "aliases": [
+        "Oze no Yukidoke",
+        "オゼユキ"
+      ],
+      "products": [
+        {
+          "name": "桃色にごり",
+          "readingKana": "モモイロニゴリ"
+        },
+        {
+          "name": "魚旨い",
+          "readingKana": "サカナウマイ"
+        },
+        {
+          "name": "おぜゆきだるま",
+          "readingKana": "オゼユキダルマ"
+        }
+      ],
+      "source": "https://isobe-sake.com/collections/ryujinshuzo",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:871",
+      "brandName": "雨後の月",
+      "brewery": "相原酒造",
+      "readingKana": "ウゴノツキ",
+      "aliases": [
+        "Ugo no Tsuki"
+      ],
+      "products": [
+        {
+          "name": "十三夜",
+          "readingKana": "ジュウサンヤ"
+        },
+        {
+          "name": "月光",
+          "readingKana": "ゲッコウ"
+        },
+        {
+          "name": "BLACK MOON",
+          "readingKana": "ブラックムーン"
+        }
+      ],
+      "source": "https://sakelapis.com/b/100396",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1070",
+      "brandName": "豊盃",
+      "brewery": "三浦酒造",
+      "readingKana": "ホウハイ",
+      "aliases": [
+        "Houhai"
+      ],
+      "products": [
+        {
+          "name": "レインボー",
+          "readingKana": "レインボー"
+        },
+        {
+          "name": "月秋",
+          "readingKana": ""
+        },
+        {
+          "name": "ん",
+          "readingKana": "ン"
+        }
+      ],
+      "source": "https://hirosaki-susume.com/houhai/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3534",
+      "brandName": "加茂錦",
+      "brewery": "加茂錦酒造",
+      "readingKana": "カモニシキ",
+      "aliases": [
+        "Kamonishiki"
+      ],
+      "products": [
+        {
+          "name": "荷札酒",
+          "readingKana": "ニフダザケ"
+        },
+        {
+          "name": "黄水仙",
+          "readingKana": "キスイセン"
+        },
+        {
+          "name": "紅桔梗",
+          "readingKana": "ベニキキョウ"
+        }
+      ],
+      "source": "https://www.syusendo-horiichi.co.jp/SHOP/12557.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:607",
+      "brandName": "磯自慢",
+      "brewery": "磯自慢酒造",
+      "readingKana": "イソジマン",
+      "aliases": [
+        "Isojiman"
+      ],
+      "products": [
+        {
+          "name": "水響華",
+          "readingKana": ""
+        },
+        {
+          "name": "一滴入魂",
+          "readingKana": "イッテキニュウコン"
+        },
+        {
+          "name": "Nobilmente",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://www.isojiman-sake.jp/product.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:380",
+      "brandName": "八海山",
+      "brewery": "八海醸造",
+      "readingKana": "ハッカイサン",
+      "aliases": [
+        "Hakkaisan"
+      ],
+      "products": [
+        {
+          "name": "金剛心",
+          "readingKana": "コンゴウシン"
+        },
+        {
+          "name": "雪室貯蔵三年",
+          "readingKana": "ユキムロチョゾウサンネン"
+        },
+        {
+          "name": "浩和蔵仕込",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://kiki-sake.com/brand/hakkaisan/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1100",
+      "brandName": "山本",
+      "brewery": "山本酒造店",
+      "readingKana": "ヤマモト",
+      "aliases": [
+        "Yamamoto"
+      ],
+      "products": [
+        {
+          "name": "ピュアブラック",
+          "readingKana": "ピュアブラック"
+        },
+        {
+          "name": "ミッドナイトブルー",
+          "readingKana": "ミッドナイトブルー"
+        },
+        {
+          "name": "ストロベリーレッド",
+          "readingKana": "ストロベリーレッド"
+        }
+      ],
+      "source": "https://item.rakuten.co.jp/jizake-watanabe/c/0000000339/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:551",
+      "brandName": "真澄",
+      "brewery": "宮坂醸造",
+      "readingKana": "マスミ",
+      "aliases": [
+        "Masumi",
+        "MASUMI"
+      ],
+      "products": [
+        {
+          "name": "夢殿",
+          "readingKana": "ユメドノ"
+        },
+        {
+          "name": "七號",
+          "readingKana": "ナナゴウ"
+        },
+        {
+          "name": "茅色",
+          "readingKana": "カヤ"
+        }
+      ],
+      "source": "https://sipory.jp/blog/masumi-guide",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:881",
+      "brandName": "雁木",
+      "brewery": "八百新酒造",
+      "readingKana": "ガンギ",
+      "aliases": [
+        "Gangi"
+      ],
+      "products": [
+        {
+          "name": "みずのわ",
+          "readingKana": "ミズノワ"
+        },
+        {
+          "name": "ゆうなぎ",
+          "readingKana": "ユウナギ"
+        },
+        {
+          "name": "鶺鴒",
+          "readingKana": "セキレイ"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/1825/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1136",
+      "brandName": "甲子",
+      "brewery": "飯沼本家",
+      "readingKana": "キノエネ",
+      "aliases": [
+        "Kinoene",
+        "甲子正宗"
+      ],
+      "products": [
+        {
+          "name": "夜光",
+          "readingKana": "ヤコウ"
+        }
+      ],
+      "source": "https://www.syusendo-horiichi.co.jp/SHOP/20970.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1469",
+      "brandName": "廣戸川",
+      "brewery": "松崎酒造店",
+      "readingKana": "ヒロトガワ",
+      "aliases": [
+        "Hirotogawa"
+      ],
+      "products": [
+        {
+          "name": "雄町",
+          "readingKana": "オマチ"
+        }
+      ],
+      "source": "https://thetv.jp/release/96299/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1026",
+      "brandName": "ロ万",
+      "brewery": "花泉酒造",
+      "readingKana": "ロマン",
+      "aliases": [
+        "Roman"
+      ],
+      "products": [
+        {
+          "name": "一ロ万",
+          "readingKana": "ヒトロマン"
+        },
+        {
+          "name": "十ロ万",
+          "readingKana": "トロマン"
+        },
+        {
+          "name": "皐ロ万",
+          "readingKana": "サツキロマン"
+        }
+      ],
+      "source": "https://nippon-osake.com/roman/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:135",
+      "brandName": "出羽桜",
+      "brewery": "出羽桜酒造",
+      "readingKana": "デワザクラ",
+      "aliases": [
+        "Dewazakura"
+      ],
+      "products": [
+        {
+          "name": "桜花吟醸",
+          "readingKana": "オウカギンジョウ"
+        },
+        {
+          "name": "雪漫々",
+          "readingKana": "ユキマンマン"
+        },
+        {
+          "name": "一耕",
+          "readingKana": "イッコウ"
+        }
+      ],
+      "source": "https://item.rakuten.co.jp/jizake-watanabe/c/0000000339/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:4195",
+      "brandName": "二兎",
+      "brewery": "丸石醸造",
+      "readingKana": "ニト",
+      "aliases": [
+        "NITO"
+      ],
+      "products": [
+        {
+          "name": "雄町四十八",
+          "readingKana": "オマチヨンジュウハチ"
+        },
+        {
+          "name": "山田錦五十五",
+          "readingKana": "ヤマダニシキゴジュウゴ"
+        },
+        {
+          "name": "萬歳七十",
+          "readingKana": "バンザイナナジュウ"
+        }
+      ],
+      "source": "丸石醸造公式サイト PRODUCT | NITO https://014.co.jp/en/product/nito/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:535",
+      "brandName": "七賢",
+      "brewery": "山梨銘醸",
+      "readingKana": "シチケン",
+      "aliases": [
+        "SHICHIKEN"
+      ],
+      "products": [
+        {
+          "name": "天鵞絨",
+          "readingKana": "ビロード"
+        },
+        {
+          "name": "風凛美山",
+          "readingKana": "フウリンビザン"
+        }
+      ],
+      "source": "Sakezy味わい検索ページ（七賢 しちけん表記）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:431",
+      "brandName": "久保田",
+      "brewery": "朝日酒造",
+      "readingKana": "クボタ",
+      "aliases": [
+        "KUBOTA"
+      ],
+      "products": [
+        {
+          "name": "萬寿",
+          "readingKana": "マンジュ"
+        },
+        {
+          "name": "千寿",
+          "readingKana": "センジュ"
+        },
+        {
+          "name": "百寿",
+          "readingKana": "ヒャクジュ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:410",
+      "brandName": "〆張鶴",
+      "brewery": "宮尾酒造",
+      "readingKana": "シメハリツル",
+      "aliases": [
+        "SHIMEHARITSURU"
+      ],
+      "products": [
+        {
+          "name": "純",
+          "readingKana": "ジュン"
+        },
+        {
+          "name": "月",
+          "readingKana": "ゲツ"
+        },
+        {
+          "name": "雪",
+          "readingKana": "ユキ"
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1253",
+      "brandName": "田中六五",
+      "brewery": "白糸酒造",
+      "readingKana": "タナカロクジュウゴ",
+      "aliases": [
+        "TANAKA 65"
+      ],
+      "products": [
+        {
+          "name": "糸島産山田錦",
+          "readingKana": "イトシマサンヤマダニシキ"
+        },
+        {
+          "name": "6513",
+          "readingKana": ""
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:470",
+      "brandName": "手取川",
+      "brewery": "吉田酒造店",
+      "readingKana": "テドリガワ",
+      "aliases": [
+        "TEDORIGAWA"
+      ],
+      "products": [
+        {
+          "name": "シャキッと辛口",
+          "readingKana": "シャキットカラクチ"
+        },
+        {
+          "name": "名流",
+          "readingKana": "メイリュウ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:704",
+      "brandName": "澤屋まつもと",
+      "brewery": "松本酒造",
+      "readingKana": "サワヤマツモト",
+      "aliases": [
+        "SAWAYA MATSUMOTO"
+      ],
+      "products": [
+        {
+          "name": "守破離",
+          "readingKana": "シュハリ"
+        },
+        {
+          "name": "Ultra",
+          "readingKana": "ウルトラ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1041",
+      "brandName": "菊姫",
+      "brewery": "菊姫",
+      "readingKana": "キクヒメ",
+      "aliases": [
+        "KIKUHIME"
+      ],
+      "products": [
+        {
+          "name": "鶴乃里",
+          "readingKana": "ツルノサト"
+        },
+        {
+          "name": "菊理媛",
+          "readingKana": "ククリヒメ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:555",
+      "brandName": "大信州",
+      "brewery": "大信州酒造",
+      "readingKana": "ダイシンシュウ",
+      "aliases": [
+        "DAISHINSHU"
+      ],
+      "products": [
+        {
+          "name": "手いっぱい",
+          "readingKana": "テイッパイ"
+        },
+        {
+          "name": "掬水",
+          "readingKana": "キクスイ"
+        },
+        {
+          "name": "香月",
+          "readingKana": "カゲツ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:34324",
+      "brandName": "雅楽代",
+      "brewery": "天領盃酒造",
+      "readingKana": "ウタシロ",
+      "aliases": [
+        "UTASHIRO"
+      ],
+      "products": [
+        {
+          "name": "日和",
+          "readingKana": "ヒヨリ"
+        },
+        {
+          "name": "雪下",
+          "readingKana": "ユキワタリ"
+        },
+        {
+          "name": "花明かり",
+          "readingKana": "ハナアカリ"
+        }
+      ],
+      "source": "天領盃酒造公式サイト 雅楽代シリーズ https://tenryohai.co.jp/pages/utashiro-series",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:344",
+      "brandName": "鶴齢",
+      "brewery": "青木酒造",
+      "readingKana": "カクレイ",
+      "aliases": [
+        "KAKUREI"
+      ],
+      "products": [
+        {
+          "name": "牧之",
+          "readingKana": "ボクシ"
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1709",
+      "brandName": "勝駒",
+      "brewery": "清都酒造場",
+      "readingKana": "カチコマ",
+      "aliases": [
+        "KACHIKOMA"
+      ],
+      "products": [],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:120",
+      "brandName": "楯野川",
+      "brewery": "楯の川酒造",
+      "readingKana": "タテノカワ",
+      "aliases": [
+        "TATENOKAWA",
+        "楯の川"
+      ],
+      "products": [
+        {
+          "name": "清流",
+          "readingKana": "セイリュウ"
+        },
+        {
+          "name": "光明",
+          "readingKana": "コウミョウ"
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:114",
+      "brandName": "一白水成",
+      "brewery": "福禄寿酒造",
+      "readingKana": "イッパクスイセイ",
+      "aliases": [
+        "IPPAKUSUISEI"
+      ],
+      "products": [
+        {
+          "name": "Sunday Back Nine",
+          "readingKana": "サンデーバックナイン"
+        }
+      ],
+      "source": "BAR信天翁 日本酒辞典 https://ahoudori.cool.coocan.jp/dic/%E8%BE%9E%E5%85%B8-%E6%97%A5%E6%9C%AC%E9%85%92.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:42112",
+      "brandName": "よこやま",
+      "brewery": "重家酒造",
+      "readingKana": "ヨコヤマ",
+      "aliases": [
+        "YOKOYAMA"
+      ],
+      "products": [
+        {
+          "name": "SILVER 7",
+          "readingKana": "シルバーセブン"
+        },
+        {
+          "name": "SILVER 1814",
+          "readingKana": "シルバーイチハチイチヨン"
+        },
+        {
+          "name": "GOLD",
+          "readingKana": "ゴールド"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:51",
+      "brandName": "日高見",
+      "brewery": "平孝酒造",
+      "readingKana": "ヒタカミ",
+      "aliases": [
+        "HITAKAMI"
+      ],
+      "products": [
+        {
+          "name": "弥助",
+          "readingKana": "ヤスケ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1948",
+      "brandName": "梵",
+      "brewery": "加藤吉平商店",
+      "readingKana": "ボン",
+      "aliases": [
+        "BORN"
+      ],
+      "products": [
+        {
+          "name": "超吟",
+          "readingKana": "チョウギン"
+        },
+        {
+          "name": "ときしらず",
+          "readingKana": "トキシラズ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3311",
+      "brandName": "宮寒梅",
+      "brewery": "寒梅酒造",
+      "readingKana": "ミヤカンバイ",
+      "aliases": [
+        "MIYAKANBAI"
+      ],
+      "products": [
+        {
+          "name": "Mr.Summer Time",
+          "readingKana": "ミスターサマータイム"
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:696",
+      "brandName": "玉川",
+      "brewery": "木下酒造",
+      "readingKana": "タマガワ",
+      "aliases": [
+        "TAMAGAWA"
+      ],
+      "products": [
+        {
+          "name": "アイスブレーカー",
+          "readingKana": "アイスブレーカー"
+        },
+        {
+          "name": "自然仕込",
+          "readingKana": "ジネンジコミ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:121",
+      "brandName": "上喜元",
+      "brewery": "酒田酒造",
+      "readingKana": "ジョウキゲン",
+      "aliases": [
+        "JOKIGEN"
+      ],
+      "products": [
+        {
+          "name": "渾身",
+          "readingKana": "コンシン"
+        }
+      ],
+      "source": "BAR信天翁 日本酒辞典 https://ahoudori.cool.coocan.jp/dic/%E8%BE%9E%E5%85%B8-%E6%97%A5%E6%9C%AC%E9%85%92.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:43968",
+      "brandName": "飛鸞",
+      "brewery": "森酒造場",
+      "readingKana": "ヒラン",
+      "aliases": [
+        "HIRAN"
+      ],
+      "products": [
+        {
+          "name": "にこまる",
+          "readingKana": "ニコマル"
+        },
+        {
+          "name": "神楽",
+          "readingKana": "カグラ"
+        },
+        {
+          "name": "絆",
+          "readingKana": "キズナ"
+        }
+      ],
+      "source": "Sake JP 森酒造場ページ https://sakejp.com/en/nagasaki-mori-shuzojo-en/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:885",
+      "brandName": "五橋",
+      "brewery": "酒井酒造",
+      "readingKana": "ゴキョウ",
+      "aliases": [
+        "GOKYO"
+      ],
+      "products": [
+        {
+          "name": "FIVE",
+          "readingKana": "ファイブ"
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:185",
+      "brandName": "天明",
+      "brewery": "曙酒造",
+      "readingKana": "テンメイ",
+      "aliases": [
+        "TENMEI"
+      ],
+      "products": [
+        {
+          "name": "閏号",
+          "readingKana": "ウルウゴウ"
+        },
+        {
+          "name": "さらさら純米",
+          "readingKana": "サラサラジュンマイ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:760",
+      "brandName": "播州一献",
+      "brewery": "山陽盃酒造",
+      "readingKana": "バンシュウイッコン",
+      "aliases": [
+        "BANSHU IKKON"
+      ],
+      "products": [
+        {
+          "name": "超辛",
+          "readingKana": "チョウカラ"
+        },
+        {
+          "name": "七宝",
+          "readingKana": "シッポウ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:71",
+      "brandName": "浦霞",
+      "brewery": "佐浦",
+      "readingKana": "ウラカスミ",
+      "aliases": [
+        "URAKASUMI"
+      ],
+      "products": [
+        {
+          "name": "禅",
+          "readingKana": "ゼン"
+        },
+        {
+          "name": "霧の香",
+          "readingKana": "キリノカ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:968",
+      "brandName": "七田",
+      "brewery": "天山酒造",
+      "readingKana": "シチダ",
+      "aliases": [
+        "SHICHIDA"
+      ],
+      "products": [
+        {
+          "name": "夏純",
+          "readingKana": "ナツジュン"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:32",
+      "brandName": "南部美人",
+      "brewery": "南部美人",
+      "readingKana": "ナンブビジン",
+      "aliases": [
+        "NANBU BIJIN"
+      ],
+      "products": [
+        {
+          "name": "結の香",
+          "readingKana": "ユイノカ"
+        },
+        {
+          "name": "あわさけ",
+          "readingKana": "アワサケ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:811",
+      "brandName": "春鹿",
+      "brewery": "今西清兵衛商店",
+      "readingKana": "ハルシカ",
+      "aliases": [
+        "HARUSHIKA"
+      ],
+      "products": [
+        {
+          "name": "しろみき",
+          "readingKana": "シロミキ"
+        },
+        {
+          "name": "超辛口",
+          "readingKana": "チョウカラクチ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1426",
+      "brandName": "王祿",
+      "brewery": "王祿酒造",
+      "readingKana": "オウロク",
+      "aliases": [
+        "OUROKU"
+      ],
+      "products": [],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:469",
+      "brandName": "天狗舞",
+      "brewery": "車多酒造",
+      "readingKana": "テングマイ",
+      "aliases": [
+        "TENGUMAI"
+      ],
+      "products": [
+        {
+          "name": "中三郎",
+          "readingKana": "チュウザブロウ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1101",
+      "brandName": "篠峯",
+      "brewery": "千代酒造",
+      "readingKana": "シノミネ",
+      "aliases": [
+        "SHINOMINE"
+      ],
+      "products": [
+        {
+          "name": "遊々",
+          "readingKana": "ユウユウ"
+        },
+        {
+          "name": "辛々",
+          "readingKana": "カラカラ"
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:98",
+      "brandName": "飛良泉",
+      "brewery": "飛良泉本舗",
+      "readingKana": "ヒライズミ",
+      "aliases": [
+        "HIRAIZUMI"
+      ],
+      "products": [
+        {
+          "name": "マル飛",
+          "readingKana": "マルヒ"
+        }
+      ],
+      "source": "Wikipedia「飛良泉本舗」およびSakenomy蔵元ページ（ひらいずみ表記）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:102",
+      "brandName": "まんさくの花",
+      "brewery": "日の丸醸造",
+      "readingKana": "マンサクノハナ",
+      "aliases": [
+        "MANSAKU NO HANA"
+      ],
+      "products": [
+        {
+          "name": "巡米酒",
+          "readingKana": "ジュンマイシュ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:31938",
+      "brandName": "森嶋",
+      "brewery": "森島酒造",
+      "readingKana": "モリシマ",
+      "aliases": [
+        "MORISHIMA"
+      ],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:8685",
+      "brandName": "上川大雪",
+      "brewery": "上川大雪酒造",
+      "readingKana": "カミカワタイセツ",
+      "aliases": [
+        "KAMIKAWA TAISETSU"
+      ],
+      "products": [
+        {
+          "name": "十勝",
+          "readingKana": "トカチ"
+        },
+        {
+          "name": "彗星",
+          "readingKana": "スイセイ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:668",
+      "brandName": "七本鎗",
+      "brewery": "冨田酒造",
+      "readingKana": "シチホンヤリ",
+      "aliases": [
+        "SHICHIHON YARI"
+      ],
+      "products": [
+        {
+          "name": "無有",
+          "readingKana": "ムウ"
+        },
+        {
+          "name": "琥刻",
+          "readingKana": "ココク"
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:32118",
+      "brandName": "彩來",
+      "brewery": "北西酒造",
+      "readingKana": "サラ",
+      "aliases": [
+        "SARA",
+        "彩来"
+      ],
+      "products": [
+        {
+          "name": "宵の風",
+          "readingKana": "ヨイノカゼ"
+        },
+        {
+          "name": "うす霧",
+          "readingKana": "ウスギリ"
+        },
+        {
+          "name": "S's",
+          "readingKana": "エスズ"
+        }
+      ],
+      "source": "SAKE Street 北西酒造記事 https://sakestreet.com/ja/media/sakagura-kitanishi-shuzo-saitama",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:901",
+      "brandName": "悦凱陣",
+      "brewery": "丸尾本店",
+      "readingKana": "ヨロコビガイジン",
+      "aliases": [
+        "Yorokobi Gaijin",
+        "凱陣"
+      ],
+      "products": [
+        {
+          "name": "燕石",
+          "readingKana": "エンセキ"
+        }
+      ],
+      "source": "SIPORY 悦凱陣ガイド https://sipory.jp/blog/etsugaijin-guide",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1219",
+      "brandName": "ばくれん",
+      "brewery": "亀の井酒造",
+      "readingKana": "バクレン",
+      "aliases": [
+        "BAKUREN"
+      ],
+      "products": [
+        {
+          "name": "黒ばくれん",
+          "readingKana": "クロバクレン"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:465",
+      "brandName": "満寿泉",
+      "brewery": "桝田酒造店",
+      "readingKana": "マスイズミ",
+      "aliases": [
+        "MASUIZUMI"
+      ],
+      "products": [
+        {
+          "name": "Pero",
+          "readingKana": "ペロ"
+        },
+        {
+          "name": "Link 8888",
+          "readingKana": ""
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1607",
+      "brandName": "一ノ蔵",
+      "brewery": "一ノ蔵",
+      "readingKana": "イチノクラ",
+      "aliases": [
+        "ICHINOKURA"
+      ],
+      "products": [
+        {
+          "name": "すず音",
+          "readingKana": "スズネ"
+        },
+        {
+          "name": "無鑑査",
+          "readingKana": "ムカンサ"
+        },
+        {
+          "name": "ひめぜん",
+          "readingKana": "ヒメゼン"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1187",
+      "brandName": "村祐",
+      "brewery": "村祐酒造",
+      "readingKana": "ムラユウ",
+      "aliases": [
+        "MURAYU"
+      ],
+      "products": [
+        {
+          "name": "常盤",
+          "readingKana": "トキワ"
+        },
+        {
+          "name": "茜",
+          "readingKana": "アカネ"
+        }
+      ],
+      "source": "Wikipedia「日本酒の銘柄一覧」 http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:12119",
+      "brandName": "農口尚彦研究所",
+      "brewery": "農口尚彦研究所",
+      "readingKana": "ノグチナオヒコケンキュウジョ",
+      "aliases": [
+        "NOGUCHI NAOHIKO"
+      ],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:272",
+      "brandName": "水芭蕉",
+      "brewery": "永井酒造",
+      "readingKana": "ミズバショウ",
+      "aliases": [
+        "MIZUBASHO"
+      ],
+      "products": [
+        {
+          "name": "翠",
+          "readingKana": "スイ"
+        },
+        {
+          "name": "雪ほたか",
+          "readingKana": "ユキホタカ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:960",
+      "brandName": "庭のうぐいす",
+      "brewery": "山口酒造場",
+      "readingKana": "ニワノウグイス",
+      "aliases": [
+        "NIWA NO UGUISU"
+      ],
+      "products": [
+        {
+          "name": "だるまラベル",
+          "readingKana": "ダルマラベル"
+        },
+        {
+          "name": "おうから",
+          "readingKana": "オウカラ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:63",
+      "brandName": "萩の鶴",
+      "brewery": "萩野酒造",
+      "readingKana": "ハギノツル",
+      "aliases": [
+        "HAGI NO TSURU"
+      ],
+      "products": [
+        {
+          "name": "こたつ猫",
+          "readingKana": "コタツネコ"
+        },
+        {
+          "name": "さくら猫",
+          "readingKana": "サクラネコ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:403",
+      "brandName": "高千代",
+      "brewery": "高千代酒造",
+      "readingKana": "タカチヨ",
+      "aliases": [
+        "TAKACHIYO"
+      ],
+      "products": [
+        {
+          "name": "巻機",
+          "readingKana": "マキハタ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1483",
+      "brandName": "屋守",
+      "brewery": "豊島屋酒造",
+      "readingKana": "オクノカミ",
+      "aliases": [
+        "OKUNOKAMI"
+      ],
+      "products": [
+        {
+          "name": "中取り",
+          "readingKana": "ナカドリ"
+        }
+      ],
+      "source": "豊島屋Rita-Shop「屋守（おくのかみ）名前の由来とは？」ページ",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:830",
+      "brandName": "黒牛",
+      "brewery": "名手酒造店",
+      "readingKana": "クロウシ",
+      "aliases": [
+        "KUROUSHI"
+      ],
+      "products": [
+        {
+          "name": "環山",
+          "readingKana": "カンザン"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:54657",
+      "brandName": "Sho Chiku Bai",
+      "brewery": "Takara Sake USA",
+      "readingKana": "ショウチクバイ",
+      "aliases": [
+        "松竹梅"
+      ],
+      "products": [
+        {
+          "name": "Premium Ginjo",
+          "readingKana": "プレミアムギンジョウ"
+        },
+        {
+          "name": "Classic Junmai",
+          "readingKana": "クラシックジュンマイ"
+        },
+        {
+          "name": "Organic Nama",
+          "readingKana": "オーガニックナマ"
+        }
+      ],
+      "source": "Takara Sake USA公式ショップ Premium Ginjo／Classic Junmai／Organic Nama各商品ページ（shop.takarasake.com）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:54658",
+      "brandName": "Gekkeikan",
+      "brewery": "Gekkeikan Sake (USA)",
+      "readingKana": "ゲッケイカン",
+      "aliases": [
+        "月桂冠"
+      ],
+      "products": [
+        {
+          "name": "Traditional",
+          "readingKana": "トラディショナル"
+        },
+        {
+          "name": "Black & Gold",
+          "readingKana": "ブラックアンドゴールド"
+        },
+        {
+          "name": "Haiku",
+          "readingKana": "ハイク"
+        }
+      ],
+      "source": "https://www.foodinjapan.org/kansai/kyoto/gekkeikan-sake/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:40606",
+      "brandName": "Islander",
+      "brewery": "Islander Sake Brewery",
+      "readingKana": "アイランダー",
+      "aliases": [],
+      "products": [
+        {
+          "name": "Anna",
+          "readingKana": ""
+        },
+        {
+          "name": "Kona",
+          "readingKana": "コナ"
+        },
+        {
+          "name": "Lilikoi Ginjo",
+          "readingKana": "リリコイギンジョウ"
+        }
+      ],
+      "source": "https://mailchi.mp/sakeshophawaii/islander-sake-brewery-tasting-new-sake-items",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2",
+      "brandName": "男山",
+      "brewery": "男山",
+      "readingKana": "オトコヤマ",
+      "aliases": [
+        "OTOKOYAMA"
+      ],
+      "products": [
+        {
+          "name": "北の稲穂",
+          "readingKana": "キタノイナホ"
+        },
+        {
+          "name": "天翔男山",
+          "readingKana": ""
+        },
+        {
+          "name": "笹おり",
+          "readingKana": "ササオリ"
+        }
+      ],
+      "source": "https://www.otokoyama.com/lineup/category04/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:575",
+      "brandName": "三千櫻",
+      "brewery": "三千櫻酒造",
+      "readingKana": "ミチザクラ",
+      "aliases": [
+        "Michizakura"
+      ],
+      "products": [
+        {
+          "name": "R Class",
+          "readingKana": "アールクラス"
+        },
+        {
+          "name": "さくらにごり",
+          "readingKana": "サクラニゴリ"
+        }
+      ],
+      "source": "https://www.jizakeyakodama.com/取扱銘柄のご案内/北海道/三千櫻/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1928",
+      "brandName": "國稀",
+      "brewery": "國稀酒造",
+      "readingKana": "クニマレ",
+      "aliases": [
+        "国稀",
+        "Kunimare"
+      ],
+      "products": [
+        {
+          "name": "北海鬼ころし",
+          "readingKana": "ホッカイオニコロシ"
+        },
+        {
+          "name": "吟風国稀",
+          "readingKana": "ギンプウクニマレ"
+        },
+        {
+          "name": "暑寒しずく",
+          "readingKana": "ショカンシズク"
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E5%9C%8B%E7%A8%80%E9%85%92%E9%80%A0",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:10",
+      "brandName": "国士無双",
+      "brewery": "高砂酒造",
+      "readingKana": "コクシムソウ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "烈",
+          "readingKana": "レツ"
+        },
+        {
+          "name": "虚空",
+          "readingKana": "コクウ"
+        },
+        {
+          "name": "あさひかわ",
+          "readingKana": "アサヒカワ"
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A0%82%E9%85%92%E9%80%A0_(%E5%8C%97%E6%B5%B7%E9%81%93)",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1611",
+      "brandName": "二世古",
+      "brewery": "二世古酒造",
+      "readingKana": "ニセコ",
+      "aliases": [
+        "NISEKO"
+      ],
+      "products": [
+        {
+          "name": "赤ラベル",
+          "readingKana": "アカラベル"
+        },
+        {
+          "name": "青ラベル",
+          "readingKana": "アオラベル"
+        },
+        {
+          "name": "黄ラベル",
+          "readingKana": "キラベル"
+        }
+      ],
+      "source": "https://imadeya.co.jp/blogs/brewery/niseko_shuzo",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:37710",
+      "brandName": "十勝",
+      "brewery": "上川大雪酒造",
+      "readingKana": "トカチ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/5938/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1562",
+      "brandName": "北の勝",
+      "brewery": "碓氷勝三郎商店",
+      "readingKana": "キタノカツ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "大海",
+          "readingKana": ""
+        },
+        {
+          "name": "鳳凰",
+          "readingKana": "ホウオウ"
+        },
+        {
+          "name": "搾りたて",
+          "readingKana": "シボリタテ"
+        }
+      ],
+      "source": "https://www.weblio.jp/content/%E5%8C%97%E3%81%AE%E5%8B%9D",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2647",
+      "brandName": "福司",
+      "brewery": "福司酒造",
+      "readingKana": "フクツカサ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "霧笛",
+          "readingKana": "ムテキ"
+        },
+        {
+          "name": "海底力",
+          "readingKana": "ソコヂカラ"
+        },
+        {
+          "name": "五色彩雲",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://fukutsukasa.shop-pro.jp/?mode=cate&cbid=1588025&csid=0&sort=p",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3679",
+      "brandName": "千歳鶴",
+      "brewery": "日本清酒",
+      "readingKana": "チトセツル",
+      "aliases": [],
+      "products": [
+        {
+          "name": "瑞翔",
+          "readingKana": "ズイショウ"
+        },
+        {
+          "name": "吉翔",
+          "readingKana": ""
+        },
+        {
+          "name": "雪原の舞",
+          "readingKana": "セツゲンノマイ"
+        }
+      ],
+      "source": "https://www.japan-sake.site/hokkaido/%e5%8d%83%e6%ad%b3%e9%b6%b4-%e6%97%a5%e6%9c%ac%e9%85%92-%e7%a8%ae%e9%a1%9e-%e3%81%8a%e3%81%99%e3%81%99%e3%82%81-%e7%b4%b9%e4%bb%8b/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:11",
+      "brandName": "北の錦",
+      "brewery": "小林酒造",
+      "readingKana": "キタノニシキ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "北のろまん",
+          "readingKana": "キタノロマン"
+        },
+        {
+          "name": "くらまち",
+          "readingKana": "クラマチ"
+        }
+      ],
+      "source": "http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3",
+      "brandName": "大雪乃蔵",
+      "brewery": "合同酒精",
+      "readingKana": "タイセツノクラ",
+      "aliases": [
+        "TAISETSUNOKURA"
+      ],
+      "products": [
+        {
+          "name": "絹雪",
+          "readingKana": ""
+        },
+        {
+          "name": "雪渓",
+          "readingKana": "セッケイ"
+        },
+        {
+          "name": "鳳雪",
+          "readingKana": "ホウセツ"
+        }
+      ],
+      "source": "https://kotobank.jp/word/%E5%A4%A7%E9%9B%AA%E4%B9%83%E8%94%B5-719739",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:35681",
+      "brandName": "郷宝",
+      "brewery": "箱館醸蔵",
+      "readingKana": "ゴッホウ",
+      "aliases": [
+        "GOHHOU"
+      ],
+      "products": [],
+      "source": "https://www.visit-hokkaido.jp/feature/gohhou",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1794",
+      "brandName": "北斗随想",
+      "brewery": "小林酒造",
+      "readingKana": "ホクトズイソウ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/23/page:1/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2309",
+      "brandName": "十一州",
+      "brewery": "日本清酒",
+      "readingKana": "ジュウイッシュウ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/2089/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:67760",
+      "brandName": "五稜",
+      "brewery": "上川大雪酒造",
+      "readingKana": "ゴリョウ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/4994/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:9",
+      "brandName": "えぞ乃熊",
+      "brewery": "高砂酒造",
+      "readingKana": "エゾノクマ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/ranking/asahikawa/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:7",
+      "brandName": "北の誉",
+      "brewery": "合同酒精",
+      "readingKana": "キタノホマレ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "親玉",
+          "readingKana": "オヤダマ"
+        },
+        {
+          "name": "東川米",
+          "readingKana": "ヒガシカワマイ"
+        },
+        {
+          "name": "慶福宝",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E5%8C%97%E3%81%AE%E8%AA%89%E9%85%92%E9%80%A0",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:14953",
+      "brandName": "神川",
+      "brewery": "上川大雪酒造",
+      "readingKana": "カミカワ",
+      "aliases": [],
+      "products": [],
+      "source": "https://kurashinista.jp:443/pressrelease/detail/231171",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:4",
+      "brandName": "宝川",
+      "brewery": "田中酒造",
+      "readingKana": "タカラガワ",
+      "aliases": [
+        "Takaragawa"
+      ],
+      "products": [],
+      "source": "http://sakepedia-ten.vercel.app/sake/4",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1275",
+      "brandName": "まる田",
+      "brewery": "小林酒造",
+      "readingKana": "マルタ",
+      "aliases": [],
+      "products": [],
+      "source": "http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:8",
+      "brandName": "風のささやき",
+      "brewery": "高砂酒造",
+      "readingKana": "カゼノササヤキ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/ranking/asahikawa/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1811",
+      "brandName": "金滴",
+      "brewery": "金滴酒造",
+      "readingKana": "キンテキ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "北の微笑",
+          "readingKana": "キタノビショウ"
+        },
+        {
+          "name": "新十津川",
+          "readingKana": "シントツカワ"
+        },
+        {
+          "name": "君が袖",
+          "readingKana": "キミガソデ"
+        }
+      ],
+      "source": "http://ja.wikipedia.org/wiki/金滴酒造",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2707",
+      "brandName": "大雪",
+      "brewery": "高砂酒造",
+      "readingKana": "タイセツ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/ranking/asahikawa/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1563",
+      "brandName": "金滴彗星",
+      "brewery": "金滴酒造",
+      "readingKana": "キンテキスイセイ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/3404/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2443",
+      "brandName": "大法螺",
+      "brewery": "高砂酒造",
+      "readingKana": "オオボラ",
+      "aliases": [],
+      "products": [],
+      "source": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A0%82%E9%85%92%E9%80%A0_(%E5%8C%97%E6%B5%B7%E9%81%93)",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1700",
+      "brandName": "陸奥男山",
+      "brewery": "八戸酒造",
+      "readingKana": "ムツオトコヤマ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "クラシック",
+          "readingKana": "クラシック"
+        },
+        {
+          "name": "裏男山",
+          "readingKana": "ウラオトコヤマ"
+        }
+      ],
+      "source": "https://sakedata.jp/breweries/30",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:71579",
+      "brandName": "杜來",
+      "brewery": "六花酒造",
+      "readingKana": "トライ",
+      "aliases": [
+        "杜来"
+      ],
+      "products": [
+        {
+          "name": "ニホンザル",
+          "readingKana": "ニホンザル"
+        },
+        {
+          "name": "野ウサギ",
+          "readingKana": "ノウサギ"
+        },
+        {
+          "name": "イヌワシ",
+          "readingKana": "イヌワシ"
+        }
+      ],
+      "source": "https://tsugaruvidro.jp/story/momoiro/momoiro026.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1895",
+      "brandName": "鳩正宗",
+      "brewery": "鳩正宗",
+      "readingKana": "ハトマサムネ",
+      "aliases": [
+        "Hatomasamune"
+      ],
+      "products": [
+        {
+          "name": "吟麗",
+          "readingKana": "ギンレイ"
+        },
+        {
+          "name": "クリスタル・オブ・スノー",
+          "readingKana": "クリスタルオブスノー"
+        },
+        {
+          "name": "夏純",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E9%B3%A9%E6%AD%A3%E5%AE%97",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3124",
+      "brandName": "如空",
+      "brewery": "八戸酒類",
+      "readingKana": "ジョクウ",
+      "aliases": [
+        "Joku"
+      ],
+      "products": [
+        {
+          "name": "林檎王国",
+          "readingKana": "リンゴオウコク"
+        },
+        {
+          "name": "金撰",
+          "readingKana": "キンセン"
+        },
+        {
+          "name": "銀撰",
+          "readingKana": "ギンセン"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/60/page:1/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:20",
+      "brandName": "喜久泉",
+      "brewery": "西田酒造店",
+      "readingKana": "キクイズミ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "吟冠",
+          "readingKana": ""
+        },
+        {
+          "name": "雫しぼり",
+          "readingKana": "シズクシボリ"
+        }
+      ],
+      "source": "https://wakamatsuyasaketen.com/denshukikuizumi-html/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:21",
+      "brandName": "善知鳥",
+      "brewery": "西田酒造店",
+      "readingKana": "ウトウ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "百四拾",
+          "readingKana": "ヒャクヨンジュウ"
+        }
+      ],
+      "source": "https://wakamatsuyasaketen.com/denshukikuizumi-html/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1498",
+      "brandName": "桃川",
+      "brewery": "桃川",
+      "readingKana": "モモカワ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "青天の霹靂",
+          "readingKana": "セイテンノヘキレキ"
+        },
+        {
+          "name": "おいらせ流",
+          "readingKana": "オイラセリュウ"
+        },
+        {
+          "name": "王松",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://sakedata.jp/breweries/24",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1747",
+      "brandName": "六根",
+      "brewery": "松緑酒造",
+      "readingKana": "ロッコン",
+      "aliases": [
+        "Rokkon"
+      ],
+      "products": [
+        {
+          "name": "ルビー",
+          "readingKana": "ルビー"
+        },
+        {
+          "name": "サファイア",
+          "readingKana": "サファイア"
+        },
+        {
+          "name": "タイガーアイ",
+          "readingKana": "タイガーアイ"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/2120/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:42260",
+      "brandName": "七力",
+      "brewery": "盛田庄兵衛",
+      "readingKana": "シチリキ",
+      "aliases": [
+        "SHICHIRIKI"
+      ],
+      "products": [
+        {
+          "name": "Sky Blue",
+          "readingKana": "スカイブルー"
+        },
+        {
+          "name": "Royal Blue",
+          "readingKana": "ロイヤルブルー"
+        },
+        {
+          "name": "ななかすみ",
+          "readingKana": "ナナカスミ"
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E7%94%B0%E5%BA%84%E5%85%B5%E8%A1%9B",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:17",
+      "brandName": "八鶴",
+      "brewery": "八戸酒類",
+      "readingKana": "ハチツル",
+      "aliases": [],
+      "products": [
+        {
+          "name": "金撰",
+          "readingKana": "キンセン"
+        },
+        {
+          "name": "銀撰",
+          "readingKana": "ギンセン"
+        },
+        {
+          "name": "剛酒",
+          "readingKana": "ゴウシュ"
+        }
+      ],
+      "source": "https://www.sakeno.com/meigara/21/?s=name",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:14",
+      "brandName": "杉玉",
+      "brewery": "桃川",
+      "readingKana": "スギダマ",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakedata.jp/breweries/24",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1436",
+      "brandName": "亀吉",
+      "brewery": "中村亀吉",
+      "readingKana": "カメキチ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "亀の尾",
+          "readingKana": "カメノオ"
+        }
+      ],
+      "source": "https://kotobank.jp/word/%E4%BA%80%E5%90%89-1445926",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2925",
+      "brandName": "安東水軍",
+      "brewery": "尾崎酒造",
+      "readingKana": "アンドウスイグン",
+      "aliases": [],
+      "products": [],
+      "source": "https://kotobank.jp/word/%E5%AE%89%E6%9D%B1%E6%B0%B4%E8%BB%8D-693727",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2830",
+      "brandName": "華一風",
+      "brewery": "カネタ玉田酒造店",
+      "readingKana": "ハナイップウ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "340",
+          "readingKana": "サンヨンマル"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/2090/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1606",
+      "brandName": "ん",
+      "brewery": "三浦酒造",
+      "readingKana": "ン",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakestream.com/en/breweries/922",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1987",
+      "brandName": "作田",
+      "brewery": "盛田庄兵衛",
+      "readingKana": "サクタ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "旨口",
+          "readingKana": "ウマクチ"
+        },
+        {
+          "name": "辛口",
+          "readingKana": "カラクチ"
+        },
+        {
+          "name": "爽口",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://www.morishou.co.jp/product.html?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1982",
+      "brandName": "夏どぶろっく",
+      "brewery": "八戸酒造",
+      "readingKana": "ナツドブロック",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakestream.com/en/breweries/10",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1644",
+      "brandName": "ねぶた",
+      "brewery": "桃川",
+      "readingKana": "ネブタ",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakedata.jp/breweries/24",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3392",
+      "brandName": "七郎兵衛",
+      "brewery": "竹浪酒造店",
+      "readingKana": "シチロベエ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.sakeno.com/all_kuramoto_todou/2",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1227",
+      "brandName": "モヒカン娘",
+      "brewery": "三浦酒造",
+      "readingKana": "モヒカンムスメ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/2098/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1384",
+      "brandName": "白神",
+      "brewery": "白神酒造",
+      "readingKana": "シラカミ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "白神の恵",
+          "readingKana": "シラカミノメグミ"
+        }
+      ],
+      "source": "https://www.sakeno.com/all_kuramoto_todou/2",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:67374",
+      "brandName": "稲村屋",
+      "brewery": "鳴海醸造店",
+      "readingKana": "イナムラヤ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "稲村屋文四郎",
+          "readingKana": "イナムラヤブンシロウ"
+        },
+        {
+          "name": "無垢",
+          "readingKana": "ムク"
+        },
+        {
+          "name": "涼颯冷爽",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/3849/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3909",
+      "brandName": "菊乃井",
+      "brewery": "鳴海醸造店",
+      "readingKana": "キクノイ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "シルバー",
+          "readingKana": "シルバー"
+        }
+      ],
+      "source": "https://narumijozoten.com/blog/5638/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:4112",
+      "brandName": "斬",
+      "brewery": "カネタ玉田酒造店",
+      "readingKana": "ザン",
+      "aliases": [
+        "Zan"
+      ],
+      "products": [
+        {
+          "name": "肴ラベル",
+          "readingKana": "サカナラベル"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/2094/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:67218",
+      "brandName": "あおりんごぽむぽむ",
+      "brewery": "八戸酒類",
+      "readingKana": "アオリンゴポムポム",
+      "aliases": [
+        "Aoringo Pomme Pomme"
+      ],
+      "products": [],
+      "source": "https://craftsake.mottox.co.jp/en/products/products-002832-en/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2440",
+      "brandName": "ももかわ",
+      "brewery": "桃川",
+      "readingKana": "モモカワ",
+      "aliases": [
+        "桃川"
+      ],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:76673",
+      "brandName": "三戸のどんべり",
+      "brewery": "八戸酒類",
+      "readingKana": "サンノヘノドンベリ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/5133/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2205",
+      "brandName": "祈水",
+      "brewery": "関乃井酒造",
+      "readingKana": "キスイ",
+      "aliases": [],
+      "products": [],
+      "source": "http://www.toonippo.co.jp/articles/-/2362179",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:66005",
+      "brandName": "佐藤企",
+      "brewery": "鳩正宗",
+      "readingKana": "サトウタクミ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/3855/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:22",
+      "brandName": "玉垂",
+      "brewery": "中村亀吉",
+      "readingKana": "タマダレ",
+      "aliases": [
+        "Tamadare"
+      ],
+      "products": [],
+      "source": "https://kotobank.jp/word/%E7%8E%89%E5%9E%82-720521",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:67763",
+      "brandName": "朔田",
+      "brewery": "盛田庄兵衛",
+      "readingKana": "サクタ",
+      "aliases": [
+        "SAKUTA",
+        "さく田"
+      ],
+      "products": [
+        {
+          "name": "新月",
+          "readingKana": "シンゲツ"
+        },
+        {
+          "name": "三日月",
+          "readingKana": "ミカヅキ"
+        },
+        {
+          "name": "月ノ雫",
+          "readingKana": "ツキノシズク"
+        }
+      ],
+      "source": "https://www.morishou.co.jp/product.html?utm_source=ig&utm_medium=social&utm_content=link_in_bio",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3457",
+      "brandName": "鯵ケ澤",
+      "brewery": "尾崎酒造",
+      "readingKana": "アジガサワ",
+      "aliases": [
+        "鯵ヶ澤",
+        "鰺ヶ澤",
+        "Ajigasawa"
+      ],
+      "products": [
+        {
+          "name": "大波",
+          "readingKana": "オオナミ"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/3427/page:2/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:58582",
+      "brandName": "紫宙",
+      "brewery": "紫波酒造店",
+      "readingKana": "シソラ",
+      "aliases": [
+        "sisora"
+      ],
+      "products": [
+        {
+          "name": "ハートラベル",
+          "readingKana": "ハートラベル"
+        },
+        {
+          "name": "水玉ラベル",
+          "readingKana": "ミズタマラベル"
+        },
+        {
+          "name": "スノーラベル",
+          "readingKana": "スノーラベル"
+        }
+      ],
+      "source": "https://www.shiwa-shuzoten.com/brand/sisora/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:34",
+      "brandName": "あさ開",
+      "brewery": "あさ開",
+      "readingKana": "アサビラキ",
+      "aliases": [
+        "Asabiraki"
+      ],
+      "products": [
+        {
+          "name": "水神",
+          "readingKana": "スイジン"
+        },
+        {
+          "name": "超水神",
+          "readingKana": "チョウスイジン"
+        }
+      ],
+      "source": "https://furusato.jreast.co.jp/furusato/products/detail/C709/C709-6817314",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:28",
+      "brandName": "浜千鳥",
+      "brewery": "浜千鳥",
+      "readingKana": "ハマチドリ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1350",
+      "brandName": "酉与右衛門",
+      "brewery": "川村酒造店",
+      "readingKana": "ヨエモン",
+      "aliases": [
+        "酔右衛門"
+      ],
+      "products": [
+        {
+          "name": "秋桜",
+          "readingKana": "コスモス"
+        },
+        {
+          "name": "情熱",
+          "readingKana": "ジョウネツ"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/96/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1146",
+      "brandName": "タクシードライバー",
+      "brewery": "喜久盛酒造",
+      "readingKana": "タクシードライバー",
+      "aliases": [
+        "Taxi Driver"
+      ],
+      "products": [],
+      "source": "https://nippon-osake.com/taxi-driver/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1390",
+      "brandName": "鷲の尾",
+      "brewery": "わしの尾",
+      "readingKana": "ワシノオ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "黒鷲",
+          "readingKana": "クロワシ"
+        },
+        {
+          "name": "北窓三友",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://www.osakemirai.com/archives/42009003.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:41",
+      "brandName": "菊の司",
+      "brewery": "菊の司酒造",
+      "readingKana": "キクノツカサ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1758",
+      "brandName": "酔仙",
+      "brewery": "酔仙酒造",
+      "readingKana": "スイセン",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1946",
+      "brandName": "あづまみね",
+      "brewery": "吾妻嶺酒造店",
+      "readingKana": "アズマミネ",
+      "aliases": [
+        "吾妻嶺",
+        "あずまみね",
+        "Azumamine"
+      ],
+      "products": [
+        {
+          "name": "元撰",
+          "readingKana": "ゲンセン"
+        },
+        {
+          "name": "鸛",
+          "readingKana": "コウノトリ"
+        }
+      ],
+      "source": "https://azumamine.com/product/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:102795",
+      "brandName": "奥六",
+      "brewery": "岩手銘醸",
+      "readingKana": "オクロク",
+      "aliases": [
+        "Okuroku"
+      ],
+      "products": [
+        {
+          "name": "Unite",
+          "readingKana": "ユナイト"
+        },
+        {
+          "name": "Crescent",
+          "readingKana": "クレセント"
+        },
+        {
+          "name": "Lotus",
+          "readingKana": "ロータス"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/7436/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:43",
+      "brandName": "月の輪",
+      "brewery": "月の輪酒造店",
+      "readingKana": "ツキノワ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:42",
+      "brandName": "七福神",
+      "brewery": "菊の司酒造",
+      "readingKana": "シチフクジン",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1542",
+      "brandName": "浜娘",
+      "brewery": "赤武酒造",
+      "readingKana": "ハマムスメ",
+      "aliases": [
+        "Hamamusume"
+      ],
+      "products": [
+        {
+          "name": "涼み酒",
+          "readingKana": "スズミザケ"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/105/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1662",
+      "brandName": "廣喜",
+      "brewery": "紫波酒造店",
+      "readingKana": "ヒロキ",
+      "aliases": [],
+      "products": [],
+      "source": "https://handsonsake.com/blogs/sakebrewer/shiwa-shisora",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:38",
+      "brandName": "龍泉八重桜",
+      "brewery": "泉金酒造",
+      "readingKana": "リュウセンヤエザクラ",
+      "aliases": [
+        "龍泉 八重桜",
+        "Ryusen-Yaezakura"
+      ],
+      "products": [
+        {
+          "name": "森と水の囁き",
+          "readingKana": "モリトミズノササヤキ"
+        },
+        {
+          "name": "龍泉洞貯蔵酒",
+          "readingKana": "リュウセンドウチョゾウシュ"
+        }
+      ],
+      "source": "https://kotobank.jp/word/%E9%BE%8D%E6%B3%89%E5%85%AB%E9%87%8D%E6%A1%9C-746718",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:7142",
+      "brandName": "桜顔",
+      "brewery": "桜顔酒造",
+      "readingKana": "サクラガオ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3954",
+      "brandName": "水神",
+      "brewery": "あさ開",
+      "readingKana": "スイジン",
+      "aliases": [],
+      "products": [
+        {
+          "name": "超水神",
+          "readingKana": "チョウスイジン"
+        }
+      ],
+      "source": "https://item.rakuten.co.jp/asabiraki/542441/?scid=af_pc_etc&sc2id=af_101_0_0",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3727",
+      "brandName": "喜久盛",
+      "brewery": "喜久盛酒造",
+      "readingKana": "キクザカリ",
+      "aliases": [
+        "Kikuzakari"
+      ],
+      "products": [
+        {
+          "name": "鬼剣舞",
+          "readingKana": "オニケンバイ"
+        },
+        {
+          "name": "百姓おどり",
+          "readingKana": "ヒャクショウオドリ"
+        },
+        {
+          "name": "電氣菩薩",
+          "readingKana": "デンキボサツ"
+        }
+      ],
+      "source": "http://ja.wikipedia.org/wiki/喜久盛酒造",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:9517",
+      "brandName": "岩手誉",
+      "brewery": "岩手銘醸",
+      "readingKana": "イワテホマレ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2416",
+      "brandName": "磐乃井",
+      "brewery": "磐乃井酒造",
+      "readingKana": "イワノイ",
+      "aliases": [
+        "IWANOI"
+      ],
+      "products": [],
+      "source": "https://sakedata.jp/breweries/47",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1791",
+      "brandName": "あずまみね",
+      "brewery": "",
+      "readingKana": "アズマミネ",
+      "aliases": [
+        "あづまみね",
+        "吾妻嶺"
+      ],
+      "products": [],
+      "source": "https://azumamine.com/product/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1466",
+      "brandName": "南部関",
+      "brewery": "川村酒造店",
+      "readingKana": "ナンブゼキ",
+      "aliases": [],
+      "products": [],
+      "source": "https://item.rakuten.co.jp/s-wine/15262/?variantId=15262",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:31",
+      "brandName": "堀の井",
+      "brewery": "高橋酒造店",
+      "readingKana": "ホリノイ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2947",
+      "brandName": "百磐",
+      "brewery": "磐乃井酒造",
+      "readingKana": "ヒャクバン",
+      "aliases": [
+        "Hyakuban"
+      ],
+      "products": [],
+      "source": "https://tanoshiiosake.jp/11014",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:79489",
+      "brandName": "Re:vive",
+      "brewery": "平六醸造",
+      "readingKana": "リヴァイブ",
+      "aliases": [
+        "リバイブ"
+      ],
+      "products": [
+        {
+          "name": "空我",
+          "readingKana": "クウガ"
+        },
+        {
+          "name": "無涯",
+          "readingKana": "ムガイ"
+        },
+        {
+          "name": "刹那",
+          "readingKana": "セツナ"
+        }
+      ],
+      "source": "https://www.mapion.co.jp/news/release/000000001.000118258-all/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1303",
+      "brandName": "ひやおろし",
+      "brewery": "喜久盛酒造",
+      "readingKana": "ヒヤオロシ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:79490",
+      "brandName": "layer",
+      "brewery": "平六醸造",
+      "readingKana": "レイヤー",
+      "aliases": [
+        "Layer"
+      ],
+      "products": [
+        {
+          "name": "ブドウ",
+          "readingKana": "ブドウ"
+        },
+        {
+          "name": "リンゴ",
+          "readingKana": "リンゴ"
+        },
+        {
+          "name": "モモ",
+          "readingKana": "モモ"
+        }
+      ],
+      "source": "https://wakamatsuyasaketen.com/menu/hiraroku-revive-layer/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1134",
+      "brandName": "せきのいち",
+      "brewery": "世嬉の一酒造",
+      "readingKana": "セキノイチ",
+      "aliases": [
+        "世嬉の一"
+      ],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2056",
+      "brandName": "㐂久盛",
+      "brewery": "喜久盛酒造",
+      "readingKana": "キクザカリ",
+      "aliases": [
+        "喜久盛",
+        "Kikuzakari"
+      ],
+      "products": [],
+      "source": "http://ja.wikipedia.org/wiki/喜久盛酒造",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2744",
+      "brandName": "黒鷲",
+      "brewery": "",
+      "readingKana": "クロワシ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/13029/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3458",
+      "brandName": "結の香",
+      "brewery": "南部美人",
+      "readingKana": "ユイノカ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.sakeblog.info/nanbubijinjunmaidaiginjoyuinoka/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1247",
+      "brandName": "乾坤一",
+      "brewery": "大沼酒造店",
+      "readingKana": "ケンコンイチ",
+      "aliases": [
+        "Kenkonichi"
+      ],
+      "products": [
+        {
+          "name": "鈴風",
+          "readingKana": "スズカゼ"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/196/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:59",
+      "brandName": "あたごのまつ",
+      "brewery": "新澤醸造店",
+      "readingKana": "アタゴノマツ",
+      "aliases": [
+        "愛宕の松"
+      ],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1943",
+      "brandName": "阿部勘",
+      "brewery": "阿部勘酒造店",
+      "readingKana": "アベカン",
+      "aliases": [
+        "Abekan",
+        "塩竈 阿部勘"
+      ],
+      "products": [
+        {
+          "name": "翠潮",
+          "readingKana": "スイチョウ"
+        },
+        {
+          "name": "玄潮",
+          "readingKana": "ゲンチョウ"
+        },
+        {
+          "name": "橙潮",
+          "readingKana": "トウチョウ"
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%83%A8%E5%8B%98%E9%85%92%E9%80%A0",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:49",
+      "brandName": "墨廼江",
+      "brewery": "墨廼江酒造",
+      "readingKana": "スミノエ",
+      "aliases": [
+        "Suminoe"
+      ],
+      "products": [
+        {
+          "name": "谷風",
+          "readingKana": "タニカゼ"
+        },
+        {
+          "name": "CLASSIC",
+          "readingKana": "クラシック"
+        }
+      ],
+      "source": "https://imadeya.co.jp/blogs/brewery/suminoe?srsltid=AYCX9vKfu9yl2nQWeh755ytZ0KsBlXMh2tSle3J3y6Uvk20NE3lW9w6o",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:60",
+      "brandName": "勝山",
+      "brewery": "仙台伊澤家 勝山酒造",
+      "readingKana": "カツヤマ",
+      "aliases": [
+        "Katsuyama"
+      ],
+      "products": [
+        {
+          "name": "献",
+          "readingKana": "ケン"
+        },
+        {
+          "name": "暁",
+          "readingKana": "アカツキ"
+        },
+        {
+          "name": "伝",
+          "readingKana": "デン"
+        }
+      ],
+      "source": "https://www.sakagura.site/sendai-izawake-katsuyama/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1293",
+      "brandName": "藏王",
+      "brewery": "蔵王酒造",
+      "readingKana": "ザオウ",
+      "aliases": [
+        "蔵王",
+        "ZAO"
+      ],
+      "products": [
+        {
+          "name": "昇り龍",
+          "readingKana": "ノボリリュウ"
+        },
+        {
+          "name": "Inspiration",
+          "readingKana": "インスピレーション"
+        },
+        {
+          "name": "冬冴",
+          "readingKana": "フユサエ"
+        }
+      ],
+      "source": "https://zaoshuzo-shop.com/?category_id=61922f9a0c98466bc5ffd4e7",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2191",
+      "brandName": "綿屋",
+      "brewery": "金の井酒造",
+      "readingKana": "ワタヤ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "倶楽部",
+          "readingKana": "クラブ"
+        },
+        {
+          "name": "冬綿",
+          "readingKana": ""
+        },
+        {
+          "name": "春綿",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E9%87%91%E3%81%AE%E4%BA%95%E9%85%92%E9%80%A0",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:53",
+      "brandName": "天上夢幻",
+      "brewery": "中勇酒造店",
+      "readingKana": "テンジョウムゲン",
+      "aliases": [
+        "Tenjo Mugen"
+      ],
+      "products": [
+        {
+          "name": "ぼのぼの",
+          "readingKana": "ボノボノ"
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8B%87%E9%85%92%E9%80%A0%E5%BA%97",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1386",
+      "brandName": "すず音",
+      "brewery": "一ノ蔵",
+      "readingKana": "スズネ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2122",
+      "brandName": "黄金澤",
+      "brewery": "川敬商店",
+      "readingKana": "コガネサワ",
+      "aliases": [
+        "Koganesawa"
+      ],
+      "products": [
+        {
+          "name": "玉響",
+          "readingKana": ""
+        },
+        {
+          "name": "斧琴菊",
+          "readingKana": "ヨキコトキク"
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%95%AC%E5%95%86%E5%BA%97",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:66",
+      "brandName": "蒼天伝",
+      "brewery": "男山本店",
+      "readingKana": "ソウテンデン",
+      "aliases": [
+        "Sotenden"
+      ],
+      "products": [
+        {
+          "name": "蒼の音",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://kotobank.jp/word/%E8%92%BC%E5%A4%A9%E4%BC%9D-719232",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1929",
+      "brandName": "山和",
+      "brewery": "山和酒造店",
+      "readingKana": "ヤマワ",
+      "aliases": [
+        "Yamawa"
+      ],
+      "products": [
+        {
+          "name": "星夜",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://sakestream.com/en/breweries/1020",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:57",
+      "brandName": "愛宕の松",
+      "brewery": "新澤醸造店",
+      "readingKana": "アタゴノマツ",
+      "aliases": [
+        "あたごのまつ",
+        "Atago no Matsu"
+      ],
+      "products": [
+        {
+          "name": "ささら",
+          "readingKana": "ササラ"
+        }
+      ],
+      "source": "https://sakedata.jp/brands/prefectures/miyagi",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:68",
+      "brandName": "雪の松島",
+      "brewery": "大和蔵酒造",
+      "readingKana": "ユキノマツシマ",
+      "aliases": [
+        "Yuki no Matsushima"
+      ],
+      "products": [
+        {
+          "name": "醸魂",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/miyagi.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3963",
+      "brandName": "水鳥記",
+      "brewery": "角星",
+      "readingKana": "ミズトリキ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "紅月",
+          "readingKana": "アカツキ"
+        }
+      ],
+      "source": "https://ja.wikipedia.org/wiki/%E8%A7%92%E6%98%9F",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2854",
+      "brandName": "鳳陽",
+      "brewery": "内ヶ崎酒造店",
+      "readingKana": "ホウヨウ",
+      "aliases": [
+        "Hoyo"
+      ],
+      "products": [],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/miyagi.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:44",
+      "brandName": "澤乃泉",
+      "brewery": "石越醸造",
+      "readingKana": "サワノイズミ",
+      "aliases": [
+        "澤の泉"
+      ],
+      "products": [],
+      "source": "http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3871",
+      "brandName": "超濃厚ヨーグルト酒",
+      "brewery": "新澤醸造店",
+      "readingKana": "チョウノウコウヨーグルトシュ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "超濃厚いちごヨーグルト酒",
+          "readingKana": "チョウノウコウイチゴヨーグルトシュ"
+        }
+      ],
+      "source": "https://sakestream.com/en/breweries/42",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:62",
+      "brandName": "日輪田",
+      "brewery": "萩野酒造",
+      "readingKana": "ヒワタ",
+      "aliases": [
+        "Hiwata"
+      ],
+      "products": [
+        {
+          "name": "ひまわり",
+          "readingKana": "ヒマワリ"
+        },
+        {
+          "name": "いちょう",
+          "readingKana": "イチョウ"
+        }
+      ],
+      "source": "https://sakedata.jp/breweries/119",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:61",
+      "brandName": "戦勝政宗",
+      "brewery": "仙台伊澤家 勝山酒造",
+      "readingKana": "センショウマサムネ",
+      "aliases": [],
+      "products": [],
+      "source": "http://sakepedia-ten.vercel.app/sake/61",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3370",
+      "brandName": "DATE SEVEN",
+      "brewery": "山和酒造店",
+      "readingKana": "ダテセブン",
+      "aliases": [
+        "DATÉ SEVEN"
+      ],
+      "products": [],
+      "source": "https://www.nikkei.com/article/DGXZQOCC024YS0S6A700C2000000/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:47",
+      "brandName": "栗駒山",
+      "brewery": "千田酒造",
+      "readingKana": "クリコマヤマ",
+      "aliases": [],
+      "products": [],
+      "source": "http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1756",
+      "brandName": "金龍",
+      "brewery": "一ノ蔵",
+      "readingKana": "キンリュウ",
+      "aliases": [
+        "祥雲金龍"
+      ],
+      "products": [],
+      "source": "https://prtimes.jp/main/html/rd/p/000000061.000063535.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2378",
+      "brandName": "気仙沼男山",
+      "brewery": "男山本店",
+      "readingKana": "ケセンヌマオトコヤマ",
+      "aliases": [
+        "Kesennuma Otokoyama"
+      ],
+      "products": [],
+      "source": "https://sakejp.com/en/miyagi-otokoyama-honten-en/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:46",
+      "brandName": "真鶴",
+      "brewery": "田中酒造店",
+      "readingKana": "マナツル",
+      "aliases": [
+        "Manatsuru"
+      ],
+      "products": [
+        {
+          "name": "金紋",
+          "readingKana": "キンモン"
+        },
+        {
+          "name": "銀紋",
+          "readingKana": "ギンモン"
+        }
+      ],
+      "source": "https://kotobank.jp/word/%E7%9C%9F%E9%B6%B4-635385",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3593",
+      "brandName": "飛龍",
+      "brewery": "新澤醸造店",
+      "readingKana": "ヒリュウ",
+      "aliases": [],
+      "products": [],
+      "source": "https://furusato.jreast.co.jp/furusato/products/detail/C351/C351-5772044",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:64",
+      "brandName": "萩野",
+      "brewery": "萩野酒造",
+      "readingKana": "ハギノ",
+      "aliases": [],
+      "products": [],
+      "source": "https://ja.wikipedia.org/wiki/%E8%90%A9%E9%87%8E%E9%85%92%E9%80%A0",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:45",
+      "brandName": "橘屋",
+      "brewery": "川敬商店",
+      "readingKana": "タチバナヤ",
+      "aliases": [
+        "たちばなや",
+        "Tachibanaya"
+      ],
+      "products": [],
+      "source": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%95%AC%E5%95%86%E5%BA%97",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2085",
+      "brandName": "閖",
+      "brewery": "佐々木酒造店",
+      "readingKana": "ユリ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "宝船浪の音",
+          "readingKana": "ホウセンナミノオト"
+        }
+      ],
+      "source": "https://serai.jp/gourmet/1017831",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3367",
+      "brandName": "谷風",
+      "brewery": "墨廼江酒造",
+      "readingKana": "タニカゼ",
+      "aliases": [
+        "Tanikaze"
+      ],
+      "products": [],
+      "source": "https://www.47news.jp/3487958.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2918",
+      "brandName": "仙臺驛政宗",
+      "brewery": "仙台伊澤家 勝山酒造",
+      "readingKana": "センダイエキマサムネ",
+      "aliases": [
+        "仙臺驛正宗"
+      ],
+      "products": [],
+      "source": "https://www.zaikei.co.jp/releases/3774681/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2620",
+      "brandName": "金の井",
+      "brewery": "金の井酒造",
+      "readingKana": "カネノイ",
+      "aliases": [
+        "Kanenoi"
+      ],
+      "products": [],
+      "source": "https://ja.wikipedia.org/wiki/%E9%87%91%E3%81%AE%E4%BA%95%E9%85%92%E9%80%A0",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:65",
+      "brandName": "大和伝",
+      "brewery": "一ノ蔵",
+      "readingKana": "ヤマトデン",
+      "aliases": [],
+      "products": [],
+      "source": "http://sakepedia-ten.vercel.app/sake/65",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:56",
+      "brandName": "愛宕の桜",
+      "brewery": "新澤醸造店",
+      "readingKana": "アタゴノサクラ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/5049/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:70",
+      "brandName": "蔵の華",
+      "brewery": "角星",
+      "readingKana": "クラノハナ",
+      "aliases": [],
+      "products": [],
+      "source": "http://sakepedia-ten.vercel.app/areas/miyagi",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:55",
+      "brandName": "夢幻",
+      "brewery": "中勇酒造店",
+      "readingKana": "ムゲン",
+      "aliases": [
+        "天上夢幻"
+      ],
+      "products": [],
+      "source": "https://kotobank.jp/word/夢幻-641224",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3423",
+      "brandName": "大学生の純米大吟醸",
+      "brewery": "新澤醸造店",
+      "readingKana": "ダイガクセイノジュンマイダイギンジョウ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "宮城大学",
+          "readingKana": "ミヤギダイガク"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/13848/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2711",
+      "brandName": "天賞",
+      "brewery": "中勇酒造店",
+      "readingKana": "テンショウ",
+      "aliases": [
+        "Tensho"
+      ],
+      "products": [],
+      "source": "https://sakestream.com/en/breweries/41",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:100",
+      "brandName": "刈穂",
+      "brewery": "秋田清酒",
+      "readingKana": "カリホ",
+      "aliases": [
+        "Kariho"
+      ],
+      "products": [
+        {
+          "name": "六舟",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://www.meisyu.net/search/index.php?pref=5",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:92",
+      "brandName": "ゆきの美人",
+      "brewery": "秋田醸造",
+      "readingKana": "ユキノビジン",
+      "aliases": [
+        "Yuki no Bijin"
+      ],
+      "products": [],
+      "source": "https://japansake.or.jp/common/wp/wp-content/uploads/2022/08/05.pdf",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:107",
+      "brandName": "春霞",
+      "brewery": "栗林酒造店",
+      "readingKana": "ハルカスミ",
+      "aliases": [
+        "Harukasumi"
+      ],
+      "products": [
+        {
+          "name": "緑ラベル",
+          "readingKana": "ミドリラベル"
+        },
+        {
+          "name": "赤ラベル",
+          "readingKana": "アカラベル"
+        },
+        {
+          "name": "白ラベル",
+          "readingKana": "シロラベル"
+        }
+      ],
+      "source": "https://tanoshiiosake.jp/11736",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2240",
+      "brandName": "翠玉",
+      "brewery": "両関酒造",
+      "readingKana": "スイギョク",
+      "aliases": [],
+      "products": [
+        {
+          "name": "裏翠玉",
+          "readingKana": "ウラスイギョク"
+        }
+      ],
+      "source": "https://sakedata.jp/breweries/77",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:81",
+      "brandName": "高清水",
+      "brewery": "秋田酒類製造",
+      "readingKana": "タカシミズ",
+      "aliases": [
+        "Takashimizu"
+      ],
+      "products": [],
+      "source": "https://japansake.or.jp/common/wp/wp-content/uploads/2022/08/05.pdf",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:50048",
+      "brandName": "稲とアガベ",
+      "brewery": "稲とアガベ醸造所",
+      "readingKana": "イネトアガベ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "稲とコウジ",
+          "readingKana": "イネトコウジ"
+        },
+        {
+          "name": "稲とホップ",
+          "readingKana": "イネトホップ"
+        },
+        {
+          "name": "花風",
+          "readingKana": "ハナカゼ"
+        }
+      ],
+      "source": "https://sakesoul.jp/ine-to-agave/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2346",
+      "brandName": "鳥海山",
+      "brewery": "天寿酒造",
+      "readingKana": "チョウカイサン",
+      "aliases": [],
+      "products": [],
+      "source": "https://nlab.itmedia.co.jp/research/articles/3094866/2",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:78",
+      "brandName": "天の戸",
+      "brewery": "浅舞酒造",
+      "readingKana": "アマノト",
+      "aliases": [],
+      "products": [
+        {
+          "name": "夏田冬蔵",
+          "readingKana": "ナツタフユゾウ"
+        },
+        {
+          "name": "美稲",
+          "readingKana": ""
+        },
+        {
+          "name": "じゃごたろ",
+          "readingKana": "ジャゴタロ"
+        }
+      ],
+      "source": "https://www.meisyu.net/search/index.php?pref=5",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:83",
+      "brandName": "福小町",
+      "brewery": "木村酒造",
+      "readingKana": "フクコマチ",
+      "aliases": [
+        "Fukukomachi"
+      ],
+      "products": [],
+      "source": "https://sakestream.com/en/breweries/58",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:89",
+      "brandName": "北秋田",
+      "brewery": "北鹿",
+      "readingKana": "キタアキタ",
+      "aliases": [
+        "Kita Akita"
+      ],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:96",
+      "brandName": "阿櫻",
+      "brewery": "阿桜酒造",
+      "readingKana": "アザクラ",
+      "aliases": [
+        "阿桜"
+      ],
+      "products": [],
+      "source": "https://www.saketime.jp/ranking/akita/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2683",
+      "brandName": "ど",
+      "brewery": "山本酒造店",
+      "readingKana": "ド",
+      "aliases": [],
+      "products": [
+        {
+          "name": "どピンク",
+          "readingKana": "ドピンク"
+        },
+        {
+          "name": "ど辛",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/3757/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:32457",
+      "brandName": "天花",
+      "brewery": "大納川",
+      "readingKana": "テンカ",
+      "aliases": [
+        "大納川天花",
+        "Tenka"
+      ],
+      "products": [
+        {
+          "name": "赤天花",
+          "readingKana": "アカテンカ"
+        }
+      ],
+      "source": "http://sakepedia-ten.vercel.app/sake/32457",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:97",
+      "brandName": "両関",
+      "brewery": "両関酒造",
+      "readingKana": "リョウゼキ",
+      "aliases": [
+        "Ryouzeki"
+      ],
+      "products": [
+        {
+          "name": "雪月花",
+          "readingKana": ""
+        },
+        {
+          "name": "銀紋",
+          "readingKana": "ギンモン"
+        }
+      ],
+      "source": "https://sakedata.jp/breweries/77",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:104",
+      "brandName": "秀よし",
+      "brewery": "鈴木酒造店",
+      "readingKana": "ヒデヨシ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:101",
+      "brandName": "出羽鶴",
+      "brewery": "秋田清酒",
+      "readingKana": "デワツル",
+      "aliases": [
+        "出羽鶴"
+      ],
+      "products": [],
+      "source": "https://www.saketime.jp/ranking/daisen/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1474",
+      "brandName": "角右衛門",
+      "brewery": "木村酒造",
+      "readingKana": "カクエモン",
+      "aliases": [
+        "Kakuemon"
+      ],
+      "products": [
+        {
+          "name": "超速即詰",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/2181/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:72",
+      "brandName": "天寿",
+      "brewery": "天寿酒造",
+      "readingKana": "テンジュ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:113",
+      "brandName": "爛漫",
+      "brewery": "秋田銘醸",
+      "readingKana": "ランマン",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1365",
+      "brandName": "やまとしずく",
+      "brewery": "秋田清酒",
+      "readingKana": "ヤマトシズク",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/ranking/daisen/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2724",
+      "brandName": "マルヒ",
+      "brewery": "飛良泉本舗",
+      "readingKana": "マルヒ",
+      "aliases": [
+        "マル飛",
+        "〇飛"
+      ],
+      "products": [
+        {
+          "name": "マルヒのマルヒ",
+          "readingKana": "マルヒノマルヒ"
+        }
+      ],
+      "source": "https://cuscus.doorblog.jp/tag/%E9%A3%9B%E8%89%AF%E6%B3%89%E6%9C%AC%E8%88%97",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:77",
+      "brandName": "太平山",
+      "brewery": "小玉醸造",
+      "readingKana": "タイヘイザン",
+      "aliases": [],
+      "products": [
+        {
+          "name": "天巧",
+          "readingKana": ""
+        },
+        {
+          "name": "澄月",
+          "readingKana": ""
+        }
+      ],
+      "source": "https://tanoshiiosake.jp/11736",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:108",
+      "brandName": "千歳盛",
+      "brewery": "千歳盛酒造",
+      "readingKana": "チトセザカリ",
+      "aliases": [
+        "Chitosezakari",
+        "チトセザカリ"
+      ],
+      "products": [
+        {
+          "name": "チトセザカリ",
+          "readingKana": "チトセザカリ"
+        },
+        {
+          "name": "地底の神秘",
+          "readingKana": "チテイノシンピ"
+        },
+        {
+          "name": "花輪ばやし",
+          "readingKana": "ハナワバヤシ"
+        }
+      ],
+      "source": "https://www.meisyu.net/search/index.php?fpage=20&pref=5&ftext=",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1452",
+      "brandName": "大納川",
+      "brewery": "大納川",
+      "readingKana": "ダイナガワ",
+      "aliases": [
+        "Dainagawa"
+      ],
+      "products": [
+        {
+          "name": "天花",
+          "readingKana": "テンカ"
+        },
+        {
+          "name": "山内杜氏",
+          "readingKana": "サンナイトジ"
+        }
+      ],
+      "source": "https://handsonsake.com/blogs/sakebrewer/dainagawa-2",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:106",
+      "brandName": "白瀑",
+      "brewery": "山本酒造店",
+      "readingKana": "シラタキ",
+      "aliases": [
+        "Shirataki"
+      ],
+      "products": [
+        {
+          "name": "ブルーハワイ",
+          "readingKana": "ブルーハワイ"
+        }
+      ],
+      "source": "https://imadeya.co.jp/blogs/brewery/yamamoto_shirataki",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2215",
+      "brandName": "栗林",
+      "brewery": "栗林酒造店",
+      "readingKana": "リツリン",
+      "aliases": [],
+      "products": [
+        {
+          "name": "金沢西根",
+          "readingKana": "カナザワニシネ"
+        },
+        {
+          "name": "六郷東根",
+          "readingKana": "ロクゴウヒガシネ"
+        }
+      ],
+      "source": "https://sakedata.jp/breweries/80",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3407",
+      "brandName": "天蛙",
+      "brewery": "",
+      "readingKana": "アマガエル",
+      "aliases": [
+        "Amagaeru"
+      ],
+      "products": [
+        {
+          "name": "スパーク",
+          "readingKana": "スパーク"
+        },
+        {
+          "name": "クリア",
+          "readingKana": "クリア"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/2164/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1280",
+      "brandName": "天功",
+      "brewery": "",
+      "readingKana": "テンコウ",
+      "aliases": [
+        "TENKOU"
+      ],
+      "products": [],
+      "source": "https://japansake.or.jp/JSScenter/wp-content/uploads/2024/12/%E8%B2%A9%E5%A3%B2%E3%83%AA%E3%82%B9%E3%83%88%EF%BC%88%E6%97%A5%E6%9C%AC%E9%85%92%EF%BC%89.pdf",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1366",
+      "brandName": "夏田冬蔵",
+      "brewery": "",
+      "readingKana": "ナツタフユゾウ",
+      "aliases": [
+        "Natsuta Fuyuzo"
+      ],
+      "products": [],
+      "source": "https://pon.sh/en/brands/prefecture/akita",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1801",
+      "brandName": "千代緑",
+      "brewery": "奥田酒造店",
+      "readingKana": "チヨミドリ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "重右衛門の酒",
+          "readingKana": "ジュウエモンノサケ"
+        }
+      ],
+      "source": "http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:91",
+      "brandName": "田从",
+      "brewery": "舞鶴酒造",
+      "readingKana": "タビト",
+      "aliases": [
+        "Tabito"
+      ],
+      "products": [],
+      "source": "https://www.atpress.ne.jp/news/83693",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2305",
+      "brandName": "喜久水",
+      "brewery": "喜久水酒造",
+      "readingKana": "キクスイ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "亀の舞",
+          "readingKana": "カメノマイ"
+        },
+        {
+          "name": "喜三郎の酒",
+          "readingKana": "キサブロウノサケ"
+        }
+      ],
+      "source": "https://www.meisyu.net/search/index.php?pref=5",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3002",
+      "brandName": "龍蟠",
+      "brewery": "鈴木酒造店",
+      "readingKana": "リュウバン",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/5045/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2002",
+      "brandName": "白神山地の四季",
+      "brewery": "八重寿銘醸",
+      "readingKana": "シラカミサンチノシキ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "雪中貯蔵",
+          "readingKana": "セッチュウチョゾウ"
+        },
+        {
+          "name": "花火ラベル",
+          "readingKana": "ハナビラベル"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/3930/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:79",
+      "brandName": "秋田晴",
+      "brewery": "秋田酒造",
+      "readingKana": "アキタバレ",
+      "aliases": [
+        "Akitabare"
+      ],
+      "products": [
+        {
+          "name": "酔楽天",
+          "readingKana": "スイラクテン"
+        },
+        {
+          "name": "古式純造り",
+          "readingKana": "コシキジュンツクリ"
+        }
+      ],
+      "source": "https://pon.sh/en/brands/prefecture/akita?page=3",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1882",
+      "brandName": "あざくら",
+      "brewery": "阿桜酒造",
+      "readingKana": "アザクラ",
+      "aliases": [
+        "阿櫻",
+        "阿桜"
+      ],
+      "products": [],
+      "source": "https://hanayose.jp/pref/akita/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1375",
+      "brandName": "竜乃涙",
+      "brewery": "那波商店",
+      "readingKana": "リュウノナミダ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "くろ",
+          "readingKana": "クロ"
+        }
+      ],
+      "source": "https://furusato.jreast.co.jp/furusato/products/detail/F088/F088-15-aso-080101",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:95",
+      "brandName": "八重寿",
+      "brewery": "八重寿銘醸",
+      "readingKana": "ヤエス",
+      "aliases": [
+        "八重壽",
+        "Yaesu"
+      ],
+      "products": [
+        {
+          "name": "あきた紀行",
+          "readingKana": "アキタキコウ"
+        }
+      ],
+      "source": "https://www.meisyu.net/search/index.php?fpage=20&pref=5&ftext=",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:88",
+      "brandName": "銀鱗",
+      "brewery": "那波商店",
+      "readingKana": "ギンリン",
+      "aliases": [
+        "ぎんりん"
+      ],
+      "products": [
+        {
+          "name": "kurukuru",
+          "readingKana": "クルクル"
+        },
+        {
+          "name": "竜乃涙",
+          "readingKana": "リュウノナミダ"
+        }
+      ],
+      "source": "https://furusato.jreast.co.jp/furusato/products/detail/F088/F088-15-aso-080101",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:87",
+      "brandName": "能代",
+      "brewery": "喜久水酒造",
+      "readingKana": "ノシロ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "朱金泥能代",
+          "readingKana": "シュキンデイノシロ"
+        },
+        {
+          "name": "花散里",
+          "readingKana": "ハナチルサト"
+        },
+        {
+          "name": "比羅夫",
+          "readingKana": "ヒラフ"
+        }
+      ],
+      "source": "https://pon.sh/ja/brands/prefecture/akita?page=5",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3366",
+      "brandName": "礼",
+      "brewery": "山本酒造店",
+      "readingKana": "レイ",
+      "aliases": [],
+      "products": [],
+      "source": "https://xn--l8jsqp0k5g.jp/shops/1799d0d2-abeb-4b96-83e9-069ca4a569f1?return_to=%2F%3Fshop_id%3D1799d0d2-abeb-4b96-83e9-069ca4a569f1%26brand_id%3Dbda8458b-72cd-445f-9aa7-c8781b57fece",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1712",
+      "brandName": "米代",
+      "brewery": "北鹿",
+      "readingKana": "ヨネシロ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.saketime.jp/brands/5213/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:149",
+      "brandName": "山形正宗",
+      "brewery": "水戸部酒造",
+      "readingKana": "ヤマガタマサムネ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "稲造",
+          "readingKana": "イナゾウ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1009",
+      "brandName": "初孫",
+      "brewery": "東北銘醸",
+      "readingKana": "ハツマゴ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "魔斬",
+          "readingKana": "マキリ"
+        },
+        {
+          "name": "いなほ",
+          "readingKana": "イナホ"
+        }
+      ],
+      "source": "https://www.sakeno.com/all_meigara_todou/6",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:145",
+      "brandName": "朝日鷹",
+      "brewery": "高木酒造",
+      "readingKana": "アサヒダカ",
+      "aliases": [],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:155",
+      "brandName": "秀鳳",
+      "brewery": "秀鳳酒造場",
+      "readingKana": "シュウホウ",
+      "aliases": [
+        "Shuho"
+      ],
+      "products": [],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1906",
+      "brandName": "米鶴",
+      "brewery": "米鶴酒造",
+      "readingKana": "ヨネツル",
+      "aliases": [],
+      "products": [
+        {
+          "name": "巨匠",
+          "readingKana": "キョショウ"
+        },
+        {
+          "name": "亀粋",
+          "readingKana": "キッスイ"
+        },
+        {
+          "name": "まほろば",
+          "readingKana": "マホロバ"
+        }
+      ],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:171",
+      "brandName": "雅山流",
+      "brewery": "新藤酒造店",
+      "readingKana": "ガサンリュウ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "葉月",
+          "readingKana": "ハヅキ"
+        },
+        {
+          "name": "如月",
+          "readingKana": "キサラギ"
+        },
+        {
+          "name": "極月",
+          "readingKana": "ゴクゲツ"
+        }
+      ],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:158",
+      "brandName": "東光",
+      "brewery": "小嶋総本店",
+      "readingKana": "トウコウ",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:119",
+      "brandName": "大山",
+      "brewery": "加藤嘉八郎酒造",
+      "readingKana": "オオヤマ",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2762",
+      "brandName": "十水",
+      "brewery": "加藤嘉八郎酒造",
+      "readingKana": "トミズ",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:6705",
+      "brandName": "山川光男",
+      "brewery": "山川光男プロジェクト",
+      "readingKana": "ヤマカワミツオ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "あき",
+          "readingKana": "アキ"
+        }
+      ],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:8621",
+      "brandName": "吾有事",
+      "brewery": "奥羽自慢",
+      "readingKana": "ワガウジ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "火先",
+          "readingKana": "ヒサキ"
+        },
+        {
+          "name": "山の頂",
+          "readingKana": "ヤマノイタダキ"
+        }
+      ],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:162",
+      "brandName": "山法師",
+      "brewery": "六歌仙",
+      "readingKana": "ヤマホウシ",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:148",
+      "brandName": "白露垂珠",
+      "brewery": "竹の露",
+      "readingKana": "ハクロスイシュ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "ミラクル77",
+          "readingKana": "ミラクルナナジュウナナ"
+        },
+        {
+          "name": "永遠のアイドル",
+          "readingKana": "エイエンノアイドル"
+        }
+      ],
+      "source": "https://www.meisyu.net/search/index.php?fpage=20&pref=6&ftext=",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:140",
+      "brandName": "東北泉",
+      "brewery": "高橋酒造店",
+      "readingKana": "トウホクイズミ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "瑠璃色の海",
+          "readingKana": "ルリイロノウミ"
+        }
+      ],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:163",
+      "brandName": "杉勇",
+      "brewery": "杉勇蕨岡酒造場",
+      "readingKana": "スギイサミ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:3383",
+      "brandName": "スーパーくどき上手",
+      "brewery": "亀の井酒造",
+      "readingKana": "スーパークドキジョウズ",
+      "aliases": [
+        "くどき上手"
+      ],
+      "products": [],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1561",
+      "brandName": "洌",
+      "brewery": "小嶋総本店",
+      "readingKana": "レツ",
+      "aliases": [],
+      "products": [],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:124",
+      "brandName": "惣邑",
+      "brewery": "長沼",
+      "readingKana": "ソウムラ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "夏純吟",
+          "readingKana": "ナツジュンギン"
+        }
+      ],
+      "source": "https://www.meisyu.net/search/index.php?fpage=20&pref=6&ftext=",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:116",
+      "brandName": "鯉川",
+      "brewery": "鯉川酒造",
+      "readingKana": "コイカワ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "阿部亀治",
+          "readingKana": "アベカメジ"
+        }
+      ],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:76670",
+      "brandName": "La Jomon",
+      "brewery": "秀鳳酒造場",
+      "readingKana": "ラジョウモン",
+      "aliases": [],
+      "products": [
+        {
+          "name": "匠門",
+          "readingKana": "ショウモン"
+        },
+        {
+          "name": "Epoché",
+          "readingKana": "エポケー"
+        },
+        {
+          "name": "Malo",
+          "readingKana": "マロ"
+        }
+      ],
+      "source": "https://www.saketime.jp/brands/5730/",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:131",
+      "brandName": "銀嶺月山",
+      "brewery": "月山酒造",
+      "readingKana": "ギンレイガッサン",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:137",
+      "brandName": "あら玉",
+      "brewery": "和田酒造",
+      "readingKana": "アラタマ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1947",
+      "brandName": "フモトヰ",
+      "brewery": "麓井酒造",
+      "readingKana": "フモトヰ",
+      "aliases": [
+        "麓井"
+      ],
+      "products": [],
+      "source": "https://sakedata.jp/brands/prefectures/yamagata",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2070",
+      "brandName": "麓井",
+      "brewery": "麓井酒造",
+      "readingKana": "フモトイ",
+      "aliases": [
+        "フモトヰ"
+      ],
+      "products": [
+        {
+          "name": "圓",
+          "readingKana": "マドカ"
+        }
+      ],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:159",
+      "brandName": "六歌仙",
+      "brewery": "六歌仙",
+      "readingKana": "ロッカセン",
+      "aliases": [],
+      "products": [
+        {
+          "name": "手間暇",
+          "readingKana": "テマヒマ"
+        },
+        {
+          "name": "ひととき",
+          "readingKana": "ヒトトキ"
+        }
+      ],
+      "source": "https://www.sakeno.com/all_meigara_todou/6",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:1714",
+      "brandName": "磐城寿",
+      "brewery": "鈴木酒造店 長井蔵",
+      "readingKana": "イワキコトブキ",
+      "aliases": [
+        "磐城壽"
+      ],
+      "products": [
+        {
+          "name": "あかがね",
+          "readingKana": "アカガネ"
+        },
+        {
+          "name": "ゴールデンスランバ",
+          "readingKana": "ゴールデンスランバ"
+        },
+        {
+          "name": "海の男酒カップ",
+          "readingKana": "ウミノオトコサケカップ"
+        }
+      ],
+      "source": "https://www.47news.jp/2888936.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:141",
+      "brandName": "住吉",
+      "brewery": "樽平酒造",
+      "readingKana": "スミヨシ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.sakeno.com/all_meigara_todou/6",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2920",
+      "brandName": "香梅",
+      "brewery": "香坂酒造",
+      "readingKana": "コウバイ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "峻",
+          "readingKana": "シュン"
+        }
+      ],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:143",
+      "brandName": "花羽陽",
+      "brewery": "小屋酒造",
+      "readingKana": "ハナウヨウ",
+      "aliases": [],
+      "products": [],
+      "source": "https://www.nrib.go.jp/sake/collection/sendai/yamagata.html",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:139",
+      "brandName": "羽前白梅",
+      "brewery": "羽根田酒造",
+      "readingKana": "ウゼンハクバイ",
+      "aliases": [
+        "羽前 白梅"
+      ],
+      "products": [
+        {
+          "name": "俵雪",
+          "readingKana": "タワラユキ"
+        },
+        {
+          "name": "山酒",
+          "readingKana": "ヤマサケ"
+        }
+      ],
+      "source": "一般に知られた読み（検索省略）",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:253",
+      "brandName": "大那",
+      "brewery": "菊の里酒造",
+      "readingKana": "ダイナ",
+      "aliases": [
+        "KIKUNOSATO"
+      ],
+      "products": [
+        {
+          "name": "キレキレ！",
+          "readingKana": "キレキレ",
+          "note": "菊の里×柴田屋コラボ",
+          "source": "ユーザーのラベル写真",
+          "verifiedAt": "2026-12-24"
+        }
+      ],
+      "source": "ユーザーのラベル写真",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:53060",
+      "brandName": "羽田",
+      "brewery": "羽田酒造",
+      "readingKana": "ハネダ",
+      "aliases": [],
+      "products": [
+        {
+          "name": "脱兎",
+          "readingKana": "ダット",
+          "note": "京都北山・辛口純米酒ほかシリーズ",
+          "source": "ユーザーのラベル写真",
+          "verifiedAt": "2026-12-24"
+        }
+      ],
+      "source": "ユーザーのラベル写真",
+      "verifiedAt": "2026-12-24"
+    },
+    {
+      "brandId": "sake:2738",
+      "brandName": "帝松",
+      "brewery": "松岡醸造",
+      "readingKana": "ミカドマツ",
+      "aliases": [
+        "みかどまつ"
+      ],
+      "products": [
+        {
+          "name": "虎ノ巻",
+          "readingKana": "トラノマキ",
+          "note": "純米大吟醸ほかシリーズ",
+          "source": "ユーザーのラベル写真",
+          "verifiedAt": "2026-12-24"
+        }
+      ],
+      "source": "ユーザーのラベル写真",
+      "verifiedAt": "2026-12-24"
+    }
+  ]
+}
