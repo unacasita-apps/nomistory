@@ -13,6 +13,8 @@
   既存最大連番より大きいこと（削除済みIDの再利用防止）
 - overlay正本と data/sake.json の上乗せ項目（readingKana / aliases /
   description / products）の一致
+- whisky overlay正本と data/whisky.json の上乗せ項目（nameJa /
+  brandNameJa / readingKana / aliases）の一致、日本銘柄 nameJa の存在
 """
 import hashlib
 import json
@@ -164,6 +166,29 @@ def main() -> int:
               f"products {totals['products']} (id {totals['with_id']}, "
               f"specs {totals['specs']}, description {totals['description']}, "
               f"image {totals['image']})")
+    # whisky overlay の一致確認
+    w_overlay_path = next((p for p in (ROOT / "overlay" / "whisky-overlay.json",
+                                       ROOT / "data" / "overlay" / "whisky-overlay.json")
+                           if p.exists()), None)
+    if w_overlay_path is not None:
+        import copy as _copy
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from apply_overlay import merge_overlay_into_whisky
+        w_overlay = json.loads(w_overlay_path.read_text(encoding="utf-8"))
+        whisky_doc = json.loads((ROOT / "data" / "whisky.json").read_text(encoding="utf-8"))
+        expected = _copy.deepcopy(whisky_doc)
+        w_stats = merge_overlay_into_whisky(expected, w_overlay)
+        if expected != whisky_doc:
+            errors.append("whisky overlay differs from data/whisky.json "
+                          "(run scripts/apply_overlay.py)")
+        jp_items = [i for i in whisky_doc["items"] if i.get("country") == "JP"]
+        jp_without = [i["id"] for i in jp_items if not i.get("nameJa")]
+        if jp_without:
+            errors.append(f"whisky JP items without nameJa: {jp_without}")
+        print(f"whisky overlay: distilleries {len(w_overlay.get('distilleryEntries', []))}, "
+              f"brands {len(w_overlay.get('brandEntries', []))}, "
+              f"brandNameJa {w_stats['with_brand_name_ja']}/{len(whisky_doc['items'])}, "
+              f"nameJa {w_stats['with_name_ja']}")
     if errors:
         print("NG:", *errors, sep="\n  ")
         return 1
