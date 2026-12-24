@@ -16,9 +16,9 @@
 生成物: data/sake.json, data/wine.json, data/whisky.json, manifest.json
 ライセンス文面は licenses/ に取得時点のものを保存する (別途手動確認推奨)。
 
-自前上乗せ辞書 (overlay/sake-overlay.json、GitHub リポジトリ内では
-data/overlay/sake-overlay.json) は生成後に自動で data/sake.json へ
-マージされる (scripts/apply_overlay.py)。商品の不変IDも overlay 正本で
+自前上乗せ辞書 (overlay/sake-overlay.json と overlay/whisky-overlay.json、
+GitHub リポジトリ内では data/overlay/ 配下) は生成後に自動で
+ data/sake.json / data/whisky.json へマージされる (scripts/apply_overlay.py)。商品の不変IDも overlay 正本で
 保持・採番されるため、再生成で上乗せとIDは失われない。overlay だけ
 更新する場合は build_data.py を回さず apply_overlay.py を使うこと。
 注意: raw/lwin.xlsx が無い環境で実行すると wine.json が空で上書きされる。
@@ -410,9 +410,10 @@ def main() -> None:
     # 自前上乗せ辞書をマージする (商品IDの採番・保持を含む)。
     # これが無いと再生成で読み・商品・説明文・商品IDが消える。
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from apply_overlay import (assign_product_ids, dump_overlay,
-                               find_overlay_path, load_json,
-                               merge_overlay_into_sake)
+    from apply_overlay import (WHISKY_OVERLAY_CANDIDATES, assign_product_ids,
+                               dump_overlay, find_overlay_path, load_json,
+                               merge_overlay_into_sake,
+                               merge_overlay_into_whisky)
     overlay_path = find_overlay_path()
     overlay = load_json(overlay_path)
     overlay_before = json.dumps(overlay, ensure_ascii=False, sort_keys=True)
@@ -422,6 +423,10 @@ def main() -> None:
     stats = merge_overlay_into_sake(docs["sake"], overlay)
     print(f"overlay: {stats['entries']} entries, products {stats['products']}, "
           f"新規採番 {assigned} 件")
+    whisky_overlay = load_json(find_overlay_path(WHISKY_OVERLAY_CANDIDATES))
+    w_stats = merge_overlay_into_whisky(docs["whisky"], whisky_overlay)
+    print(f"whisky overlay: brandNameJa {w_stats['with_brand_name_ja']} 件, "
+          f"nameJa {w_stats['with_name_ja']} 件")
 
     files = []
     for genre, doc in docs.items():
