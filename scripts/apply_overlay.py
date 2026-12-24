@@ -1,9 +1,17 @@
 #!/usr/bin/env python3
 """自前上乗せ辞書 (overlay) を data/sake.json へマージする。
 
-正本は overlay/sake-overlay.json (GitHub リポジトリ内では
-data/overlay/sake-overlay.json)。data/sake.json の readingKana / aliases /
-description / products は overlay からの生成物であり、手で編集しない。
+正本は overlay/sake-overlay.json と overlay/whisky-overlay.json
+(GitHub リポジトリ内では data/overlay/ 配下)。data/sake.json の
+readingKana / aliases / description / products と、data/whisky.json の
+nameJa / brandNameJa / readingKana / aliases は overlay からの生成物であり、
+手で編集しない。
+
+ウイスキー上乗せ (2026-12-24 つぐ決定): 蒸留所/ブランド単位の日本語名・
+読みを配下の全商品へ継承し、日本銘柄は商品フルネームの nameJa も持つ。
+ブランドと蒸留所の両方がある場合はブランドを主表示とし蒸留所名は
+aliases へ (例外 brand=Nikka は蒸留所を主表示)。distillery/brand が
+無い item は namePrefixEntries (商品名の前方一致) で補う。
 
 商品ID運用ルール (2026-12-24 つぐ決定、正本は overlay の
 productSchema.idRules):
@@ -43,7 +51,11 @@ ROOT = Path(__file__).resolve().parent.parent
 # ローカル控えは overlay/、GitHub リポジトリ内は data/overlay/ に置く。
 OVERLAY_CANDIDATES = (ROOT / "overlay" / "sake-overlay.json",
                       ROOT / "data" / "overlay" / "sake-overlay.json")
+WHISKY_OVERLAY_CANDIDATES = (ROOT / "overlay" / "whisky-overlay.json",
+                             ROOT / "data" / "overlay" / "whisky-overlay.json")
 SAKE_PATH = ROOT / "data" / "sake.json"
+WHISKY_PATH = ROOT / "data" / "whisky.json"
+WHISKY_MERGE_FIELDS = ("nameJa", "brandNameJa", "readingKana", "aliases")
 MANIFEST_PATH = ROOT / "manifest.json"
 # overlay から data/sake.json へ写す項目。これ以外 (brandName / brewery /
 # source / verifiedAt / nextProductSeq 等) は正本側だけの管理情報。
@@ -51,11 +63,11 @@ MERGE_FIELDS = ("readingKana", "aliases", "description", "products")
 ID_RE = re.compile(r"^(sake:[^:]+):product:([1-9][0-9]*)$")
 
 
-def find_overlay_path() -> Path:
-    for path in OVERLAY_CANDIDATES:
+def find_overlay_path(candidates=OVERLAY_CANDIDATES) -> Path:
+    for path in candidates:
         if path.exists():
             return path
-    raise SystemExit(f"overlay が見つかりません: {[str(p) for p in OVERLAY_CANDIDATES]}")
+    raise SystemExit(f"overlay が見つかりません: {[str(p) for p in candidates]}")
 
 
 def load_json(path: Path):
@@ -146,16 +158,84 @@ def merge_overlay_into_sake(doc, overlay) -> dict:
     return stats
 
 
-def update_manifest(data_version: str, sake_bytes: bytes, item_count: int) -> None:
+def merge_overlay_into_whisky(doc, overlay) -> dict:
+    """whisky overlay (日本語名・読み) を whisky ドキュメントへ反映する。
+
+    まず全 item から上乗せ項目を外してから付け直す。overlay の itemEntry が
+    data 側に無い場合はエラーで止める (黙って落とさない)。
+    """
+    dist = {e["matchDistillery"]: e for e in overlay.get("distilleryEntries", [])}
+    brand = {e["matchBrand"]: e for e in overlay.get("brandEntries", [])}
+    prefixes = overlay.get("namePrefixEntries", [])
+    item_entries = {e["id"]: e for e in overlay.get("itemEntries", [])}
+    ids = {item["id"] for item in doc["items"]}
+    missing = set(item_entries) - ids
+    if missing:
+        raise SystemExit(f"whisky overlay の item が data/whisky.json に無い: {sorted(missing)}")
+    stats = {"with_brand_name_ja": 0, "with_name_ja": 0, "with_reading": 0}
+    for item in doc["items"]:
+        for field in WHISKY_MERGE_FIELDS:
+            item.pop(field, None)
+        d_entry = dist.get(item.get("distillery"))
+        b_entry = brand.get(item.get("brand"))
+        p_entry = None
+        if d_entry is None and b_entry is None:
+            for cand in prefixes:
+                if item["name"].startswith(cand["matchNamePrefix"]):
+                    p_entry = cand
+                    break
+        # 主表示の決定: ブランド優先、ただし Nikka は蒸留所優先
+        if b_entry is not None and item.get("brand") != "Nikka":
+            primary, secondary = b_entry, d_entry
+        elif d_entry is not None:
+            primary, secondary = d_entry, b_entry
+        else:
+            primary, secondary = b_entry or p_entry, None
+        aliases = []
+        for entry in (primary, secondary, p_entry):
+            if entry:
+                for alias in entry.get("aliases", []):
+                    if alias not in aliases:
+                        aliases.append(alias)
+        if secondary and secondary.get("nameJa") and secondary["nameJa"] not in aliases:
+            aliases.append(secondary["nameJa"])
+        if secondary and secondary.get("readingKana") and secondary["readingKana"] not in aliases:
+            aliases.append(secondary["readingKana"])
+        i_entry = item_entries.get(item["id"])
+        if i_entry:
+            item["nameJa"] = i_entry["nameJa"]
+            for alias in i_entry.get("aliases", []):
+                if alias not in aliases:
+                    aliases.append(alias)
+            stats["with_name_ja"] += 1
+        if primary:
+            item["brandNameJa"] = primary["nameJa"]
+            stats["with_brand_name_ja"] += 1
+        reading = (i_entry or {}).get("readingKana") or (primary or {}).get("readingKana")
+        if reading:
+            item["readingKana"] = reading
+            stats["with_reading"] += 1
+        aliases = [a for a in aliases if a not in (item.get("brandNameJa"), item.get("nameJa"))]
+        if aliases:
+            item["aliases"] = aliases
+    return stats
+
+
+def update_manifest(data_version: str, sake_bytes: bytes, item_count: int,
+                    whisky_bytes: bytes = None, whisky_count: int = None) -> None:
     manifest = load_json(MANIFEST_PATH)
     now = datetime.now(timezone.utc)
     manifest["dataVersion"] = data_version
     manifest["generatedAt"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    updates = {"sake": (sake_bytes, item_count)}
+    if whisky_bytes is not None:
+        updates["whisky"] = (whisky_bytes, whisky_count)
     for entry in manifest["files"]:
-        if entry["genre"] == "sake":
-            entry["sha256"] = hashlib.sha256(sake_bytes).hexdigest()
-            entry["sizeBytes"] = len(sake_bytes)
-            entry["itemCount"] = item_count
+        if entry["genre"] in updates:
+            data, count = updates[entry["genre"]]
+            entry["sha256"] = hashlib.sha256(data).hexdigest()
+            entry["sizeBytes"] = len(data)
+            entry["itemCount"] = count
             entry["updatedAt"] = now.strftime("%Y-%m-%d")
     MANIFEST_PATH.write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -180,14 +260,24 @@ def main() -> int:
     sake_bytes = json.dumps(doc, ensure_ascii=False).encode("utf-8")
     sake_changed = sake_bytes != SAKE_PATH.read_bytes()
 
+    whisky_overlay = load_json(find_overlay_path(WHISKY_OVERLAY_CANDIDATES))
+    whisky_doc = load_json(WHISKY_PATH)
+    w_stats = merge_overlay_into_whisky(whisky_doc, whisky_overlay)
+    # 既存 data/whisky.json の書式 (separators + 末尾改行) を維持する
+    whisky_bytes = (json.dumps(whisky_doc, ensure_ascii=False,
+                                separators=(",", ":")) + "\n").encode("utf-8")
+    whisky_changed = whisky_bytes != WHISKY_PATH.read_bytes()
+
     total_products = stats["products"]
     print(f"overlay: {stats['entries']} entries, products {total_products}, "
           f"新規採番 {assigned} 件")
+    print(f"whisky overlay: brandNameJa {w_stats['with_brand_name_ja']} 件, "
+          f"nameJa {w_stats['with_name_ja']} 件, readingKana {w_stats['with_reading']} 件")
     if args.check:
-        if overlay_changed or sake_changed:
+        if overlay_changed or sake_changed or whisky_changed:
             print("NG: 採番またはマージが未反映 (apply_overlay.py を実行すること)")
             return 1
-        print("OK: overlay と data/sake.json は一致")
+        print("OK: overlay と data/sake.json / data/whisky.json は一致")
         return 0
 
     if overlay_changed:
@@ -196,10 +286,14 @@ def main() -> int:
     if sake_changed:
         SAKE_PATH.write_bytes(sake_bytes)
         print(f"data/sake.json: 更新 ({len(sake_bytes)} bytes)")
-    if not overlay_changed and not sake_changed:
+    if whisky_changed:
+        WHISKY_PATH.write_bytes(whisky_bytes)
+        print(f"data/whisky.json: 更新 ({len(whisky_bytes)} bytes)")
+    if not overlay_changed and not sake_changed and not whisky_changed:
         print("変更なし")
     if args.data_version:
-        update_manifest(args.data_version, sake_bytes, len(doc["items"]))
+        update_manifest(args.data_version, sake_bytes, len(doc["items"]),
+                        whisky_bytes, len(whisky_doc["items"]))
         print(f"manifest.json: dataVersion={args.data_version}")
     return 0
 
