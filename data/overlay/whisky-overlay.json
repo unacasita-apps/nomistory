@@ -1,0 +1,4010 @@
+{
+ "schemaVersion": 1,
+ "genre": "whisky",
+ "note": "自前上乗せ辞書（ウイスキー）。Uisge Beatha由来の英語表記辞書に、蒸留所/ブランド単位の日本語名・読み・別名と、日本銘柄110件の商品日本語名を出典付きで足す。名称と読みの事実のみ、説明文転載なし。",
+ "itemSchema": {
+  "decidedAt": "2026-12-24",
+  "note": "data/whisky.json の各itemへマージされる項目。未投入はキー省略。",
+  "fields": {
+   "nameJa": "商品フルネームの日本語表記（日本銘柄110件のみ。例: 山崎 12年）",
+   "brandNameJa": "蒸留所/ブランド単位の日本語名（例: 山崎、マッカラン）。配下の全商品に継承",
+   "readingKana": "読みカナ。商品読みがあれば商品全体、無ければブランド読み",
+   "aliases": "検索用別表記（表記ゆれ・もう一方の蒸留所/ブランド名等）"
+  },
+  "mergeRules": {
+   "priority": "ブランドentryと蒸留所entryの両方がある場合はブランドを主表示（brandNameJa/readingKana）とし、蒸留所名はaliasesへ入れて検索可能にする。例外: brand=Nikka は蒸留所（余市・宮城峡等）を主表示とし、ニッカはaliasesへ",
+   "namePrefix": "distillery/brandが無いitemは namePrefixEntries（商品名の前方一致）で補う",
+   "search": "検索対象は name / nameJa / brandNameJa / readingKana / aliases の全部。かな正規化（ひらがな→カタカナ等）で照合する",
+   "display": "表示は nameJa があればそれを優先、無ければ brandNameJa を先頭に置き英語名を併記できる形（例: マッカラン Macallan 12 Year Old）。英語名 name は消さない"
+  }
+ },
+ "distilleryEntries": [
+  {
+   "matchDistillery": "Aberargie",
+   "nameJa": "アバラーギー",
+   "readingKana": "アバラーギー",
+   "aliases": [
+    "アベラージー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Aberfeldy",
+   "nameJa": "アバフェルディ",
+   "readingKana": "アバフェルディ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Aberlour",
+   "nameJa": "アバラワー",
+   "readingKana": "アバラワー",
+   "aliases": [
+    "アベラワー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Ailsa Bay",
+   "nameJa": "アイルサベイ",
+   "readingKana": "アイルサベイ",
+   "aliases": [
+    "アイルサ・ベイ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Allt-a-Bhainne",
+   "nameJa": "アルターベーン",
+   "readingKana": "アルターベーン",
+   "aliases": [
+    "アルタベーン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Alwar Distillery",
+   "nameJa": "アルワール",
+   "readingKana": "アルワール",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Amrut",
+   "nameJa": "アムルット",
+   "readingKana": "アムルット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Annandale",
+   "nameJa": "アナンデール",
+   "readingKana": "アナンデール",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Arbikie",
+   "nameJa": "アーバイキー",
+   "readingKana": "アーバイキー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Ardbeg",
+   "nameJa": "アードベッグ",
+   "readingKana": "アードベッグ",
+   "aliases": [
+    "アードベグ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Ardmore",
+   "nameJa": "アードモア",
+   "readingKana": "アードモア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Ardnahoe",
+   "nameJa": "アードナッホー",
+   "readingKana": "アードナッホー",
+   "aliases": [
+    "アードナホー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Ardnamurchan",
+   "nameJa": "アードナムルッカン",
+   "readingKana": "アードナムルッカン",
+   "aliases": [
+    "アードナムルカン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Arran",
+   "nameJa": "アラン",
+   "readingKana": "アラン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Auchentoshan",
+   "nameJa": "オーヘントッシャン",
+   "readingKana": "オーヘントッシャン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Auchroisk",
+   "nameJa": "オスロスク",
+   "readingKana": "オスロスク",
+   "aliases": [
+    "オスロイスク"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Aultmore",
+   "nameJa": "オルトモア",
+   "readingKana": "オルトモア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Bakery Hill",
+   "nameJa": "ベーカリーヒル",
+   "readingKana": "ベーカリーヒル",
+   "aliases": [
+    "ベーカリー・ヒル"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Balblair",
+   "nameJa": "バルブレア",
+   "readingKana": "バルブレア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Ballindalloch",
+   "nameJa": "バリンダロッホ",
+   "readingKana": "バリンダロッホ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Balmenach",
+   "nameJa": "バルメナック",
+   "readingKana": "バルメナック",
+   "aliases": [
+    "バルミニック"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Balvenie",
+   "nameJa": "バルヴェニー",
+   "readingKana": "バルヴェニー",
+   "aliases": [
+    "バルベニー",
+    "ザ・バルヴェニー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Belgrove",
+   "nameJa": "ベルグローブ",
+   "readingKana": "ベルグローブ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Ben Nevis",
+   "nameJa": "ベンネヴィス",
+   "readingKana": "ベンネヴィス",
+   "aliases": [
+    "ベン・ネヴィス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Benriach",
+   "nameJa": "ベンリアック",
+   "readingKana": "ベンリアック",
+   "aliases": [
+    "ベンリアッホ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Benrinnes",
+   "nameJa": "ベンリネス",
+   "readingKana": "ベンリネス",
+   "aliases": [
+    "ベンリンネス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Benromach",
+   "nameJa": "ベンロマック",
+   "readingKana": "ベンロマック",
+   "aliases": [
+    "ベンローマック"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Bimber",
+   "nameJa": "ビンバー",
+   "readingKana": "ビンバー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Bladnoch",
+   "nameJa": "ブラドノック",
+   "readingKana": "ブラドノック",
+   "aliases": [
+    "ブラッドノック"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Blair Athol",
+   "nameJa": "ブレアアソール",
+   "readingKana": "ブレアアソール",
+   "aliases": [
+    "ブレア・アソール"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Boann",
+   "nameJa": "ボアン",
+   "readingKana": "ボアン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Bonnington",
+   "nameJa": "ボニントン",
+   "readingKana": "ボニントン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Bowmore",
+   "nameJa": "ボウモア",
+   "readingKana": "ボウモア",
+   "aliases": [
+    "ボーモア"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Braeval",
+   "nameJa": "ブレイヴァル",
+   "readingKana": "ブレイヴァル",
+   "aliases": [
+    "ブレーバル",
+    "ブレイズ・オブ・グレンリベット"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Brora",
+   "nameJa": "ブローラ",
+   "readingKana": "ブローラ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Bruichladdich",
+   "nameJa": "ブルックラディ",
+   "readingKana": "ブルックラディ",
+   "aliases": [
+    "ブルイックラディ",
+    "ブリックラディ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Buffalo Trace",
+   "nameJa": "バッファロートレース",
+   "readingKana": "バッファロートレース",
+   "aliases": [
+    "バッファロー・トレース"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Bunnahabhain",
+   "nameJa": "ブナハーブン",
+   "readingKana": "ブナハーブン",
+   "aliases": [
+    "ブナハーベン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Bushmills",
+   "nameJa": "ブッシュミルズ",
+   "readingKana": "ブッシュミルズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Caledonian",
+   "nameJa": "カレドニアン",
+   "readingKana": "カレドニアン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Cambus",
+   "nameJa": "カンバス",
+   "readingKana": "カンバス",
+   "aliases": [
+    "キャンバス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Cameronbridge",
+   "nameJa": "キャメロンブリッジ",
+   "readingKana": "キャメロンブリッジ",
+   "aliases": [
+    "キャメロン・ブリッジ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Caol Ila",
+   "nameJa": "カリラ",
+   "readingKana": "カリラ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Caperdonich",
+   "nameJa": "キャパドニック",
+   "readingKana": "キャパドニック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Cardhu",
+   "nameJa": "カーデュ",
+   "readingKana": "カーデュ",
+   "aliases": [
+    "カードゥ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Cardrona",
+   "nameJa": "カードローナ",
+   "readingKana": "カードローナ",
+   "aliases": [
+    "カードロナ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Carsebridge",
+   "nameJa": "カースブリッジ",
+   "readingKana": "カースブリッジ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Chichibu",
+   "nameJa": "秩父",
+   "readingKana": "チチブ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Chita",
+   "nameJa": "知多",
+   "readingKana": "チタ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Clonakilty",
+   "nameJa": "クロナキルティ",
+   "readingKana": "クロナキルティ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Clynelish",
+   "nameJa": "クライヌリッシュ",
+   "readingKana": "クライヌリッシュ",
+   "aliases": [
+    "クラインリッシュ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Coleburn",
+   "nameJa": "コールバーン",
+   "readingKana": "コールバーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Convalmore",
+   "nameJa": "コンヴァルモア",
+   "readingKana": "コンヴァルモア",
+   "aliases": [
+    "コンバルモア"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Cooley",
+   "nameJa": "クーリー",
+   "readingKana": "クーリー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Cooper King",
+   "nameJa": "クーパーキング",
+   "readingKana": "クーパーキング",
+   "aliases": [
+    "クーパー・キング"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Cotswolds",
+   "nameJa": "コッツウォルズ",
+   "readingKana": "コッツウォルズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Cragganmore",
+   "nameJa": "クラガンモア",
+   "readingKana": "クラガンモア",
+   "aliases": [
+    "クラッガンモア"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Craigellachie",
+   "nameJa": "クライゲラキ",
+   "readingKana": "クライゲラキ",
+   "aliases": [
+    "クレイゲラキ",
+    "クライゲラヒ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Daftmill",
+   "nameJa": "ダフトミル",
+   "readingKana": "ダフトミル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Dailuaine",
+   "nameJa": "ダルユーイン",
+   "readingKana": "ダルユーイン",
+   "aliases": [
+    "ダルウーアイン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Dalmore",
+   "nameJa": "ダルモア",
+   "readingKana": "ダルモア",
+   "aliases": [
+    "ザ・ダルモア"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Dalmunach",
+   "nameJa": "ダルムナック",
+   "readingKana": "ダルムナック",
+   "aliases": [
+    "ダルメニャック"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Dalwhinnie",
+   "nameJa": "ダルウィニー",
+   "readingKana": "ダルウィニー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Deanston",
+   "nameJa": "ディーンストン",
+   "readingKana": "ディーンストン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Dingle",
+   "nameJa": "ディングル",
+   "readingKana": "ディングル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Dufftown",
+   "nameJa": "ダフタウン",
+   "readingKana": "ダフタウン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Dumbarton",
+   "nameJa": "ダンバートン",
+   "readingKana": "ダンバートン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Eden Mill",
+   "nameJa": "エデンミル",
+   "readingKana": "エデンミル",
+   "aliases": [
+    "エデン・ミル"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Edradour",
+   "nameJa": "エドラダワー",
+   "readingKana": "エドラダワー",
+   "aliases": [
+    "エドラダウアー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "English Whisky Co",
+   "nameJa": "イングリッシュ",
+   "readingKana": "イングリッシュ",
+   "aliases": [
+    "ジ・イングリッシュ",
+    "セントジョージズ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Fettercairn",
+   "nameJa": "フェッターケアン",
+   "readingKana": "フェッターケアン",
+   "aliases": [
+    "フェッターケーン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Few",
+   "nameJa": "フュー",
+   "readingKana": "フュー",
+   "aliases": [
+    "フュースピリッツ",
+    "ヒュー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Four Roses",
+   "nameJa": "フォアローゼズ",
+   "readingKana": "フォアローゼズ",
+   "aliases": [
+    "フォア・ローゼズ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "George Dickel",
+   "nameJa": "ジョージディッケル",
+   "readingKana": "ジョージディッケル",
+   "aliases": [
+    "ジョージ・ディッケル"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Girvan",
+   "nameJa": "ガーヴァン",
+   "readingKana": "ガーヴァン",
+   "aliases": [
+    "ガーバン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glasgow Distillery",
+   "nameJa": "グラスゴー",
+   "readingKana": "グラスゴー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Elgin",
+   "nameJa": "グレンエルギン",
+   "readingKana": "グレンエルギン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Garioch",
+   "nameJa": "グレンギリー",
+   "readingKana": "グレンギリー",
+   "aliases": [
+    "グレンガリオック"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Grant",
+   "nameJa": "グレングラント",
+   "readingKana": "グレングラント",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Keith",
+   "nameJa": "グレンキース",
+   "readingKana": "グレンキース",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Mhor",
+   "nameJa": "グレンヴォー",
+   "readingKana": "グレンヴォー",
+   "aliases": [
+    "グレンモア"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Moray",
+   "nameJa": "グレンマレイ",
+   "readingKana": "グレンマレイ",
+   "aliases": [
+    "グレンモレイ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Ord",
+   "nameJa": "グレンオード",
+   "readingKana": "グレンオード",
+   "aliases": [
+    "グレン・オード"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Scotia",
+   "nameJa": "グレンスコシア",
+   "readingKana": "グレンスコシア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glen Spey",
+   "nameJa": "グレンスペイ",
+   "readingKana": "グレンスペイ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "GlenDronach",
+   "nameJa": "グレンドロナック",
+   "readingKana": "グレンドロナック",
+   "aliases": [
+    "ザ・グレンドロナック"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "GlenWyvis",
+   "nameJa": "グレンウィヴィス",
+   "readingKana": "グレンウィヴィス",
+   "aliases": [
+    "グレンワイヴィス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenallachie",
+   "nameJa": "グレンアラヒー",
+   "readingKana": "グレンアラヒー",
+   "aliases": [
+    "グレンアレヒー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenburgie",
+   "nameJa": "グレンバーギー",
+   "readingKana": "グレンバーギー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glencadam",
+   "nameJa": "グレンカダム",
+   "readingKana": "グレンカダム",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glendalough",
+   "nameJa": "グレンダロッホ",
+   "readingKana": "グレンダロッホ",
+   "aliases": [
+    "グレンダロウ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glendullan",
+   "nameJa": "グレンダラン",
+   "readingKana": "グレンダラン",
+   "aliases": [
+    "グレンダラン",
+    "グレンデュラン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenfarclas",
+   "nameJa": "グレンファークラス",
+   "readingKana": "グレンファークラス",
+   "aliases": [
+    "グレンファルクラス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenfiddich",
+   "nameJa": "グレンフィディック",
+   "readingKana": "グレンフィディック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenglassaugh",
+   "nameJa": "グレングラッサ",
+   "readingKana": "グレングラッサ",
+   "aliases": [
+    "グレングラッソー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glengoyne",
+   "nameJa": "グレンゴイン",
+   "readingKana": "グレンゴイン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glengyle",
+   "nameJa": "グレンガイル",
+   "readingKana": "グレンガイル",
+   "aliases": [
+    "キルケラン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenkinchie",
+   "nameJa": "グレンキンチー",
+   "readingKana": "グレンキンチー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenlivet",
+   "nameJa": "グレンリベット",
+   "readingKana": "グレンリベット",
+   "aliases": [
+    "グレンリヴェット",
+    "ザ・グレンリベット"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenlochy",
+   "nameJa": "グレンロッキー",
+   "readingKana": "グレンロッキー",
+   "aliases": [
+    "グレンロッヒー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenlossie",
+   "nameJa": "グレンロッシー",
+   "readingKana": "グレンロッシー",
+   "aliases": [
+    "グレンロシー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenmorangie",
+   "nameJa": "グレンモーレンジ",
+   "readingKana": "グレンモーレンジ",
+   "aliases": [
+    "グレンモーレンジ",
+    "グレンモーレンジィ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenrothes",
+   "nameJa": "グレンロセス",
+   "readingKana": "グレンロセス",
+   "aliases": [
+    "グレンロッセス",
+    "グレンローセス",
+    "ザ・グレンロセス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glentauchers",
+   "nameJa": "グレントファース",
+   "readingKana": "グレントファース",
+   "aliases": [
+    "グレンタッチャーズ",
+    "グレントッチャーズ",
+    "グレントーチャーズ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenturret",
+   "nameJa": "グレンタレット",
+   "readingKana": "グレンタレット",
+   "aliases": [
+    "グレントレット",
+    "ザ・グレンタレット"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Glenury Royal",
+   "nameJa": "グレンユーリーロイヤル",
+   "readingKana": "グレンユーリーロイヤル",
+   "aliases": [
+    "グレンユーリ・ロイヤル",
+    "グレンユーリー・ロイヤル"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Hakushu",
+   "nameJa": "白州",
+   "readingKana": "ハクシュウ",
+   "aliases": [
+    "サントリー白州"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Henstone",
+   "nameJa": "ヘンストーン",
+   "readingKana": "ヘンストーン",
+   "aliases": [
+    "ヘンストン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "High Coast",
+   "nameJa": "ハイコースト",
+   "readingKana": "ハイコースト",
+   "aliases": [
+    "ハイ・コースト",
+    "ボックス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "High West",
+   "nameJa": "ハイウエスト",
+   "readingKana": "ハイウエスト",
+   "aliases": [
+    "ハイ・ウエスト"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Highland Park",
+   "nameJa": "ハイランドパーク",
+   "readingKana": "ハイランドパーク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Hinch",
+   "nameJa": "ヒンチ",
+   "readingKana": "ヒンチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Hiram Walker & Sons",
+   "nameJa": "ハイラム・ウォーカー",
+   "readingKana": "ハイラムウォーカー",
+   "aliases": [
+    "ハイラムウォーカー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Holyrood",
+   "nameJa": "ホーリールード",
+   "readingKana": "ホーリールード",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Imperial",
+   "nameJa": "インペリアル",
+   "readingKana": "インペリアル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "InchDairnie",
+   "nameJa": "インチデアニー",
+   "readingKana": "インチデアニー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Inchgower",
+   "nameJa": "インチガワー",
+   "readingKana": "インチガワー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Indri",
+   "nameJa": "インドリ",
+   "readingKana": "インドリ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Invergordon",
+   "nameJa": "インバーゴードン",
+   "readingKana": "インバーゴードン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Isle of Raasay",
+   "nameJa": "アイル・オブ・ラッセイ",
+   "readingKana": "アイルオブラッセイ",
+   "aliases": [
+    "ラッセイ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Jack Daniel's",
+   "nameJa": "ジャックダニエル",
+   "readingKana": "ジャックダニエル",
+   "aliases": [
+    "ジャック・ダニエル"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Jura",
+   "nameJa": "ジュラ",
+   "readingKana": "ジュラ",
+   "aliases": [
+    "アイル・オブ・ジュラ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Kanosuke",
+   "nameJa": "嘉之助",
+   "readingKana": "カノスケ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Karuizawa",
+   "nameJa": "軽井沢",
+   "readingKana": "カルイザワ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Kavalan",
+   "nameJa": "カバラン",
+   "readingKana": "カバラン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Kilbeggan",
+   "nameJa": "キルベガン",
+   "readingKana": "キルベガン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Kilchoman",
+   "nameJa": "キルホーマン",
+   "readingKana": "キルホーマン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Killowen",
+   "nameJa": "キルオーウェン",
+   "readingKana": "キルオーウェン",
+   "aliases": [
+    "キロウェン",
+    "キロウン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Kingsbarns",
+   "nameJa": "キングスバーンズ",
+   "readingKana": "キングスバーンズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Kininvie",
+   "nameJa": "キニンヴィー",
+   "readingKana": "キニンヴィー",
+   "aliases": [
+    "キニンヴィ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Knockando",
+   "nameJa": "ノッカンドゥ",
+   "readingKana": "ノッカンドゥ",
+   "aliases": [
+    "ノッカンドオ",
+    "ノッカンドゥー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Kyro",
+   "nameJa": "キュロ",
+   "readingKana": "キュロ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Lagavulin",
+   "nameJa": "ラガヴーリン",
+   "readingKana": "ラガヴーリン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Lagg",
+   "nameJa": "ラグ",
+   "readingKana": "ラグ",
+   "aliases": [
+    "ラッグ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Laphroaig",
+   "nameJa": "ラフロイグ",
+   "readingKana": "ラフロイグ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Leiper's Fork",
+   "nameJa": "ライパーズフォーク",
+   "readingKana": "ライパーズフォーク",
+   "aliases": [
+    "ライパーズ・フォーク"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Lindores Abbey",
+   "nameJa": "リンドーズアビー",
+   "readingKana": "リンドーズアビー",
+   "aliases": [
+    "リンドーズ・アビー",
+    "リンドレスアベイ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Linkwood",
+   "nameJa": "リンクウッド",
+   "readingKana": "リンクウッド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Littlemill",
+   "nameJa": "リトルミル",
+   "readingKana": "リトルミル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Loch Lomond",
+   "nameJa": "ロッホローモンド",
+   "readingKana": "ロッホローモンド",
+   "aliases": [
+    "ロッホ・ローモンド"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Lochlea",
+   "nameJa": "ロッホリー",
+   "readingKana": "ロッホリー",
+   "aliases": [
+    "ロックリア"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Lochside",
+   "nameJa": "ロッホサイド",
+   "readingKana": "ロッホサイド",
+   "aliases": [
+    "ロックサイド"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "London Distillery Company",
+   "nameJa": "ロンドン・ディスティラリー・カンパニー",
+   "readingKana": "ロンドンディスティラリーカンパニー",
+   "aliases": [
+    "ロンドンディスティラリー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Longmorn",
+   "nameJa": "ロングモーン",
+   "readingKana": "ロングモーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Macallan",
+   "nameJa": "マッカラン",
+   "readingKana": "マッカラン",
+   "aliases": [
+    "ザ・マッカラン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Macduff",
+   "nameJa": "マクダフ",
+   "readingKana": "マクダフ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Mackmyra",
+   "nameJa": "マックミラ",
+   "readingKana": "マックミラ",
+   "aliases": [
+    "マックミュラ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Maker's Mark",
+   "nameJa": "メーカーズマーク",
+   "readingKana": "メーカーズマーク",
+   "aliases": [
+    "メーカーズ・マーク"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Mannochmore",
+   "nameJa": "マノックモア",
+   "readingKana": "マノックモア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Mars Shinshu",
+   "nameJa": "マルス信州",
+   "readingKana": "マルスシンシュウ",
+   "aliases": [
+    "駒ヶ岳"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Masthouse",
+   "nameJa": "マストハウス",
+   "readingKana": "マストハウス",
+   "aliases": [
+    "マスト・ハウス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Michter's",
+   "nameJa": "ミクターズ",
+   "readingKana": "ミクターズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Midleton",
+   "nameJa": "ミドルトン",
+   "readingKana": "ミドルトン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Milk & Honey",
+   "nameJa": "ミルク＆ハニー",
+   "readingKana": "ミルクアンドハニー",
+   "aliases": [
+    "M&H",
+    "エムアンドエイチ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Miltonduff",
+   "nameJa": "ミルトンダフ",
+   "readingKana": "ミルトンダフ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Miyagikyo",
+   "nameJa": "宮城峡",
+   "readingKana": "ミヤギキョウ",
+   "aliases": [
+    "ニッカ宮城峡"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Mortlach",
+   "nameJa": "モートラック",
+   "readingKana": "モートラック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Nc'nean",
+   "nameJa": "ノックニーアン",
+   "readingKana": "ノックニーアン",
+   "aliases": [
+    "ノクニーアン",
+    "ニックニーン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "North British",
+   "nameJa": "ノースブリティッシュ",
+   "readingKana": "ノースブリティッシュ",
+   "aliases": [
+    "ノース・ブリティッシュ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Oban",
+   "nameJa": "オーバン",
+   "readingKana": "オーバン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Old Pulteney",
+   "nameJa": "オールドプルトニー",
+   "readingKana": "オールドプルトニー",
+   "aliases": [
+    "プルトニー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Oxford Artisan Distillery",
+   "nameJa": "オックスフォード・アーティザン",
+   "readingKana": "オックスフォードアーティザン",
+   "aliases": [
+    "オックスフォードアーティザン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Paul John",
+   "nameJa": "ポール・ジョン",
+   "readingKana": "ポールジョン",
+   "aliases": [
+    "ポールジョン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Penderyn",
+   "nameJa": "ペンダーリン",
+   "readingKana": "ペンダーリン",
+   "aliases": [
+    "ペンデリン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Pittyvaich",
+   "nameJa": "ピティヴェアック",
+   "readingKana": "ピティヴェアック",
+   "aliases": [
+    "ピティヴァイック",
+    "ピティヴェック"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Port Dundas",
+   "nameJa": "ポートダンダス",
+   "readingKana": "ポートダンダス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Port Ellen",
+   "nameJa": "ポートエレン",
+   "readingKana": "ポートエレン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Rabbit Hole",
+   "nameJa": "ラビットホール",
+   "readingKana": "ラビットホール",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Rampur",
+   "nameJa": "ランプール",
+   "readingKana": "ランプール",
+   "aliases": [
+    "ランプル"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Rosebank",
+   "nameJa": "ローズバンク",
+   "readingKana": "ローズバンク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Roseisle",
+   "nameJa": "ローズアイル",
+   "readingKana": "ローズアイル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Royal Brackla",
+   "nameJa": "ロイヤルブラックラ",
+   "readingKana": "ロイヤルブラックラ",
+   "aliases": [
+    "ブラックラ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Royal Lochnagar",
+   "nameJa": "ロイヤルロッホナガー",
+   "readingKana": "ロイヤルロッホナガー",
+   "aliases": [
+    "ロイヤル・ロッホナガー",
+    "ロッホナガー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Scapa",
+   "nameJa": "スキャパ",
+   "readingKana": "スキャパ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Shindo",
+   "nameJa": "新道",
+   "readingKana": "シンドウ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Slane",
+   "nameJa": "スレーン",
+   "readingKana": "スレーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Smooth Ambler",
+   "nameJa": "スムースアンブラー",
+   "readingKana": "スムースアンブラー",
+   "aliases": [
+    "スムーズアンブラー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Smögen",
+   "nameJa": "スモーゲン",
+   "readingKana": "スモーゲン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Speyburn",
+   "nameJa": "スペイバーン",
+   "readingKana": "スペイバーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Speyside Distillery",
+   "nameJa": "スペイサイド",
+   "readingKana": "スペイサイド",
+   "aliases": [
+    "スペイサイド蒸溜所"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Spirit of Yorkshire",
+   "nameJa": "スピリット・オブ・ヨークシャー",
+   "readingKana": "スピリットオブヨークシャー",
+   "aliases": [
+    "ファイルベイ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Springbank",
+   "nameJa": "スプリングバンク",
+   "readingKana": "スプリングバンク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "St Kilian",
+   "nameJa": "セントキリアン",
+   "readingKana": "セントキリアン",
+   "aliases": [
+    "ザンクトキリアン",
+    "セント・キリアン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "St Magdalene",
+   "nameJa": "セントマグダレン",
+   "readingKana": "セントマグダレン",
+   "aliases": [
+    "リンリスゴー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Starward",
+   "nameJa": "スターワード",
+   "readingKana": "スターワード",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Stauning",
+   "nameJa": "スタウニング",
+   "readingKana": "スタウニング",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Strathclyde",
+   "nameJa": "ストラスクライド",
+   "readingKana": "ストラスクライド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Strathearn",
+   "nameJa": "ストラスアーン",
+   "readingKana": "ストラスアーン",
+   "aliases": [
+    "ストラサーン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Strathisla",
+   "nameJa": "ストラスアイラ",
+   "readingKana": "ストラスアイラ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Strathmill",
+   "nameJa": "ストラスミル",
+   "readingKana": "ストラスミル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Talisker",
+   "nameJa": "タリスカー",
+   "readingKana": "タリスカー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Tamdhu",
+   "nameJa": "タムデュー",
+   "readingKana": "タムデュー",
+   "aliases": [
+    "タムドゥー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Tamnavulin",
+   "nameJa": "タムナヴーリン",
+   "readingKana": "タムナヴーリン",
+   "aliases": [
+    "タムナブーリン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Teaninich",
+   "nameJa": "ティーニニック",
+   "readingKana": "ティーニニック",
+   "aliases": [
+    "テナニヤック"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Teeling",
+   "nameJa": "ティーリング",
+   "readingKana": "ティーリング",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Teerenpeli",
+   "nameJa": "テーレンペリ",
+   "readingKana": "テーレンペリ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "The Clydeside",
+   "nameJa": "ザ・クライドサイド",
+   "readingKana": "ザクライドサイド",
+   "aliases": [
+    "クライドサイド"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "The Hearach",
+   "nameJa": "ザ・ヒーラック",
+   "readingKana": "ザヒーラック",
+   "aliases": [
+    "ヒーラック",
+    "アイル・オブ・ハリス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "The Lakes",
+   "nameJa": "ザ・レイクス",
+   "readingKana": "ザレイクス",
+   "aliases": [
+    "レイクス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "The Shed",
+   "nameJa": "ザ・シェッド",
+   "readingKana": "ザシェッド",
+   "aliases": [
+    "シェッド",
+    "ドラムシャンボー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Tobermory",
+   "nameJa": "トバモリー",
+   "readingKana": "トバモリー",
+   "aliases": [
+    "レダイグ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Tomatin",
+   "nameJa": "トマーティン",
+   "readingKana": "トマーティン",
+   "aliases": [
+    "トマーチン",
+    "トマティン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Tomintoul",
+   "nameJa": "トミントール",
+   "readingKana": "トミントール",
+   "aliases": [
+    "トミントウル"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Torabhaig",
+   "nameJa": "トルベイグ",
+   "readingKana": "トルベイグ",
+   "aliases": [
+    "トラバイグ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Tormore",
+   "nameJa": "トーモア",
+   "readingKana": "トーモア",
+   "aliases": [
+    "トーモーア"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Tullibardine",
+   "nameJa": "タリバーディン",
+   "readingKana": "タリバーディン",
+   "aliases": [
+    "テュリバーディン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Waterford",
+   "nameJa": "ウォーターフォード",
+   "readingKana": "ウォーターフォード",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Westland",
+   "nameJa": "ウエストランド",
+   "readingKana": "ウエストランド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Westward",
+   "nameJa": "ウエストワード",
+   "readingKana": "ウエストワード",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "WhistlePig",
+   "nameJa": "ホイッスルピッグ",
+   "readingKana": "ホイッスルピッグ",
+   "aliases": [
+    "ウィッスルピッグ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "White Peak",
+   "nameJa": "ホワイトピーク",
+   "readingKana": "ホワイトピーク",
+   "aliases": [
+    "ワイヤーワークス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Wild Turkey",
+   "nameJa": "ワイルドターキー",
+   "readingKana": "ワイルドターキー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Willett",
+   "nameJa": "ウィレット",
+   "readingKana": "ウィレット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Wolfburn",
+   "nameJa": "ウルフバーン",
+   "readingKana": "ウルフバーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Woodford Reserve",
+   "nameJa": "ウッドフォードリザーブ",
+   "readingKana": "ウッドフォードリザーブ",
+   "aliases": [
+    "ウッドフォード・リザーブ"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Yamazaki",
+   "nameJa": "山崎",
+   "readingKana": "ヤマザキ",
+   "aliases": [
+    "サントリー山崎"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Yoichi",
+   "nameJa": "余市",
+   "readingKana": "ヨイチ",
+   "aliases": [
+    "ニッカ余市"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "Zuidam",
+   "nameJa": "ズイダム",
+   "readingKana": "ズイダム",
+   "aliases": [
+    "ミルストーン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchDistillery": "anCnoc",
+   "nameJa": "アンノック",
+   "readingKana": "アンノック",
+   "aliases": [
+    "ノックドゥ",
+    "ノックドゥー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  }
+ ],
+ "brandEntries": [
+  {
+   "matchBrand": "1792",
+   "nameJa": "1792",
+   "readingKana": "イチナナキュウニ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Aerstone",
+   "nameJa": "アーストン",
+   "readingKana": "アーストン",
+   "aliases": [
+    "エアストーン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Alfred Giraud",
+   "nameJa": "アルフレッド・ジロー",
+   "readingKana": "アルフレッド ジロー",
+   "note": "国内表記未確認、仏語読み推定",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Angels Envy",
+   "nameJa": "エンジェルズ・エンヴィ",
+   "readingKana": "エンジェルズ エンヴィ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Antiquary",
+   "nameJa": "アンティクァリー",
+   "readingKana": "アンティクァリー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Bakers",
+   "nameJa": "ベーカーズ",
+   "readingKana": "ベーカーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Ballantines",
+   "nameJa": "バランタイン",
+   "readingKana": "バランタイン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Basil Hayden",
+   "nameJa": "ベイゼル・ヘイデン",
+   "readingKana": "ベイゼル ヘイデン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Bells",
+   "nameJa": "ベルズ",
+   "readingKana": "ベルズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Big Peat",
+   "nameJa": "ビッグピート",
+   "readingKana": "ビッグピート",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Black Bottle",
+   "nameJa": "ブラックボトル",
+   "readingKana": "ブラックボトル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Black Bull",
+   "nameJa": "ブラックブル",
+   "readingKana": "ブラックブル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Blairmhor",
+   "nameJa": "ブレアモア",
+   "readingKana": "ブレアモア",
+   "note": "国内表記未確認、推定",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Blue Spot",
+   "nameJa": "ブルースポット",
+   "readingKana": "ブルースポット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Bulleit",
+   "nameJa": "ブレット",
+   "readingKana": "ブレット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Caisteal Chamuis",
+   "nameJa": "カシュティール・ハムーシュ",
+   "readingKana": "カシュティール ハムーシュ",
+   "aliases": [
+    "キャッスル・カマス"
+   ],
+   "note": "ゲール語発音Kash-teel Haam-ooshに基づく推定、国内表記未確認",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Chivas Regal",
+   "nameJa": "シーバスリーガル",
+   "readingKana": "シーバスリーガル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Compass Box",
+   "nameJa": "コンパスボックス",
+   "readingKana": "コンパスボックス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Connemara",
+   "nameJa": "カネマラ",
+   "readingKana": "カネマラ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Cu Bocan",
+   "nameJa": "クボカン",
+   "readingKana": "クボカン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Dewars",
+   "nameJa": "デュワーズ",
+   "readingKana": "デュワーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "E H Taylor",
+   "nameJa": "E.H.テイラー",
+   "readingKana": "イーエイチ テイラー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Eagle Rare",
+   "nameJa": "イーグルレア",
+   "readingKana": "イーグルレア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Evan Williams",
+   "nameJa": "エヴァン・ウィリアムス",
+   "readingKana": "エヴァン ウィリアムス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Filey Bay",
+   "nameJa": "ファイリーベイ",
+   "readingKana": "ファイリーベイ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Finglassie",
+   "nameJa": "フィングラッシー",
+   "readingKana": "フィングラッシー",
+   "note": "国内表記未確認、推定",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Gold Spot",
+   "nameJa": "ゴールドスポット",
+   "readingKana": "ゴールドスポット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Grace Omalley",
+   "nameJa": "グレース・オマリー",
+   "readingKana": "グレース オマリー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Green Spot",
+   "nameJa": "グリーンスポット",
+   "readingKana": "グリーンスポット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Haig Club",
+   "nameJa": "ヘイグクラブ",
+   "readingKana": "ヘイグクラブ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Hatozaki",
+   "nameJa": "波門崎",
+   "readingKana": "ハトザキ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Hazelburn",
+   "nameJa": "ヘーゼルバーン",
+   "readingKana": "ヘーゼルバーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Heaven Hill",
+   "nameJa": "ヘヴンヒル",
+   "readingKana": "ヘヴンヒル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Heavens Door",
+   "nameJa": "ヘヴンズドア",
+   "readingKana": "ヘヴンズドア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Hibiki",
+   "nameJa": "響",
+   "readingKana": "ヒビキ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Highland Laird",
+   "nameJa": "ハイランド・レアード",
+   "readingKana": "ハイランド レアード",
+   "note": "国内表記未確認、推定",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Hogshead",
+   "nameJa": "ホグスヘッド",
+   "readingKana": "ホグスヘッド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Inchmoan",
+   "nameJa": "インチモーン",
+   "readingKana": "インチモーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Inchmurrin",
+   "nameJa": "インチマリン",
+   "readingKana": "インチマリン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Isle Of Skye",
+   "nameJa": "アイル・オブ・スカイ",
+   "readingKana": "アイル オブ スカイ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "J And B",
+   "nameJa": "J&B",
+   "readingKana": "ジェーアンドビー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "J J Corry",
+   "nameJa": "J.J.コリー",
+   "readingKana": "ジェージェー コリー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "J P Wisers",
+   "nameJa": "J.P.ワイザーズ",
+   "readingKana": "ジェーピー ワイザーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Jameson",
+   "nameJa": "ジェムソン",
+   "readingKana": "ジェムソン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Jim Beam",
+   "nameJa": "ジムビーム",
+   "readingKana": "ジムビーム",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Johnnie Walker",
+   "nameJa": "ジョニーウォーカー",
+   "readingKana": "ジョニーウォーカー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Kentucky Owl",
+   "nameJa": "ケンタッキーオウル",
+   "readingKana": "ケンタッキーオウル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Kildalton",
+   "nameJa": "キルダルトン",
+   "readingKana": "キルダルトン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Kilkerran",
+   "nameJa": "キルケラン",
+   "readingKana": "キルケラン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Kings Inch",
+   "nameJa": "キングスインチ",
+   "readingKana": "キングスインチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Knob Creek",
+   "nameJa": "ノブクリーク",
+   "readingKana": "ノブクリーク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Larceny",
+   "nameJa": "ラーセニー",
+   "readingKana": "ラーセニー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Leapfrog",
+   "nameJa": "リープフロッグ",
+   "readingKana": "リープフロッグ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Ledaig",
+   "nameJa": "レダイグ",
+   "readingKana": "レダイグ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Legent",
+   "nameJa": "リージェント",
+   "readingKana": "リージェント",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Longrow",
+   "nameJa": "ロングロウ",
+   "readingKana": "ロングロウ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Lot 40",
+   "nameJa": "ロット40",
+   "readingKana": "ロット ヨンジュウ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Mac Talla",
+   "nameJa": "マクタラ",
+   "readingKana": "マクタラ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Macleans Nose",
+   "nameJa": "マクリーンズ・ノーズ",
+   "readingKana": "マクリーンズ ノーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Man Osword",
+   "nameJa": "マン・オー・スウォード",
+   "readingKana": "マン オー スウォード",
+   "note": "原綴り要確認（Man O' Sword推定）、国内表記未確認",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Man Owords",
+   "nameJa": "マン・オー・ワーズ",
+   "readingKana": "マン オー ワーズ",
+   "note": "原綴り要確認（Man O' Words推定）、国内表記未確認",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Meikle Toir",
+   "nameJa": "ミークルトール",
+   "readingKana": "ミークルトール",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Mellow Corn",
+   "nameJa": "メローコーン",
+   "readingKana": "メローコーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Method And Madness",
+   "nameJa": "メソッド・アンド・マッドネス",
+   "readingKana": "メソッド アンド マッドネス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Milroys Original Blend",
+   "nameJa": "ミルロイズ・オリジナルブレンド",
+   "readingKana": "ミルロイズ オリジナルブレンド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Mister Sam",
+   "nameJa": "ミスター・サム",
+   "readingKana": "ミスター サム",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Monkey Shoulder",
+   "nameJa": "モンキーショルダー",
+   "readingKana": "モンキーショルダー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Mossburn",
+   "nameJa": "モスバーン",
+   "readingKana": "モスバーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Nectar Grove",
+   "nameJa": "ネクターグローヴ",
+   "readingKana": "ネクターグローヴ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "New York Distilling",
+   "nameJa": "ニューヨーク・ディスティリング",
+   "readingKana": "ニューヨーク ディスティリング",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Nikka",
+   "nameJa": "ニッカ",
+   "readingKana": "ニッカ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Noahs Mill",
+   "nameJa": "ノアズミル",
+   "readingKana": "ノアズミル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Octomore",
+   "nameJa": "オクトモア",
+   "readingKana": "オクトモア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Old Comber",
+   "nameJa": "オールド・コンバー",
+   "readingKana": "オールド コンバー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Old Forester",
+   "nameJa": "オールドフォレスター",
+   "readingKana": "オールドフォレスター",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Old Perth",
+   "nameJa": "オールドパース",
+   "readingKana": "オールドパース",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Pappy Van Winkle",
+   "nameJa": "パピー・ヴァン・ウィンクル",
+   "readingKana": "パピー ヴァン ウィンクル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Pigs Nose",
+   "nameJa": "ピッグズノーズ",
+   "readingKana": "ピッグズノーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Port Askaig",
+   "nameJa": "ポートアスケイグ",
+   "readingKana": "ポートアスケイグ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Port Charlotte",
+   "nameJa": "ポートシャーロット",
+   "readingKana": "ポートシャーロット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Powers",
+   "nameJa": "パワーズ",
+   "readingKana": "パワーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Proper No Twelve",
+   "nameJa": "プロパー・ナンバートゥエルブ",
+   "readingKana": "プロパー ナンバートゥエルブ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Red Spot",
+   "nameJa": "レッドスポット",
+   "readingKana": "レッドスポット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Redbreast",
+   "nameJa": "レッドブレスト",
+   "readingKana": "レッドブレスト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Rittenhouse",
+   "nameJa": "リッテンハウス",
+   "readingKana": "リッテンハウス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Robert Burns",
+   "nameJa": "ロバート・バーンズ",
+   "readingKana": "ロバート バーンズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Rock Hill Farms",
+   "nameJa": "ロックヒルファームズ",
+   "readingKana": "ロックヒルファームズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Rock Island",
+   "nameJa": "ロックアイランド",
+   "readingKana": "ロックアイランド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Roe And Co",
+   "nameJa": "ロー・アンド・コー",
+   "readingKana": "ロー アンド コー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Rowans Creek",
+   "nameJa": "ローワンズクリーク",
+   "readingKana": "ローワンズクリーク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Royal Salute",
+   "nameJa": "ロイヤルサルート",
+   "readingKana": "ロイヤルサルート",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Ruadh Mhor",
+   "nameJa": "ルーア・モール",
+   "readingKana": "ルーア モール",
+   "note": "ゲール語推定、国内表記未確認",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Sazerac Rye",
+   "nameJa": "サゼラック・ライ",
+   "readingKana": "サゼラック ライ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Scallywag",
+   "nameJa": "スカリーワグ",
+   "readingKana": "スカリーワグ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Scarabus",
+   "nameJa": "スカラバス",
+   "readingKana": "スカラバス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Scottish Leader",
+   "nameJa": "スコティッシュリーダー",
+   "readingKana": "スコティッシュリーダー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Shackleton",
+   "nameJa": "シャクルトン",
+   "readingKana": "シャクルトン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Sheep Dip",
+   "nameJa": "シープディップ",
+   "readingKana": "シープディップ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Sirdavis",
+   "nameJa": "サー・デイヴィス",
+   "readingKana": "サー デイヴィス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Smokehead",
+   "nameJa": "スモークヘッド",
+   "readingKana": "スモークヘッド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Spearhead",
+   "nameJa": "スピアヘッド",
+   "readingKana": "スピアヘッド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Staoisha",
+   "nameJa": "スタオイシャ",
+   "readingKana": "スタオイシャ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Suntory Toki",
+   "nameJa": "サントリー 季",
+   "readingKana": "サントリー トキ",
+   "aliases": [
+    "サントリー季"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Teachers",
+   "nameJa": "ティーチャーズ",
+   "readingKana": "ティーチャーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Cheshire",
+   "nameJa": "ザ・チェシャー",
+   "readingKana": "ザ チェシャー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Epicurean",
+   "nameJa": "ザ・エピキュリアン",
+   "readingKana": "ザ エピキュリアン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Famous Grouse",
+   "nameJa": "フェイマスグラウス",
+   "readingKana": "フェイマスグラウス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Gauldrons",
+   "nameJa": "ザ・ゴールドロンズ",
+   "readingKana": "ザ ゴールドロンズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Irishman",
+   "nameJa": "ザ・アイリッシュマン",
+   "readingKana": "ザ アイリッシュマン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Kurayoshi",
+   "nameJa": "倉吉",
+   "readingKana": "クラヨシ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Lost Distillery Company",
+   "nameJa": "ザ・ロスト・ディスティラリー・カンパニー",
+   "readingKana": "ザ ロスト ディスティラリー カンパニー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Naked Malt",
+   "nameJa": "ザ・ネイキッドモルト",
+   "readingKana": "ザ ネイキッドモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The One",
+   "nameJa": "ザ・ワン",
+   "readingKana": "ザ ワン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Sassenach",
+   "nameJa": "ザ・サセナック",
+   "readingKana": "ザ サセナック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Sexton",
+   "nameJa": "ザ・セクストン",
+   "readingKana": "ザ セクストン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Singleton",
+   "nameJa": "ザ・シングルトン",
+   "readingKana": "ザ シングルトン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Six Isles",
+   "nameJa": "ザ・シックス・アイルズ",
+   "readingKana": "ザ シックス アイルズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Tweeddale",
+   "nameJa": "ザ・トゥイードデール",
+   "readingKana": "ザ トゥイードデール",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "The Whisky Blues",
+   "nameJa": "ザ・ウイスキーブルース",
+   "readingKana": "ザ ウイスキーブルース",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Timorous Beastie",
+   "nameJa": "ティモラス・ビースティ",
+   "readingKana": "ティモラス ビースティ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Tincup",
+   "nameJa": "ティンカップ",
+   "readingKana": "ティンカップ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Tullamore Dew",
+   "nameJa": "タラモアデュー",
+   "readingKana": "タラモアデュー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Tyrconnell",
+   "nameJa": "ティアコネル",
+   "readingKana": "ティアコネル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Uncle Nearest",
+   "nameJa": "アンクル・ニアレスト",
+   "readingKana": "アンクル ニアレスト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Velvet Fig",
+   "nameJa": "ベルベットフィグ",
+   "readingKana": "ベルベットフィグ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Very Old Barton",
+   "nameJa": "ベリーオールドバートン",
+   "readingKana": "ベリーオールドバートン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "W L Weller",
+   "nameJa": "W.L.ウェラー",
+   "readingKana": "ダブリューエル ウェラー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Westport",
+   "nameJa": "ウエストポート",
+   "readingKana": "ウエストポート",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "White Heather",
+   "nameJa": "ホワイトヘザー",
+   "readingKana": "ホワイトヘザー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Whitlaw",
+   "nameJa": "ホイットロー",
+   "readingKana": "ホイットロー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Whyte And Mackay",
+   "nameJa": "ホワイト・アンド・マッカイ",
+   "readingKana": "ホワイト アンド マッカイ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Wildmoor",
+   "nameJa": "ワイルドムーア",
+   "readingKana": "ワイルドムーア",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Williamson",
+   "nameJa": "ウィリアムソン",
+   "readingKana": "ウィリアムソン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Wolfies",
+   "nameJa": "ウルフィーズ",
+   "readingKana": "ウルフィーズ",
+   "note": "国内表記未確認、推定",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Woven",
+   "nameJa": "ウォーヴン",
+   "readingKana": "ウォーヴン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Writers Tears",
+   "nameJa": "ライターズ・ティアーズ",
+   "readingKana": "ライターズ ティアーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchBrand": "Yellow Spot",
+   "nameJa": "イエロースポット",
+   "readingKana": "イエロースポット",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  }
+ ],
+ "namePrefixEntries": [
+  {
+   "matchNamePrefix": "Chivas",
+   "nameJa": "シーバスリーガル",
+   "readingKana": "シーバスリーガル",
+   "aliases": [
+    "シーバス"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Cutty Sark",
+   "nameJa": "カティサーク",
+   "readingKana": "カティサーク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Crown Royal",
+   "nameJa": "クラウンロイヤル",
+   "readingKana": "クラウンロイヤル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Elijah Craig",
+   "nameJa": "エライジャクレイグ",
+   "readingKana": "エライジャクレイグ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Blanton",
+   "nameJa": "ブラントン",
+   "readingKana": "ブラントン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Wild Turkey",
+   "nameJa": "ワイルドターキー",
+   "readingKana": "ワイルドターキー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Suntory AO",
+   "nameJa": "サントリー碧",
+   "readingKana": "サントリーアオ",
+   "aliases": [
+    "碧Ao",
+    "サントリーAo"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Togouchi",
+   "nameJa": "戸河内",
+   "readingKana": "トゴウチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Kaiyo",
+   "nameJa": "海",
+   "readingKana": "カイヨウ",
+   "aliases": [
+    "海 KAIYO"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Akashi",
+   "nameJa": "明石",
+   "readingKana": "アカシ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Fuji",
+   "nameJa": "富士",
+   "readingKana": "フジ",
+   "aliases": [
+    "キリン富士"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Yamazakura",
+   "nameJa": "山桜",
+   "readingKana": "ヤマザクラ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Shinju",
+   "nameJa": "真珠",
+   "readingKana": "シンジュ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Shirakawa",
+   "nameJa": "白河",
+   "readingKana": "シラカワ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Oban",
+   "nameJa": "オーバン",
+   "readingKana": "オーバン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Aberlour",
+   "nameJa": "アバラワー",
+   "readingKana": "アバラワー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Glengoyne",
+   "nameJa": "グレンゴイン",
+   "readingKana": "グレンゴイン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Glenfiddich",
+   "nameJa": "グレンフィディック",
+   "readingKana": "グレンフィディック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Glen Grant",
+   "nameJa": "グレングラント",
+   "readingKana": "グレングラント",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Penderyn",
+   "nameJa": "ペンダーリン",
+   "readingKana": "ペンダーリン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Benriach",
+   "nameJa": "ベンリアック",
+   "readingKana": "ベンリアック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Highland Park",
+   "nameJa": "ハイランドパーク",
+   "readingKana": "ハイランドパーク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Jameson",
+   "nameJa": "ジェムソン",
+   "readingKana": "ジェムソン",
+   "aliases": [
+    "ジェイムソン"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Grand Old Parr",
+   "nameJa": "グランドオールドパー",
+   "readingKana": "グランドオールドパー",
+   "aliases": [
+    "オールドパー"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Canadian Club",
+   "nameJa": "カナディアンクラブ",
+   "readingKana": "カナディアンクラブ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Buffalo Trace",
+   "nameJa": "バッファロートレース",
+   "readingKana": "バッファロートレース",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Maker's Mark",
+   "nameJa": "メーカーズマーク",
+   "readingKana": "メーカーズマーク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Jack Daniel",
+   "nameJa": "ジャックダニエル",
+   "readingKana": "ジャックダニエル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Gentleman Jack",
+   "nameJa": "ジェントルマンジャック",
+   "readingKana": "ジェントルマンジャック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Booker",
+   "nameJa": "ブッカーズ",
+   "readingKana": "ブッカーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Drambuie",
+   "nameJa": "ドランブイ",
+   "readingKana": "ドランブイ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Finlaggan",
+   "nameJa": "フィンラガン",
+   "readingKana": "フィンラガン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Elements of Islay",
+   "nameJa": "エレメンツオブアイラ",
+   "readingKana": "エレメンツオブアイラ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Mars",
+   "nameJa": "マルス",
+   "readingKana": "マルス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Nikka",
+   "nameJa": "ニッカ",
+   "readingKana": "ニッカ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Hibiki",
+   "nameJa": "響",
+   "readingKana": "ヒビキ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Yamazaki",
+   "nameJa": "山崎",
+   "readingKana": "ヤマザキ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "matchNamePrefix": "Hakushu",
+   "nameJa": "白州",
+   "readingKana": "ハクシュウ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  }
+ ],
+ "itemEntries": [
+  {
+   "id": "whisky:48",
+   "nameJa": "山崎 18年",
+   "readingKana": "ヤマザキ ジュウハチネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:49",
+   "nameJa": "山崎 25年",
+   "readingKana": "ヤマザキ ニジュウゴネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:55",
+   "nameJa": "サントリー 季 ブラック",
+   "readingKana": "サントリー トキ ブラック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:76",
+   "nameJa": "響 ブロッサムハーモニー 2022 リミテッドエディション",
+   "readingKana": "ヒビキ ブロッサムハーモニー ニーゼロニーニー リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:77",
+   "nameJa": "山崎 12年 サントリー100周年記念",
+   "readingKana": "ヤマザキ ジュウニネン サントリー ヒャクシュウネンキネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:78",
+   "nameJa": "響 21年 ミズナラ サントリー100周年記念",
+   "readingKana": "ヒビキ ニジュウイチネン ミズナラ サントリー ヒャクシュウネンキネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:79",
+   "nameJa": "響 ジャパニーズハーモニー サントリー100周年記念",
+   "readingKana": "ヒビキ ジャパニーズハーモニー サントリー ヒャクシュウネンキネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:80",
+   "nameJa": "響 ジャパニーズハーモニー",
+   "readingKana": "ヒビキ ジャパニーズハーモニー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:98",
+   "nameJa": "余市",
+   "readingKana": "ヨイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:99",
+   "nameJa": "宮城峡",
+   "readingKana": "ミヤギキョウ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:100",
+   "nameJa": "ニッカ カフェグレーン",
+   "readingKana": "ニッカ カフェグレーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:101",
+   "nameJa": "ニッカ ブレンド",
+   "readingKana": "ニッカ ブレンド",
+   "note": "原名Nikka Blendの公式日本語名未確認",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:102",
+   "nameJa": "竹鶴 17年",
+   "readingKana": "タケツル ジュウナナネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:103",
+   "nameJa": "ニッカ フロム・ザ・バレル",
+   "readingKana": "ニッカ フロム ザ バレル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:104",
+   "nameJa": "ニッカ デイズ",
+   "readingKana": "ニッカ デイズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:105",
+   "nameJa": "ニッカ テーラード",
+   "readingKana": "ニッカ テーラード",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:117",
+   "nameJa": "山崎 12年",
+   "readingKana": "ヤマザキ ジュウニネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:118",
+   "nameJa": "響 30年",
+   "readingKana": "ヒビキ サンジュウネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:119",
+   "nameJa": "響 17年",
+   "readingKana": "ヒビキ ジュウナナネン",
+   "note": "原名末尾50.5は度数とみて省略",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:120",
+   "nameJa": "白州 25年",
+   "readingKana": "ハクシュウ ニジュウゴネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:121",
+   "nameJa": "白州 12年",
+   "readingKana": "ハクシュウ ジュウニネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:122",
+   "nameJa": "白州 ディスティラーズリザーブ",
+   "readingKana": "ハクシュウ ディスティラーズリザーブ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:123",
+   "nameJa": "山崎 ディスティラーズリザーブ",
+   "readingKana": "ヤマザキ ディスティラーズリザーブ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:124",
+   "nameJa": "山崎 18年 リミテッドエディション",
+   "readingKana": "ヤマザキ ジュウハチネン リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:125",
+   "nameJa": "響 17年 花鳥風月 リミテッドエディション",
+   "readingKana": "ヒビキ ジュウナナネン カチョウフウゲツ リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:126",
+   "nameJa": "山崎 18年 ミズナラ 2025",
+   "readingKana": "ヤマザキ ジュウハチネン ミズナラ ニーゼロニゴ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:127",
+   "nameJa": "サントリー 季",
+   "readingKana": "サントリー トキ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:128",
+   "nameJa": "竹鶴 25年",
+   "readingKana": "タケツル ニジュウゴネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:129",
+   "nameJa": "余市 15年",
+   "readingKana": "ヨイチ ジュウゴネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:130",
+   "nameJa": "竹鶴 21年",
+   "readingKana": "タケツル ニジュウイチネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:131",
+   "nameJa": "宮城峡 10年",
+   "readingKana": "ミヤギキョウ ジュウネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:132",
+   "nameJa": "新道 エクスペリメンタル 01",
+   "readingKana": "シンドウ エクスペリメンタル ゼロイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:133",
+   "nameJa": "嘉之助 シングルモルト 2022 リミテッドエディション",
+   "readingKana": "カノスケ シングルモルト ニーゼロニーニー リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:134",
+   "nameJa": "倉吉 シングルモルト",
+   "readingKana": "クラヨシ シングルモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:135",
+   "nameJa": "波門崎 ピュアモルト",
+   "readingKana": "ハトザキ ピュアモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:137",
+   "nameJa": "マルス モルテージ 越百",
+   "readingKana": "マルス モルテージ コスモ",
+   "aliases": [
+    "マルス 越百"
+   ],
+   "note": "Mars Malted Cosmo=モルテージ越百と推定",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:138",
+   "nameJa": "マルス 駒ヶ岳 2020",
+   "readingKana": "マルス コマガタケ ニーゼロニーゼロ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:139",
+   "nameJa": "マルス 津貫 ピーテッド",
+   "readingKana": "マルス ツヌキ ピーテッド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:140",
+   "nameJa": "マルス 駒ヶ岳 信州エージング 2021",
+   "readingKana": "マルス コマガタケ シンシュウエージング ニーゼロニーイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:141",
+   "nameJa": "マルス 火の神",
+   "readingKana": "マルス ヒノカミ",
+   "note": "Mars Kasai=火の神と推定、要確認",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:592",
+   "nameJa": "軽井沢 19年 ザット・ブティック・ウイスキー・カンパニー バッチ3",
+   "readingKana": "カルイザワ ジュウキュウネン ザット ブティック ウイスキー カンパニー バッチサン",
+   "note": "ボトラー名カタカナ推定",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:675",
+   "nameJa": "イチローズモルト 秩父 ロンドンエディション 2024",
+   "readingKana": "イチローズモルト チチブ ロンドンエディション ニーゼロニー ヨン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1087",
+   "nameJa": "軽井沢 1984 シングルカスク #7802 29年",
+   "readingKana": "カルイザワ イチキュウハチヨン シングルカスク ナナハチゼロニー ニジュウキュウネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1139",
+   "nameJa": "波門崎 ブレンデッド",
+   "readingKana": "ハトザキ ブレンデッド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1186",
+   "nameJa": "白州 18年",
+   "readingKana": "ハクシュウ ジュウハチネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1187",
+   "nameJa": "竹鶴 ピュアモルト",
+   "readingKana": "タケツル ピュアモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1188",
+   "nameJa": "ニッカ カフェモルト",
+   "readingKana": "ニッカ カフェモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1363",
+   "nameJa": "宮城峡 アップルブランデーウッドフィニッシュ",
+   "readingKana": "ミヤギキョウ アップルブランデーウッドフィニッシュ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1364",
+   "nameJa": "響 17年",
+   "readingKana": "ヒビキ ジュウナナネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1365",
+   "nameJa": "知多",
+   "readingKana": "チタ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1366",
+   "nameJa": "波門崎 12年 梅酒カスクフィニッシュ",
+   "readingKana": "ハトザキ ジュウニネン ウメシュカスクフィニッシュ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1575",
+   "nameJa": "イチローズモルト＆グレーン 2019 5thアニバーサリー for TWP #7172",
+   "readingKana": "イチローズモルト アンド グレーン ニーゼロイチキュウ フィフスアニバーサリー フォー ティーダブリュピー ナナイチナナニー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1576",
+   "nameJa": "白州 12年 100周年記念",
+   "readingKana": "ハクシュウ ジュウニネン ヒャクシュウネンキネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1673",
+   "nameJa": "秩父 シングルカスク #702 2010 アスタ・モリス",
+   "readingKana": "チチブ シングルカスク ナナゼロニー ニーゼロイチゼロ アスタ モリス",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1681",
+   "nameJa": "響 ジャパニーズハーモニー 流水百花 リミテッドエディション 2021",
+   "readingKana": "ヒビキ ジャパニーズハーモニー リュウスイヒャッカ リミテッドエディション ニーゼロニーイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1682",
+   "nameJa": "響 ジャパニーズハーモニー 流水百花 リミテッドエディション 2021",
+   "readingKana": "ヒビキ ジャパニーズハーモニー リュウスイヒャッカ リミテッドエディション ニーゼロニーイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1688",
+   "nameJa": "山崎 リミテッドエディション 2022",
+   "readingKana": "ヤマザキ リミテッドエディション ニーゼロニーニー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1704",
+   "nameJa": "山崎 リミテッドエディション 2021",
+   "readingKana": "ヤマザキ リミテッドエディション ニーゼロニーイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:1872",
+   "nameJa": "イチローズモルト＆グレーン 2020",
+   "readingKana": "イチローズモルト アンド グレーン ニーゼロニーゼロ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2038",
+   "nameJa": "響 ジャパニーズハーモニー マスターズセレクト リミテッドエディション",
+   "readingKana": "ヒビキ ジャパニーズハーモニー マスターズセレクト リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2039",
+   "nameJa": "響 ジャパニーズハーモニー 流水百花 リミテッドエディション 2021",
+   "readingKana": "ヒビキ ジャパニーズハーモニー リュウスイヒャッカ リミテッドエディション ニーゼロニーイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2054",
+   "nameJa": "竹鶴 ピュアモルト",
+   "readingKana": "タケツル ピュアモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2055",
+   "nameJa": "ニッカ 40周年 フロム・ザ・バレル エクストラマリアージュ",
+   "readingKana": "ニッカ ヨンジュッシュウネン フロム ザ バレル エクストラマリアージュ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2057",
+   "nameJa": "響 21年",
+   "readingKana": "ヒビキ ニジュウイチネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2059",
+   "nameJa": "宮城峡 シングルモルト",
+   "readingKana": "ミヤギキョウ シングルモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2060",
+   "nameJa": "宮城峡 ピーテッド 2021",
+   "readingKana": "ミヤギキョウ ピーテッド ニーゼロニーイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2061",
+   "nameJa": "富士 シングルグレーン",
+   "readingKana": "フジ シングルグレーン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2062",
+   "nameJa": "富士 シングルブレンデッド",
+   "readingKana": "フジ シングルブレンデッド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2063",
+   "nameJa": "富士 シングルモルト",
+   "readingKana": "フジ シングルモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2064",
+   "nameJa": "山桜 ブレンデッド",
+   "readingKana": "ヤマザクラ ブレンデッド",
+   "aliases": [
+    "山桜"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2349",
+   "nameJa": "白州 18年 サントリー100周年記念",
+   "readingKana": "ハクシュウ ジュウハチネン サントリー ヒャクシュウネンキネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2364",
+   "nameJa": "イチローズモルト ダブルディスティラリーズ",
+   "readingKana": "イチローズモルト ダブルディスティラリーズ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2366",
+   "nameJa": "イチローズモルト＆グレーン ワールドブレンデッド ブルーラベル リミテッドエディション",
+   "readingKana": "イチローズモルト アンド グレーン ワールドブレンデッド ブルーラベル リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2371",
+   "nameJa": "イチローズモルト＆グレーン ホワイトラベル",
+   "readingKana": "イチローズモルト アンド グレーン ホワイトラベル",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2425",
+   "nameJa": "山崎 35年",
+   "readingKana": "ヤマザキ サンジュウゴネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2445",
+   "nameJa": "響 30年 リミテッドエディション",
+   "readingKana": "ヒビキ サンジュウネン リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2457",
+   "nameJa": "スーパーニッカ レアオールド",
+   "readingKana": "スーパーニッカ レアオールド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2458",
+   "nameJa": "余市 バーボンウッドフィニッシュ",
+   "readingKana": "ヨイチ バーボンウッドフィニッシュ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2459",
+   "nameJa": "宮城峡 バーボンウッドフィニッシュ",
+   "readingKana": "ミヤギキョウ バーボンウッドフィニッシュ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2460",
+   "nameJa": "余市 シェリーウッドフィニッシュ",
+   "readingKana": "ヨイチ シェリーウッドフィニッシュ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2461",
+   "nameJa": "宮城峡 シェリーウッドフィニッシュ",
+   "readingKana": "ミヤギキョウ シェリーウッドフィニッシュ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2477",
+   "nameJa": "響 17年 ゴールデンラベル リミテッドエディション",
+   "readingKana": "ヒビキ ジュウナナネン ゴールデンラベル リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2478",
+   "nameJa": "響 21年 花鳥風月 リミテッドエディション",
+   "readingKana": "ヒビキ ニジュウイチネン カチョウフウゲツ リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2483",
+   "nameJa": "ニッカ ピュアモルト レッド",
+   "readingKana": "ニッカ ピュアモルト レッド",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2484",
+   "nameJa": "明石 ブレンデッド",
+   "readingKana": "アカシ ブレンデッド",
+   "aliases": [
+    "あかし"
+   ],
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2757",
+   "nameJa": "響 17年 リミテッドエディション",
+   "readingKana": "ヒビキ ジュウナナネン リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:2974",
+   "nameJa": "イチローズモルト 秩父 ロンドンエディション 2025",
+   "readingKana": "イチローズモルト チチブ ロンドンエディション ニーゼロニーゴ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3046",
+   "nameJa": "秩父 パリエディション 2018 リミテッドエディション",
+   "readingKana": "チチブ パリエディション ニーゼロイチハチ リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3688",
+   "nameJa": "山崎 18年 ミズナラカスク 2025エディション",
+   "readingKana": "ヤマザキ ジュウハチネン ミズナラカスク ニーゼロニーゴ エディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3712",
+   "nameJa": "イチローズモルト 秩父 ロンドンエディション 2022",
+   "readingKana": "イチローズモルト チチブ ロンドンエディション ニーゼロニーニー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3714",
+   "nameJa": "ニッカ フロム・ザ・バレル シルエットパック",
+   "readingKana": "ニッカ フロム ザ バレル シルエットパック",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3717",
+   "nameJa": "イチローズモルト 秩父 パリエディション 2019",
+   "readingKana": "イチローズモルト チチブ パリエディション ニーゼロイチキュウ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3719",
+   "nameJa": "山崎 リミテッドエディション 2021",
+   "readingKana": "ヤマザキ リミテッドエディション ニーゼロニーイチ",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3720",
+   "nameJa": "山崎 リミテッドエディション 2023",
+   "readingKana": "ヤマザキ リミテッドエディション ニーゼロニーサン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3722",
+   "nameJa": "余市 ノンピーテッド ニッカ・ディスカバリー",
+   "readingKana": "ヨイチ ノンピーテッド ニッカ ディスカバリー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3723",
+   "nameJa": "余市 アロマティックイースト ニッカ・ディスカバリー",
+   "readingKana": "ヨイチ アロマティックイースト ニッカ ディスカバリー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3724",
+   "nameJa": "宮城峡 アロマティックイースト ニッカ・ディスカバリー",
+   "readingKana": "ミヤギキョウ アロマティックイースト ニッカ ディスカバリー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3725",
+   "nameJa": "ザ・グレーン ニッカ・ディスカバリー",
+   "readingKana": "ザ グレーン ニッカ ディスカバリー",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3726",
+   "nameJa": "ニッカ ナインディケイズ 90周年記念 リミテッドエディション",
+   "readingKana": "ニッカ ナインディケイズ キュウジュッシュウネンキネン リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3727",
+   "nameJa": "余市 10年",
+   "readingKana": "ヨイチ ジュウネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3728",
+   "nameJa": "嘉之助 シングルモルト",
+   "readingKana": "カノスケ シングルモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3729",
+   "nameJa": "倉吉 ピュアモルト",
+   "readingKana": "クラヨシ ピュアモルト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3730",
+   "nameJa": "倉吉 ピュアモルト シェリーカスク",
+   "readingKana": "クラヨシ ピュアモルト シェリーカスク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3731",
+   "nameJa": "倉吉 松井 サクラ シングルカスク 5年",
+   "readingKana": "クラヨシ マツイ サクラ シングルカスク ゴネン",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3732",
+   "nameJa": "マルス 駒ヶ岳 2022エディション",
+   "readingKana": "マルス コマガタケ ニーゼロニーニー エディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3733",
+   "nameJa": "マルス ザ・Y.A. #1 リミテッドエディション",
+   "readingKana": "マルス ザ ワイエー ナンバーワン リミテッドエディション",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3960",
+   "nameJa": "軽井沢 19年 ザット・ブティック・ウイスキー・カンパニー バッチ#1",
+   "readingKana": "カルイザワ ジュウキュウネン ザット ブティック ウイスキー カンパニー バッチ ナンバーワン",
+   "note": "ボトラー名カタカナ推定",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:3998",
+   "nameJa": "イチローズモルト 秩父 ロンドンエディション 2026",
+   "readingKana": "イチローズモルト チチブ ロンドンエディション ニーゼロニー ロク",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:4224",
+   "nameJa": "真珠 8年 ブレンデッド",
+   "readingKana": "シンジュ ハチネン ブレンデッド",
+   "aliases": [
+    "シンジュ"
+   ],
+   "note": "Shinju=真珠と推定（指示の例示による）",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  },
+  {
+   "id": "whisky:4244",
+   "nameJa": "ニッカ ピュアモルト ホワイト",
+   "readingKana": "ニッカ ピュアモルト ホワイト",
+   "source": "日本で通用する表記・読み（公式サイト・国内流通表記をWeb確認、2026-12-24）。推定分はnoteに明記",
+   "verifiedAt": "2026-12-24"
+  }
+ ]
+}
