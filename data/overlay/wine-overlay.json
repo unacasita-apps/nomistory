@@ -1,0 +1,4930 @@
+{
+ "schemaVersion": 1,
+ "genre": "wine",
+ "note": "自前上乗せ辞書（ワイン）。LWIN由来の英語表記辞書に、産地・地区・生産者・品種・色・格付け・スタイル・国名の日本語名と読みを足す。名称と読みの事実のみ、説明文転載なし。185,968件全部への個別付与ではなく、産地・生産者単位の辞書として持ち、配下の全ワインへ継承する。",
+ "dictionarySchema": {
+  "decidedAt": "2026-12-24",
+  "note": "data/wine.json トップレベルの japaneseNames にそのまま埋め込まれる。キーは items[] の region / subRegion / producer / color / classification / style / country の値、varieties は name/wineName 内に現れる品種表記と完全一致。各値は nameJa（日本語表示名）と readingKana（読みカナ、検索用）。",
+  "fields": {
+   "regions": "region値→日本語名・読み",
+   "subRegions": "subRegion値→日本語名・読み",
+   "producers": "producer値→日本語名・読み（著名生産者のみ）",
+   "varieties": "品種表記→日本語名・読み（name/wineName内の部分一致で検索に使う）",
+   "colors": "color値→日本語名・読み",
+   "classifications": "classification値→日本語名・読み",
+   "styles": "style値→日本語名・読み",
+   "countries": "country ISOコード→日本語名・読み"
+  },
+  "mergeRules": {
+   "search": "検索対象は name / producer / wineName / region / subRegion の英語表記に加え、辞書引きした nameJa / readingKana の全部。かな正規化（ひらがな→カタカナ、中黒・長音等の揺れ吸収）で照合する。例: ボルドー→region=Bordeaux の全件、シャトー・マルゴー→producer=Chateau Margaux の全件、シャルドネ→name/wineNameに Chardonnay を含む全件",
+   "display": "産地・地区・生産者は日本語名を主表示し英語表記を併記できる。辞書に無い値は英語表記のまま表示し、空欄にしない",
+   "inheritance": "産地・生産者単位の辞書引きで配下全件に効く。item自体には日本語項目を持たせない（185,968件への重複付与による肥大化回避）"
+  }
+ },
+ "source": "日本語表記は日本国内で定着したカタカナ表記（事実）に基づく自前作成。説明文・画像・価格・評価は含まない。",
+ "verifiedAt": "2026-12-24",
+ "regions": {
+  "Burgundy": {
+   "nameJa": "ブルゴーニュ",
+   "readingKana": "ブルゴーニュ"
+  },
+  "California": {
+   "nameJa": "カリフォルニア",
+   "readingKana": "カリフォルニア"
+  },
+  "Bordeaux": {
+   "nameJa": "ボルドー",
+   "readingKana": "ボルドー"
+  },
+  "South Australia": {
+   "nameJa": "サウス・オーストラリア",
+   "readingKana": "サウス・オーストラリア"
+  },
+  "Alsace": {
+   "nameJa": "アルザス",
+   "readingKana": "アルザス"
+  },
+  "Champagne": {
+   "nameJa": "シャンパーニュ",
+   "readingKana": "シャンパーニュ"
+  },
+  "Piedmont": {
+   "nameJa": "ピエモンテ",
+   "readingKana": "ピエモンテ"
+  },
+  "Rhone": {
+   "nameJa": "ローヌ",
+   "readingKana": "ローヌ"
+  },
+  "Tuscany": {
+   "nameJa": "トスカーナ",
+   "readingKana": "トスカーナ"
+  },
+  "Washington": {
+   "nameJa": "ワシントン",
+   "readingKana": "ワシントン"
+  },
+  "Oregon": {
+   "nameJa": "オレゴン",
+   "readingKana": "オレゴン"
+  },
+  "Mendoza": {
+   "nameJa": "メンドーサ",
+   "readingKana": "メンドーサ"
+  },
+  "Loire": {
+   "nameJa": "ロワール",
+   "readingKana": "ロワール"
+  },
+  "Coastal Region": {
+   "nameJa": "コースタル・リージョン",
+   "readingKana": "コースタル・リージョン"
+  },
+  "Mosel": {
+   "nameJa": "モーゼル",
+   "readingKana": "モーゼル"
+  },
+  "Central Valley": {
+   "nameJa": "セントラル・ヴァレー",
+   "readingKana": "セントラル・ヴァレー"
+  },
+  "Victoria": {
+   "nameJa": "ヴィクトリア",
+   "readingKana": "ヴィクトリア"
+  },
+  "Sicily": {
+   "nameJa": "シチリア",
+   "readingKana": "シチリア"
+  },
+  "Niederosterreich": {
+   "nameJa": "ニーダーエスターライヒ",
+   "readingKana": "ニーダーエスターライヒ"
+  },
+  "Languedoc": {
+   "nameJa": "ラングドック",
+   "readingKana": "ラングドック"
+  },
+  "Veneto": {
+   "nameJa": "ヴェネト",
+   "readingKana": "ヴェネト"
+  },
+  "Castilla y Leon": {
+   "nameJa": "カスティーリャ・イ・レオン",
+   "readingKana": "カスティーリャ・イ・レオン"
+  },
+  "Beaujolais": {
+   "nameJa": "ボージョレ",
+   "readingKana": "ボージョレ"
+  },
+  "Western Australia": {
+   "nameJa": "ウェスタン・オーストラリア",
+   "readingKana": "ウェスタン・オーストラリア"
+  },
+  "Rioja": {
+   "nameJa": "リオハ",
+   "readingKana": "リオハ"
+  },
+  "British Columbia": {
+   "nameJa": "ブリティッシュ・コロンビア",
+   "readingKana": "ブリティッシュ・コロンビア"
+  },
+  "Ontario": {
+   "nameJa": "オンタリオ",
+   "readingKana": "オンタリオ"
+  },
+  "Marlborough": {
+   "nameJa": "マールボロ",
+   "readingKana": "マールボロ"
+  },
+  "Pfalz": {
+   "nameJa": "ファルツ",
+   "readingKana": "ファルツ"
+  },
+  "New York": {
+   "nameJa": "ニューヨーク",
+   "readingKana": "ニューヨーク"
+  },
+  "Trentino Alto Adige": {
+   "nameJa": "トレンティーノ・アルト・アディジェ",
+   "readingKana": "トレンティーノ・アルト・アディジェ"
+  },
+  "Virginia": {
+   "nameJa": "ヴァージニア",
+   "readingKana": "ヴァージニア"
+  },
+  "Provence": {
+   "nameJa": "プロヴァンス",
+   "readingKana": "プロヴァンス"
+  },
+  "Burgenland": {
+   "nameJa": "ブルゲンラント",
+   "readingKana": "ブルゲンラント"
+  },
+  "Rheingau": {
+   "nameJa": "ラインガウ",
+   "readingKana": "ラインガウ"
+  },
+  "Catalunya": {
+   "nameJa": "カタルーニャ",
+   "readingKana": "カタルーニャ"
+  },
+  "Friuli Venezia Giulia": {
+   "nameJa": "フリウリ・ヴェネツィア・ジューリア",
+   "readingKana": "フリウリ・ヴェネツィア・ジューリア"
+  },
+  "Douro": {
+   "nameJa": "ドウロ",
+   "readingKana": "ドウロ"
+  },
+  "Sud Ouest": {
+   "nameJa": "シュド・ウエスト",
+   "readingKana": "シュド・ウエスト"
+  },
+  "Jura": {
+   "nameJa": "ジュラ",
+   "readingKana": "ジュラ"
+  },
+  "Puglia": {
+   "nameJa": "プーリア",
+   "readingKana": "プーリア"
+  },
+  "Rheinhessen": {
+   "nameJa": "ラインヘッセン",
+   "readingKana": "ラインヘッセン"
+  },
+  "England": {
+   "nameJa": "イングランド",
+   "readingKana": "イングランド"
+  },
+  "Pays d'Oc": {
+   "nameJa": "ペイ・ドック",
+   "readingKana": "ペイ・ドック"
+  },
+  "Porto": {
+   "nameJa": "ポルト",
+   "readingKana": "ポルト"
+  },
+  "Moselle Luxembourgeoise": {
+   "nameJa": "モーゼル・リュクサンブールジョワーズ",
+   "readingKana": "モーゼル・リュクサンブールジョワーズ"
+  },
+  "New South Wales": {
+   "nameJa": "ニューサウスウェールズ",
+   "readingKana": "ニューサウスウェールズ"
+  },
+  "Campania": {
+   "nameJa": "カンパーニア",
+   "readingKana": "カンパーニア"
+  },
+  "Walla Walla Valley": {
+   "nameJa": "ワラワラ・ヴァレー",
+   "readingKana": "ワラワラ・ヴァレー"
+  },
+  "Hawke's Bay": {
+   "nameJa": "ホークス・ベイ",
+   "readingKana": "ホークス・ベイ"
+  },
+  "Western Cape": {
+   "nameJa": "ウェスタン・ケープ",
+   "readingKana": "ウェスタン・ケープ"
+  },
+  "Andalucia": {
+   "nameJa": "アンダルシア",
+   "readingKana": "アンダルシア"
+  },
+  "Galicia": {
+   "nameJa": "ガリシア",
+   "readingKana": "ガリシア"
+  },
+  "Cape South Coast": {
+   "nameJa": "ケープ・サウス・コースト",
+   "readingKana": "ケープ・サウス・コースト"
+  },
+  "Lombardia": {
+   "nameJa": "ロンバルディア",
+   "readingKana": "ロンバルディア"
+  },
+  "Prosecco": {
+   "nameJa": "プロセッコ",
+   "readingKana": "プロセッコ"
+  },
+  "Roussillon": {
+   "nameJa": "ルーション",
+   "readingKana": "ルーション"
+  },
+  "Nahe": {
+   "nameJa": "ナーエ",
+   "readingKana": "ナーエ"
+  },
+  "Baden": {
+   "nameJa": "バーデン",
+   "readingKana": "バーデン"
+  },
+  "Central Otago": {
+   "nameJa": "セントラル・オタゴ",
+   "readingKana": "セントラル・オタゴ"
+  },
+  "Madeira": {
+   "nameJa": "マデイラ",
+   "readingKana": "マデイラ"
+  },
+  "Aconcagua": {
+   "nameJa": "アコンカグア",
+   "readingKana": "アコンカグア"
+  },
+  "Abruzzo": {
+   "nameJa": "アブルッツォ",
+   "readingKana": "アブルッツォ"
+  },
+  "Arizona": {
+   "nameJa": "アリゾナ",
+   "readingKana": "アリゾナ"
+  },
+  "Castilla La Mancha": {
+   "nameJa": "カスティーリャ・ラ・マンチャ",
+   "readingKana": "カスティーリャ・ラ・マンチャ"
+  },
+  "Tasmania": {
+   "nameJa": "タスマニア",
+   "readingKana": "タスマニア"
+  },
+  "Baja California": {
+   "nameJa": "バハ・カリフォルニア",
+   "readingKana": "バハ・カリフォルニア"
+  },
+  "Lazio": {
+   "nameJa": "ラツィオ",
+   "readingKana": "ラツィオ"
+  },
+  "Steiermark": {
+   "nameJa": "シュタイヤーマルク",
+   "readingKana": "シュタイヤーマルク"
+  },
+  "Sardinia": {
+   "nameJa": "サルデーニャ",
+   "readingKana": "サルデーニャ"
+  },
+  "Texas": {
+   "nameJa": "テキサス",
+   "readingKana": "テキサス"
+  },
+  "Umbria": {
+   "nameJa": "ウンブリア",
+   "readingKana": "ウンブリア"
+  },
+  "Aragon": {
+   "nameJa": "アラゴン",
+   "readingKana": "アラゴン"
+  },
+  "Valencia": {
+   "nameJa": "バレンシア",
+   "readingKana": "バレンシア"
+  },
+  "Alentejano": {
+   "nameJa": "アレンテジャーノ",
+   "readingKana": "アレンテジャーノ"
+  },
+  "South Eastern Australia": {
+   "nameJa": "サウス・イースタン・オーストラリア",
+   "readingKana": "サウス・イースタン・オーストラリア"
+  },
+  "Marche": {
+   "nameJa": "マルケ",
+   "readingKana": "マルケ"
+  },
+  "Valais": {
+   "nameJa": "ヴァレー",
+   "readingKana": "ヴァレー"
+  },
+  "Emilia Romagna": {
+   "nameJa": "エミリア・ロマーニャ",
+   "readingKana": "エミリア・ロマーニャ"
+  },
+  "Cava": {
+   "nameJa": "カヴァ",
+   "readingKana": "カヴァ"
+  },
+  "Savoie": {
+   "nameJa": "サヴォワ",
+   "readingKana": "サヴォワ"
+  },
+  "Dao": {
+   "nameJa": "ダン",
+   "readingKana": "ダン"
+  },
+  "Tokaj": {
+   "nameJa": "トカイ",
+   "readingKana": "トカイ"
+  },
+  "Wairarapa": {
+   "nameJa": "ワイララパ",
+   "readingKana": "ワイララパ"
+  },
+  "Alentejo": {
+   "nameJa": "アレンテージョ",
+   "readingKana": "アレンテージョ"
+  },
+  "Primorska": {
+   "nameJa": "プリモルスカ",
+   "readingKana": "プリモルスカ"
+  },
+  "Navarra": {
+   "nameJa": "ナバラ",
+   "readingKana": "ナバラ"
+  },
+  "Canterbury": {
+   "nameJa": "カンタベリー",
+   "readingKana": "カンタベリー"
+  },
+  "Lisboa": {
+   "nameJa": "リスボア",
+   "readingKana": "リスボア"
+  },
+  "Patagonia": {
+   "nameJa": "パタゴニア",
+   "readingKana": "パタゴニア"
+  },
+  "Franken": {
+   "nameJa": "フランケン",
+   "readingKana": "フランケン"
+  },
+  "Cotes Catalanes": {
+   "nameJa": "コート・カタラーヌ",
+   "readingKana": "コート・カタラーヌ"
+  },
+  "Auckland": {
+   "nameJa": "オークランド",
+   "readingKana": "オークランド"
+  },
+  "Nelson": {
+   "nameJa": "ネルソン",
+   "readingKana": "ネルソン"
+  },
+  "Vinho Verde": {
+   "nameJa": "ヴィーニョ・ヴェルデ",
+   "readingKana": "ヴィーニョ・ヴェルデ"
+  },
+  "Corsica": {
+   "nameJa": "コルシカ",
+   "readingKana": "コルシカ"
+  },
+  "Delle Venezie": {
+   "nameJa": "デッレ・ヴェネツィエ",
+   "readingKana": "デッレ・ヴェネツィエ"
+  },
+  "Coquimbo": {
+   "nameJa": "コキンボ",
+   "readingKana": "コキンボ"
+  },
+  "Salta": {
+   "nameJa": "サルタ",
+   "readingKana": "サルタ"
+  },
+  "Wurttemberg": {
+   "nameJa": "ヴュルテンベルク",
+   "readingKana": "ヴュルテンベルク"
+  },
+  "Basilicata": {
+   "nameJa": "バジリカータ",
+   "readingKana": "バジリカータ"
+  },
+  "Bairrada": {
+   "nameJa": "バイラーダ",
+   "readingKana": "バイラーダ"
+  },
+  "Graubunden": {
+   "nameJa": "グラウビュンデン",
+   "readingKana": "グラウビュンデン"
+  },
+  "Jumilla": {
+   "nameJa": "フミーリャ",
+   "readingKana": "フミーリャ"
+  },
+  "Macedonia": {
+   "nameJa": "マケドニア",
+   "readingKana": "マケドニア"
+  },
+  "Nova Scotia": {
+   "nameJa": "ノヴァ・スコシア",
+   "readingKana": "ノヴァ・スコシア"
+  },
+  "Quebec": {
+   "nameJa": "ケベック",
+   "readingKana": "ケベック"
+  },
+  "Aegean Islands": {
+   "nameJa": "エーゲ海諸島",
+   "readingKana": "エーゲカイショトウ"
+  },
+  "Ahr": {
+   "nameJa": "アール",
+   "readingKana": "アール"
+  },
+  "Vigneti delle Dolomiti": {
+   "nameJa": "ヴィニェーティ・デッレ・ドロミーティ",
+   "readingKana": "ヴィニェーティ・デッレ・ドロミーティ"
+  },
+  "San Juan": {
+   "nameJa": "サン・フアン",
+   "readingKana": "サン・フアン"
+  },
+  "Calabria": {
+   "nameJa": "カラブリア",
+   "readingKana": "カラブリア"
+  },
+  "Queensland": {
+   "nameJa": "クイーンズランド",
+   "readingKana": "クイーンズランド"
+  },
+  "Missouri": {
+   "nameJa": "ミズーリ",
+   "readingKana": "ミズーリ"
+  },
+  "Peninsula de Setubal": {
+   "nameJa": "ペニンスラ・デ・セトゥーバル",
+   "readingKana": "ペニンスラ・デ・セトゥーバル"
+  },
+  "Galilee": {
+   "nameJa": "ガリラヤ",
+   "readingKana": "ガリラヤ"
+  },
+  "Balearic Islands": {
+   "nameJa": "バレアレス諸島",
+   "readingKana": "バレアレスショトウ"
+  },
+  "Gisborne": {
+   "nameJa": "ギズボーン",
+   "readingKana": "ギズボーン"
+  },
+  "Mediterranee": {
+   "nameJa": "メディテラネ",
+   "readingKana": "メディテラネ"
+  },
+  "Valle d'Aosta": {
+   "nameJa": "ヴァッレ・ダオスタ",
+   "readingKana": "ヴァッレ・ダオスタ"
+  },
+  "Peloponnese": {
+   "nameJa": "ペロポネソス",
+   "readingKana": "ペロポネソス"
+  },
+  "Ticino": {
+   "nameJa": "ティチーノ",
+   "readingKana": "ティチーノ"
+  },
+  "Vaud": {
+   "nameJa": "ヴォー",
+   "readingKana": "ヴォー"
+  },
+  "Kakheti": {
+   "nameJa": "カヘティ",
+   "readingKana": "カヘティ"
+  },
+  "Bekaa Valley": {
+   "nameJa": "ベッカー・ヴァレー",
+   "readingKana": "ベッカー・ヴァレー"
+  },
+  "Canary Islands": {
+   "nameJa": "カナリア諸島",
+   "readingKana": "カナリアショトウ"
+  },
+  "Wien": {
+   "nameJa": "ウィーン",
+   "readingKana": "ウィーン"
+  },
+  "Tejo": {
+   "nameJa": "テージョ",
+   "readingKana": "テージョ"
+  },
+  "Weinland": {
+   "nameJa": "ヴァインラント",
+   "readingKana": "ヴァインラント"
+  },
+  "Vaucluse": {
+   "nameJa": "ヴォクリューズ",
+   "readingKana": "ヴォクリューズ"
+  },
+  "Liguria": {
+   "nameJa": "リグーリア",
+   "readingKana": "リグーリア"
+  },
+  "Lugana": {
+   "nameJa": "ルガーナ",
+   "readingKana": "ルガーナ"
+  },
+  "Murcia": {
+   "nameJa": "ムルシア",
+   "readingKana": "ムルシア"
+  },
+  "Ningxia": {
+   "nameJa": "寧夏",
+   "readingKana": "ニンシャ"
+  },
+  "Olifants River": {
+   "nameJa": "オリファンツ・リヴァー",
+   "readingKana": "オリファンツ・リヴァー"
+  },
+  "Pais Vasco": {
+   "nameJa": "パイス・バスコ",
+   "readingKana": "パイス・バスコ"
+  },
+  "Valul lui Traian": {
+   "nameJa": "ヴァルル・ルイ・トライアン",
+   "readingKana": "ヴァルル・ルイ・トライアン"
+  },
+  "Madrid": {
+   "nameJa": "マドリード",
+   "readingKana": "マドリード"
+  },
+  "Algarve": {
+   "nameJa": "アルガルヴェ",
+   "readingKana": "アルガルヴェ"
+  },
+  "Extremadura": {
+   "nameJa": "エストレマドゥーラ",
+   "readingKana": "エストレマドゥーラ"
+  },
+  "Crete": {
+   "nameJa": "クレタ",
+   "readingKana": "クレタ"
+  },
+  "Tras-os-Montes": {
+   "nameJa": "トラズ・オス・モンテス",
+   "readingKana": "トラズ・オス・モンテス"
+  },
+  "New Jersey": {
+   "nameJa": "ニュージャージー",
+   "readingKana": "ニュージャージー"
+  },
+  "Judean Hills": {
+   "nameJa": "ジュディアン・ヒルズ",
+   "readingKana": "ジュディアン・ヒルズ"
+  },
+  "Idaho": {
+   "nameJa": "アイダホ",
+   "readingKana": "アイダホ"
+  },
+  "Crimea": {
+   "nameJa": "クリミア",
+   "readingKana": "クリミア"
+  },
+  "Sjalland": {
+   "nameJa": "シェラン",
+   "readingKana": "シェラン"
+  },
+  "Geneve": {
+   "nameJa": "ジュネーヴ",
+   "readingKana": "ジュネーヴ"
+  }
+ },
+ "subRegions": {
+  "Napa Valley": {
+   "nameJa": "ナパ・ヴァレー",
+   "readingKana": "ナパ・ヴァレー"
+  },
+  "Bourgogne": {
+   "nameJa": "ブルゴーニュ",
+   "readingKana": "ブルゴーニュ"
+  },
+  "Columbia Valley": {
+   "nameJa": "コロンビア・ヴァレー",
+   "readingKana": "コロンビア・ヴァレー"
+  },
+  "Paso Robles": {
+   "nameJa": "パソ・ロブレス",
+   "readingKana": "パソ・ロブレス"
+  },
+  "Barolo": {
+   "nameJa": "バローロ",
+   "readingKana": "バローロ"
+  },
+  "Willamette Valley": {
+   "nameJa": "ウィラメット・ヴァレー",
+   "readingKana": "ウィラメット・ヴァレー"
+  },
+  "Stellenbosch": {
+   "nameJa": "ステレンボッシュ",
+   "readingKana": "ステレンボッシュ"
+  },
+  "Meursault": {
+   "nameJa": "ムルソー",
+   "readingKana": "ムルソー"
+  },
+  "Chablis": {
+   "nameJa": "シャブリ",
+   "readingKana": "シャブリ"
+  },
+  "Barossa Valley": {
+   "nameJa": "バロッサ・ヴァレー",
+   "readingKana": "バロッサ・ヴァレー"
+  },
+  "McLaren Vale": {
+   "nameJa": "マクラーレン・ヴェール",
+   "readingKana": "マクラーレン・ヴェール"
+  },
+  "Gevrey-Chambertin": {
+   "nameJa": "ジュヴレ・シャンベルタン",
+   "readingKana": "ジュヴレ・シャンベルタン"
+  },
+  "Russian River Valley": {
+   "nameJa": "ロシアン・リヴァー・ヴァレー",
+   "readingKana": "ロシアン・リヴァー・ヴァレー"
+  },
+  "Chassagne-Montrachet": {
+   "nameJa": "シャサーニュ・モンラッシェ",
+   "readingKana": "シャサーニュ・モンラッシェ"
+  },
+  "Nuits-Saint-Georges": {
+   "nameJa": "ニュイ・サン・ジョルジュ",
+   "readingKana": "ニュイ・サン・ジョルジュ"
+  },
+  "Pommard": {
+   "nameJa": "ポマール",
+   "readingKana": "ポマール"
+  },
+  "Sonoma Coast": {
+   "nameJa": "ソノマ・コースト",
+   "readingKana": "ソノマ・コースト"
+  },
+  "Okanagan Valley": {
+   "nameJa": "オカナガン・ヴァレー",
+   "readingKana": "オカナガン・ヴァレー"
+  },
+  "Margaret River": {
+   "nameJa": "マーガレット・リヴァー",
+   "readingKana": "マーガレット・リヴァー"
+  },
+  "Toscana": {
+   "nameJa": "トスカーナ",
+   "readingKana": "トスカーナ"
+  },
+  "Puligny-Montrachet": {
+   "nameJa": "ピュリニー・モンラッシェ",
+   "readingKana": "ピュリニー・モンラッシェ"
+  },
+  "Alto Adige": {
+   "nameJa": "アルト・アディジェ",
+   "readingKana": "アルト・アディジェ"
+  },
+  "Sta. Rita Hills": {
+   "nameJa": "サンタ・リタ・ヒルズ",
+   "readingKana": "サンタ・リタ・ヒルズ"
+  },
+  "Uco Valley": {
+   "nameJa": "ウコ・ヴァレー",
+   "readingKana": "ウコ・ヴァレー"
+  },
+  "Beaune": {
+   "nameJa": "ボーヌ",
+   "readingKana": "ボーヌ"
+  },
+  "Chateauneuf-du-Pape": {
+   "nameJa": "シャトーヌフ・デュ・パプ",
+   "readingKana": "シャトーヌフ・デュ・パプ"
+  },
+  "Chambolle-Musigny": {
+   "nameJa": "シャンボール・ミュジニー",
+   "readingKana": "シャンボール・ミュジニー"
+  },
+  "Volnay": {
+   "nameJa": "ヴォルネー",
+   "readingKana": "ヴォルネー"
+  },
+  "Vosne-Romanee": {
+   "nameJa": "ヴォーヌ・ロマネ",
+   "readingKana": "ヴォーヌ・ロマネ"
+  },
+  "Yakima Valley": {
+   "nameJa": "ヤキマ・ヴァレー",
+   "readingKana": "ヤキマ・ヴァレー"
+  },
+  "Sancerre": {
+   "nameJa": "サンセール",
+   "readingKana": "サンセール"
+  },
+  "Cotes du Rhone": {
+   "nameJa": "コート・デュ・ローヌ",
+   "readingKana": "コート・デュ・ローヌ"
+  },
+  "Adelaide Hills": {
+   "nameJa": "アデレード・ヒルズ",
+   "readingKana": "アデレード・ヒルズ"
+  },
+  "Ribera del Duero": {
+   "nameJa": "リベラ・デル・ドゥエロ",
+   "readingKana": "リベラ・デル・ドゥエロ"
+  },
+  "Santa Barbara County": {
+   "nameJa": "サンタ・バーバラ・カウンティ",
+   "readingKana": "サンタ・バーバラ・カウンティ"
+  },
+  "Finger Lakes": {
+   "nameJa": "フィンガー・レイクス",
+   "readingKana": "フィンガー・レイクス"
+  },
+  "Terre Siciliane": {
+   "nameJa": "テッレ・シチリアーネ",
+   "readingKana": "テッレ・シチリアーネ"
+  },
+  "Chianti Classico": {
+   "nameJa": "キャンティ・クラッシコ",
+   "readingKana": "キャンティ・クラッシコ"
+  },
+  "Langhe": {
+   "nameJa": "ランゲ",
+   "readingKana": "ランゲ"
+  },
+  "Barbaresco": {
+   "nameJa": "バルバレスコ",
+   "readingKana": "バルバレスコ"
+  },
+  "Cotes de Provence": {
+   "nameJa": "コート・ド・プロヴァンス",
+   "readingKana": "コート・ド・プロヴァンス"
+  },
+  "Brunello di Montalcino": {
+   "nameJa": "ブルネッロ・ディ・モンタルチーノ",
+   "readingKana": "ブルネッロ・ディ・モンタルチーノ"
+  },
+  "Yarra Valley": {
+   "nameJa": "ヤラ・ヴァレー",
+   "readingKana": "ヤラ・ヴァレー"
+  },
+  "Saint-Emilion Grand Cru": {
+   "nameJa": "サンテミリオン・グラン・クリュ",
+   "readingKana": "サンテミリオン・グラン・クリュ"
+  },
+  "Savigny-les-Beaune": {
+   "nameJa": "サヴィニー・レ・ボーヌ",
+   "readingKana": "サヴィニー・レ・ボーヌ"
+  },
+  "Sonoma County": {
+   "nameJa": "ソノマ・カウンティ",
+   "readingKana": "ソノマ・カウンティ"
+  },
+  "Corton": {
+   "nameJa": "コルトン",
+   "readingKana": "コルトン"
+  },
+  "Santa Ynez Valley": {
+   "nameJa": "サンタ・イネス・ヴァレー",
+   "readingKana": "サンタ・イネス・ヴァレー"
+  },
+  "Colchagua Valley": {
+   "nameJa": "コルチャグア・ヴァレー",
+   "readingKana": "コルチャグア・ヴァレー"
+  },
+  "Bordeaux Superieur": {
+   "nameJa": "ボルドー・シュペリュール",
+   "readingKana": "ボルドー・シュペリュール"
+  },
+  "Los Carneros": {
+   "nameJa": "ロス・カーネロス",
+   "readingKana": "ロス・カーネロス"
+  },
+  "Red Mountain": {
+   "nameJa": "レッド・マウンテン",
+   "readingKana": "レッド・マウンテン"
+  },
+  "Santenay": {
+   "nameJa": "サントネー",
+   "readingKana": "サントネー"
+  },
+  "Niagara Peninsula": {
+   "nameJa": "ナイアガラ・ペニンシュラ",
+   "readingKana": "ナイアガラ・ペニンシュラ"
+  },
+  "Wachau": {
+   "nameJa": "ヴァッハウ",
+   "readingKana": "ヴァッハウ"
+  },
+  "Clare Valley": {
+   "nameJa": "クレア・ヴァレー",
+   "readingKana": "クレア・ヴァレー"
+  },
+  "Jerez": {
+   "nameJa": "ヘレス",
+   "readingKana": "ヘレス"
+  },
+  "Saint-Aubin": {
+   "nameJa": "サントーバン",
+   "readingKana": "サントーバン"
+  },
+  "Santa Maria Valley": {
+   "nameJa": "サンタ・マリア・ヴァレー",
+   "readingKana": "サンタ・マリア・ヴァレー"
+  },
+  "Cremant d'Alsace": {
+   "nameJa": "クレマン・ダルザス",
+   "readingKana": "クレマン・ダルザス"
+  },
+  "Pouilly-Fuisse": {
+   "nameJa": "プイィ・フュイッセ",
+   "readingKana": "プイィ・フュイッセ"
+  },
+  "Swartland": {
+   "nameJa": "スワートランド",
+   "readingKana": "スワートランド"
+  },
+  "Bourgogne Aligote": {
+   "nameJa": "ブルゴーニュ・アリゴテ",
+   "readingKana": "ブルゴーニュ・アリゴテ"
+  },
+  "Barbera d'Alba": {
+   "nameJa": "バルベーラ・ダルバ",
+   "readingKana": "バルベーラ・ダルバ"
+  },
+  "Maipo Valley": {
+   "nameJa": "マイポ・ヴァレー",
+   "readingKana": "マイポ・ヴァレー"
+  },
+  "Maule Valley": {
+   "nameJa": "マウレ・ヴァレー",
+   "readingKana": "マウレ・ヴァレー"
+  },
+  "Eola-Amity Hills": {
+   "nameJa": "エオラ・アミティ・ヒルズ",
+   "readingKana": "エオラ・アミティ・ヒルズ"
+  },
+  "Saint-Emilion": {
+   "nameJa": "サンテミリオン",
+   "readingKana": "サンテミリオン"
+  },
+  "Graves": {
+   "nameJa": "グラーヴ",
+   "readingKana": "グラーヴ"
+  },
+  "Sicilia": {
+   "nameJa": "シチリア",
+   "readingKana": "シチリア"
+  },
+  "Dundee Hills": {
+   "nameJa": "ダンディー・ヒルズ",
+   "readingKana": "ダンディー・ヒルズ"
+  },
+  "Morey-Saint-Denis": {
+   "nameJa": "モレ・サン・ドニ",
+   "readingKana": "モレ・サン・ドニ"
+  },
+  "Cotes du Jura": {
+   "nameJa": "コート・デュ・ジュラ",
+   "readingKana": "コート・デュ・ジュラ"
+  },
+  "Saint-Joseph": {
+   "nameJa": "サン・ジョセフ",
+   "readingKana": "サン・ジョセフ"
+  },
+  "Santa Lucia Highlands": {
+   "nameJa": "サンタ・ルシア・ハイランズ",
+   "readingKana": "サンタ・ルシア・ハイランズ"
+  },
+  "Central Coast": {
+   "nameJa": "セントラル・コースト",
+   "readingKana": "セントラル・コースト"
+  },
+  "Amarone della Valpolicella": {
+   "nameJa": "アマローネ・デッラ・ヴァルポリチェッラ",
+   "readingKana": "アマローネ・デッラ・ヴァルポリチェッラ"
+  },
+  "Anderson Valley": {
+   "nameJa": "アンダーソン・ヴァレー",
+   "readingKana": "アンダーソン・ヴァレー"
+  },
+  "Macon": {
+   "nameJa": "マコン",
+   "readingKana": "マコン"
+  },
+  "Hunter Valley": {
+   "nameJa": "ハンター・ヴァレー",
+   "readingKana": "ハンター・ヴァレー"
+  },
+  "Haut-Medoc": {
+   "nameJa": "オー・メドック",
+   "readingKana": "オー・メドック"
+  },
+  "Medoc": {
+   "nameJa": "メドック",
+   "readingKana": "メドック"
+  },
+  "Sonoma Valley": {
+   "nameJa": "ソノマ・ヴァレー",
+   "readingKana": "ソノマ・ヴァレー"
+  },
+  "Barossa": {
+   "nameJa": "バロッサ",
+   "readingKana": "バロッサ"
+  },
+  "Rias Baixas": {
+   "nameJa": "リアス・バイシャス",
+   "readingKana": "リアス・バイシャス"
+  },
+  "Alexander Valley": {
+   "nameJa": "アレキサンダー・ヴァレー",
+   "readingKana": "アレキサンダー・ヴァレー"
+  },
+  "Horse Heaven Hills": {
+   "nameJa": "ホース・ヘヴン・ヒルズ",
+   "readingKana": "ホース・ヘヴン・ヒルズ"
+  },
+  "Cote Rotie": {
+   "nameJa": "コート・ロティ",
+   "readingKana": "コート・ロティ"
+  },
+  "Mercurey": {
+   "nameJa": "メルキュレー",
+   "readingKana": "メルキュレー"
+  },
+  "Friuli Colli Orientali": {
+   "nameJa": "フリウリ・コッリ・オリエンターリ",
+   "readingKana": "フリウリ・コッリ・オリエンターリ"
+  },
+  "Oakville": {
+   "nameJa": "オークヴィル",
+   "readingKana": "オークヴィル"
+  },
+  "Crozes-Hermitage": {
+   "nameJa": "クローズ・エルミタージュ",
+   "readingKana": "クローズ・エルミタージュ"
+  },
+  "Arbois": {
+   "nameJa": "アルボワ",
+   "readingKana": "アルボワ"
+  },
+  "Lodi": {
+   "nameJa": "ローダイ",
+   "readingKana": "ローダイ"
+  },
+  "Pomerol": {
+   "nameJa": "ポムロール",
+   "readingKana": "ポムロール"
+  },
+  "Salento": {
+   "nameJa": "サレント",
+   "readingKana": "サレント"
+  },
+  "Priorat": {
+   "nameJa": "プリオラート",
+   "readingKana": "プリオラート"
+  },
+  "Sudsteiermark": {
+   "nameJa": "ズュートシュタイヤーマルク",
+   "readingKana": "ズュートシュタイヤーマルク"
+  },
+  "Yamhill-Carlton": {
+   "nameJa": "ヤムヒル・カールトン",
+   "readingKana": "ヤムヒル・カールトン"
+  },
+  "Casablanca Valley": {
+   "nameJa": "カサブランカ・ヴァレー",
+   "readingKana": "カサブランカ・ヴァレー"
+  },
+  "Marsannay": {
+   "nameJa": "マルサネー",
+   "readingKana": "マルサネー"
+  },
+  "Clos de Vougeot": {
+   "nameJa": "クロ・ド・ヴージョ",
+   "readingKana": "クロ・ド・ヴージョ"
+  },
+  "Eden Valley": {
+   "nameJa": "イーデン・ヴァレー",
+   "readingKana": "イーデン・ヴァレー"
+  },
+  "Aloxe-Corton": {
+   "nameJa": "アロース・コルトン",
+   "readingKana": "アロース・コルトン"
+  },
+  "Pessac-Leognan": {
+   "nameJa": "ペサック・レオニャン",
+   "readingKana": "ペサック・レオニャン"
+  },
+  "Sauternes": {
+   "nameJa": "ソーテルヌ",
+   "readingKana": "ソーテルヌ"
+  },
+  "Lujan de Cuyo": {
+   "nameJa": "ルハン・デ・クージョ",
+   "readingKana": "ルハン・デ・クージョ"
+  },
+  "Santa Cruz Mountains": {
+   "nameJa": "サンタ・クルーズ・マウンテンズ",
+   "readingKana": "サンタ・クルーズ・マウンテンズ"
+  },
+  "Rully": {
+   "nameJa": "リュリー",
+   "readingKana": "リュリー"
+  },
+  "Rutherford": {
+   "nameJa": "ラザフォード",
+   "readingKana": "ラザフォード"
+  },
+  "Cotes du Rhone Villages": {
+   "nameJa": "コート・デュ・ローヌ・ヴィラージュ",
+   "readingKana": "コート・デュ・ローヌ・ヴィラージュ"
+  },
+  "Mendocino County": {
+   "nameJa": "メンドシーノ・カウンティ",
+   "readingKana": "メンドシーノ・カウンティ"
+  },
+  "Franciacorta": {
+   "nameJa": "フランチャコルタ",
+   "readingKana": "フランチャコルタ"
+  },
+  "Bierzo": {
+   "nameJa": "ビエルソ",
+   "readingKana": "ビエルソ"
+  },
+  "Dry Creek Valley": {
+   "nameJa": "ドライ・クリーク・ヴァレー",
+   "readingKana": "ドライ・クリーク・ヴァレー"
+  },
+  "Coonawarra": {
+   "nameJa": "クナワラ",
+   "readingKana": "クナワラ"
+  },
+  "Corton-Charlemagne": {
+   "nameJa": "コルトン・シャルルマーニュ",
+   "readingKana": "コルトン・シャルルマーニュ"
+  },
+  "Pernand-Vergelesses": {
+   "nameJa": "ペルナン・ヴェルジュレス",
+   "readingKana": "ペルナン・ヴェルジュレス"
+  },
+  "Edna Valley": {
+   "nameJa": "エドナ・ヴァレー",
+   "readingKana": "エドナ・ヴァレー"
+  },
+  "North Fork of Long Island": {
+   "nameJa": "ノース・フォーク・オブ・ロング・アイランド",
+   "readingKana": "ノース・フォーク・オブ・ロング・アイランド"
+  },
+  "Rogue Valley": {
+   "nameJa": "ローグ・ヴァレー",
+   "readingKana": "ローグ・ヴァレー"
+  },
+  "Fleurie": {
+   "nameJa": "フルーリー",
+   "readingKana": "フルーリー"
+  },
+  "Morgon": {
+   "nameJa": "モルゴン",
+   "readingKana": "モルゴン"
+  },
+  "Tupungato": {
+   "nameJa": "トゥプンガート",
+   "readingKana": "トゥプンガート"
+  },
+  "Paarl": {
+   "nameJa": "パール",
+   "readingKana": "パール"
+  },
+  "Vouvray": {
+   "nameJa": "ヴーヴレ",
+   "readingKana": "ヴーヴレ"
+  },
+  "Valle de Guadalupe": {
+   "nameJa": "バジェ・デ・グアダルーペ",
+   "readingKana": "バジェ・デ・グアダルーペ"
+  },
+  "Chianti": {
+   "nameJa": "キャンティ",
+   "readingKana": "キャンティ"
+  },
+  "Touraine": {
+   "nameJa": "トゥーレーヌ",
+   "readingKana": "トゥーレーヌ"
+  },
+  "Rueda": {
+   "nameJa": "ルエダ",
+   "readingKana": "ルエダ"
+  },
+  "Texas High Plains": {
+   "nameJa": "テキサス・ハイ・プレーンズ",
+   "readingKana": "テキサス・ハイ・プレーンズ"
+  },
+  "Blaye-Cotes de Bordeaux": {
+   "nameJa": "ブライ・コート・ド・ボルドー",
+   "readingKana": "ブライ・コート・ド・ボルドー"
+  },
+  "Elgin": {
+   "nameJa": "エルギン",
+   "readingKana": "エルギン"
+  },
+  "Margaux": {
+   "nameJa": "マルゴー",
+   "readingKana": "マルゴー"
+  },
+  "Cote de Nuits-Villages": {
+   "nameJa": "コート・ド・ニュイ・ヴィラージュ",
+   "readingKana": "コート・ド・ニュイ・ヴィラージュ"
+  },
+  "Echezeaux": {
+   "nameJa": "エシェゾー",
+   "readingKana": "エシェゾー"
+  },
+  "Venezia Giulia": {
+   "nameJa": "ヴェネツィア・ジューリア",
+   "readingKana": "ヴェネツィア・ジューリア"
+  },
+  "Pouilly-Fume": {
+   "nameJa": "プイィ・フュメ",
+   "readingKana": "プイィ・フュメ"
+  },
+  "Montepulciano d'Abruzzo": {
+   "nameJa": "モンテプルチャーノ・ダブルッツォ",
+   "readingKana": "モンテプルチャーノ・ダブルッツォ"
+  },
+  "Mornington Peninsula": {
+   "nameJa": "モーニントン・ペニンシュラ",
+   "readingKana": "モーニントン・ペニンシュラ"
+  },
+  "Vin de Savoie": {
+   "nameJa": "ヴァン・ド・サヴォワ",
+   "readingKana": "ヴァン・ド・サヴォワ"
+  },
+  "Penedes": {
+   "nameJa": "ペネデス",
+   "readingKana": "ペネデス"
+  },
+  "Auxey-Duresses": {
+   "nameJa": "オーセイ・デュレス",
+   "readingKana": "オーセイ・デュレス"
+  },
+  "Beaujolais-Villages": {
+   "nameJa": "ボージョレ・ヴィラージュ",
+   "readingKana": "ボージョレ・ヴィラージュ"
+  },
+  "Toro": {
+   "nameJa": "トロ",
+   "readingKana": "トロ"
+  },
+  "Monthelie": {
+   "nameJa": "モンテリー",
+   "readingKana": "モンテリー"
+  },
+  "Monticello": {
+   "nameJa": "モンティチェロ",
+   "readingKana": "モンティチェロ"
+  },
+  "Collio": {
+   "nameJa": "コッリオ",
+   "readingKana": "コッリオ"
+  },
+  "Gigondas": {
+   "nameJa": "ジゴンダス",
+   "readingKana": "ジゴンダス"
+  },
+  "Howell Mountain": {
+   "nameJa": "ハウエル・マウンテン",
+   "readingKana": "ハウエル・マウンテン"
+  },
+  "Robertson": {
+   "nameJa": "ロバートソン",
+   "readingKana": "ロバートソン"
+  },
+  "Dolcetto d'Alba": {
+   "nameJa": "ドルチェット・ダルバ",
+   "readingKana": "ドルチェット・ダルバ"
+  },
+  "Cotes de Gascogne": {
+   "nameJa": "コート・ド・ガスコーニュ",
+   "readingKana": "コート・ド・ガスコーニュ"
+  },
+  "Cremant de Bourgogne": {
+   "nameJa": "クレマン・ド・ブルゴーニュ",
+   "readingKana": "クレマン・ド・ブルゴーニュ"
+  },
+  "Charmes-Chambertin": {
+   "nameJa": "シャルム・シャンベルタン",
+   "readingKana": "シャルム・シャンベルタン"
+  },
+  "Goriska Brda": {
+   "nameJa": "ゴリシュカ・ブルダ",
+   "readingKana": "ゴリシュカ・ブルダ"
+  },
+  "Cotes de Bourg": {
+   "nameJa": "コート・ド・ブール",
+   "readingKana": "コート・ド・ブール"
+  },
+  "Roero": {
+   "nameJa": "ロエロ",
+   "readingKana": "ロエロ"
+  },
+  "North Coast": {
+   "nameJa": "ノース・コースト",
+   "readingKana": "ノース・コースト"
+  },
+  "Conegliano Valdobbiadene Superiore": {
+   "nameJa": "コネリアーノ・ヴァルドッビアーデネ・スペリオーレ",
+   "readingKana": "コネリアーノ・ヴァルドッビアーデネ・スペリオーレ"
+  },
+  "Muscadet Sevre et Maine": {
+   "nameJa": "ミュスカデ・セーヴル・エ・メーヌ",
+   "readingKana": "ミュスカデ・セーヴル・エ・メーヌ"
+  },
+  "Moulin-a-Vent": {
+   "nameJa": "ムーラン・ナ・ヴァン",
+   "readingKana": "ムーラン・ナ・ヴァン"
+  },
+  "Rosso di Montalcino": {
+   "nameJa": "ロッソ・ディ・モンタルチーノ",
+   "readingKana": "ロッソ・ディ・モンタルチーノ"
+  },
+  "Lalande de Pomerol": {
+   "nameJa": "ラランド・ド・ポムロール",
+   "readingKana": "ラランド・ド・ポムロール"
+  },
+  "Valpolicella": {
+   "nameJa": "ヴァルポリチェッラ",
+   "readingKana": "ヴァルポリチェッラ"
+  },
+  "Castillon-Cotes de Bordeaux": {
+   "nameJa": "カスティヨン・コート・ド・ボルドー",
+   "readingKana": "カスティヨン・コート・ド・ボルドー"
+  },
+  "Saint-Veran": {
+   "nameJa": "サン・ヴェラン",
+   "readingKana": "サン・ヴェラン"
+  },
+  "Martinborough": {
+   "nameJa": "マーティンボロー",
+   "readingKana": "マーティンボロー"
+  },
+  "Anjou": {
+   "nameJa": "アンジュー",
+   "readingKana": "アンジュー"
+  },
+  "Etna Rosso": {
+   "nameJa": "エトナ・ロッソ",
+   "readingKana": "エトナ・ロッソ"
+  },
+  "Cachapoal Valley": {
+   "nameJa": "カチャポアル・ヴァレー",
+   "readingKana": "カチャポアル・ヴァレー"
+  },
+  "Barbera d'Asti": {
+   "nameJa": "バルベーラ・ダスティ",
+   "readingKana": "バルベーラ・ダスティ"
+  },
+  "St. Helena": {
+   "nameJa": "セント・ヘレナ",
+   "readingKana": "セント・ヘレナ"
+  },
+  "Bolgheri": {
+   "nameJa": "ボルゲリ",
+   "readingKana": "ボルゲリ"
+  },
+  "Monterey": {
+   "nameJa": "モントレー",
+   "readingKana": "モントレー"
+  },
+  "Chinon": {
+   "nameJa": "シノン",
+   "readingKana": "シノン"
+  },
+  "Franschhoek": {
+   "nameJa": "フランシュフック",
+   "readingKana": "フランシュフック"
+  },
+  "Minervois": {
+   "nameJa": "ミネルヴォワ",
+   "readingKana": "ミネルヴォワ"
+  },
+  "Condrieu": {
+   "nameJa": "コンドリュー",
+   "readingKana": "コンドリュー"
+  },
+  "Carinena": {
+   "nameJa": "カリニェナ",
+   "readingKana": "カリニェナ"
+  },
+  "Waipara": {
+   "nameJa": "ワイパラ",
+   "readingKana": "ワイパラ"
+  },
+  "Givry": {
+   "nameJa": "ジヴリー",
+   "readingKana": "ジヴリー"
+  },
+  "Montsant": {
+   "nameJa": "モンサン",
+   "readingKana": "モンサン"
+  },
+  "Saint-Estephe": {
+   "nameJa": "サンテステフ",
+   "readingKana": "サンテステフ"
+  },
+  "Valpolicella Ripasso": {
+   "nameJa": "ヴァルポリチェッラ・リパッソ",
+   "readingKana": "ヴァルポリチェッラ・リパッソ"
+  },
+  "Vacqueyras": {
+   "nameJa": "ヴァケラス",
+   "readingKana": "ヴァケラス"
+  },
+  "Kamptal": {
+   "nameJa": "カンプタール",
+   "readingKana": "カンプタール"
+  },
+  "Pays d'Herault": {
+   "nameJa": "ペイ・デロー",
+   "readingKana": "ペイ・デロー"
+  },
+  "Heathcote": {
+   "nameJa": "ヒースコート",
+   "readingKana": "ヒースコート"
+  },
+  "Langhorne Creek": {
+   "nameJa": "ラングホーン・クリーク",
+   "readingKana": "ラングホーン・クリーク"
+  },
+  "Saint-Romain": {
+   "nameJa": "サン・ロマン",
+   "readingKana": "サン・ロマン"
+  },
+  "Cornas": {
+   "nameJa": "コルナス",
+   "readingKana": "コルナス"
+  },
+  "Corbieres": {
+   "nameJa": "コルビエール",
+   "readingKana": "コルビエール"
+  },
+  "Fixin": {
+   "nameJa": "フィサン",
+   "readingKana": "フィサン"
+  },
+  "La Mancha": {
+   "nameJa": "ラ・マンチャ",
+   "readingKana": "ラ・マンチャ"
+  },
+  "Itata Valley": {
+   "nameJa": "イタタ・ヴァレー",
+   "readingKana": "イタタ・ヴァレー"
+  },
+  "Pauillac": {
+   "nameJa": "ポイヤック",
+   "readingKana": "ポイヤック"
+  },
+  "Walker Bay": {
+   "nameJa": "ウォーカー・ベイ",
+   "readingKana": "ウォーカー・ベイ"
+  },
+  "Saumur": {
+   "nameJa": "ソミュール",
+   "readingKana": "ソミュール"
+  },
+  "Cotes du Roussillon": {
+   "nameJa": "コート・デュ・ルーション",
+   "readingKana": "コート・デュ・ルーション"
+  },
+  "Val de Loire": {
+   "nameJa": "ヴァル・ド・ロワール",
+   "readingKana": "ヴァル・ド・ロワール"
+  },
+  "San Luis Obispo County": {
+   "nameJa": "サン・ルイス・オビスポ・カウンティ",
+   "readingKana": "サン・ルイス・オビスポ・カウンティ"
+  },
+  "Wagram": {
+   "nameJa": "ヴァグラム",
+   "readingKana": "ヴァグラム"
+  },
+  "Collines Rhodaniennes": {
+   "nameJa": "コリーヌ・ロダニエンヌ",
+   "readingKana": "コリーヌ・ロダニエンヌ"
+  },
+  "Adelaida District": {
+   "nameJa": "アデレイダ・ディストリクト",
+   "readingKana": "アデレイダ・ディストリクト"
+  },
+  "Montagne-Saint-Emilion": {
+   "nameJa": "モンターニュ・サンテミリオン",
+   "readingKana": "モンターニュ・サンテミリオン"
+  },
+  "Hermitage": {
+   "nameJa": "エルミタージュ",
+   "readingKana": "エルミタージュ"
+  },
+  "Montagny": {
+   "nameJa": "モンタニー",
+   "readingKana": "モンタニー"
+  },
+  "Ventoux": {
+   "nameJa": "ヴァントゥー",
+   "readingKana": "ヴァントゥー"
+  },
+  "Curico Valley": {
+   "nameJa": "クリコ・ヴァレー",
+   "readingKana": "クリコ・ヴァレー"
+  },
+  "Cahors": {
+   "nameJa": "カオール",
+   "readingKana": "カオール"
+  },
+  "Maremma Toscana": {
+   "nameJa": "マレンマ・トスカーナ",
+   "readingKana": "マレンマ・トスカーナ"
+  },
+  "Coteaux Bourguignons": {
+   "nameJa": "コトー・ブルギニョン",
+   "readingKana": "コトー・ブルギニョン"
+  },
+  "Kremstal": {
+   "nameJa": "クレムスタール",
+   "readingKana": "クレムスタール"
+  },
+  "Waiheke Island": {
+   "nameJa": "ワイヘケ・アイランド",
+   "readingKana": "ワイヘケ・アイランド"
+  },
+  "Gavi": {
+   "nameJa": "ガヴィ",
+   "readingKana": "ガヴィ"
+  },
+  "Willcox": {
+   "nameJa": "ウィルコックス",
+   "readingKana": "ウィルコックス"
+  },
+  "Seneca Lake": {
+   "nameJa": "セネカ・レイク",
+   "readingKana": "セネカ・レイク"
+  },
+  "Columbia Gorge": {
+   "nameJa": "コロンビア・ゴージ",
+   "readingKana": "コロンビア・ゴージ"
+  },
+  "Ribbon Ridge": {
+   "nameJa": "リボン・リッジ",
+   "readingKana": "リボン・リッジ"
+  },
+  "Chambertin": {
+   "nameJa": "シャンベルタン",
+   "readingKana": "シャンベルタン"
+  },
+  "Maranges": {
+   "nameJa": "マランジュ",
+   "readingKana": "マランジュ"
+  },
+  "Costieres de Nimes": {
+   "nameJa": "コスティエール・ド・ニーム",
+   "readingKana": "コスティエール・ド・ニーム"
+  },
+  "Soave": {
+   "nameJa": "ソアーヴェ",
+   "readingKana": "ソアーヴェ"
+  },
+  "Batard-Montrachet": {
+   "nameJa": "バタール・モンラッシェ",
+   "readingKana": "バタール・モンラッシェ"
+  },
+  "Frankland River": {
+   "nameJa": "フランクランド・リヴァー",
+   "readingKana": "フランクランド・リヴァー"
+  },
+  "Mt. Veeder": {
+   "nameJa": "マウント・ヴィーダー",
+   "readingKana": "マウント・ヴィーダー"
+  },
+  "Brouilly": {
+   "nameJa": "ブルイィ",
+   "readingKana": "ブルイィ"
+  },
+  "Monterey County": {
+   "nameJa": "モントレー・カウンティ",
+   "readingKana": "モントレー・カウンティ"
+  },
+  "Granite Belt": {
+   "nameJa": "グラナイト・ベルト",
+   "readingKana": "グラナイト・ベルト"
+  },
+  "Ladoix": {
+   "nameJa": "ラドワ",
+   "readingKana": "ラドワ"
+  },
+  "Coteaux Champenois": {
+   "nameJa": "コトー・シャンプノワ",
+   "readingKana": "コトー・シャンプノワ"
+  },
+  "Ballard Canyon": {
+   "nameJa": "バラード・キャニオン",
+   "readingKana": "バラード・キャニオン"
+  },
+  "Clos de la Roche": {
+   "nameJa": "クロ・ド・ラ・ロッシュ",
+   "readingKana": "クロ・ド・ラ・ロッシュ"
+  },
+  "Bandol": {
+   "nameJa": "バンドール",
+   "readingKana": "バンドール"
+  },
+  "Paso Robles Willow Creek District": {
+   "nameJa": "パソ・ロブレス・ウィロー・クリーク・ディストリクト",
+   "readingKana": "パソ・ロブレス・ウィロー・クリーク・ディストリクト"
+  },
+  "Saumur-Champigny": {
+   "nameJa": "ソミュール・シャンピニー",
+   "readingKana": "ソミュール・シャンピニー"
+  },
+  "Petit Chablis": {
+   "nameJa": "プティ・シャブリ",
+   "readingKana": "プティ・シャブリ"
+  },
+  "Coombsville": {
+   "nameJa": "クームズヴィル",
+   "readingKana": "クームズヴィル"
+  },
+  "Carnuntum": {
+   "nameJa": "カルヌントゥム",
+   "readingKana": "カルヌントゥム"
+  },
+  "Applegate Valley": {
+   "nameJa": "アップルゲート・ヴァレー",
+   "readingKana": "アップルゲート・ヴァレー"
+  },
+  "Stags Leap District": {
+   "nameJa": "スタッグス・リープ・ディストリクト",
+   "readingKana": "スタッグス・リープ・ディストリクト"
+  },
+  "Castilla": {
+   "nameJa": "カスティーリャ",
+   "readingKana": "カスティーリャ"
+  },
+  "Pyrenees": {
+   "nameJa": "ピレニーズ",
+   "readingKana": "ピレニーズ"
+  },
+  "Trentino": {
+   "nameJa": "トレンティーノ",
+   "readingKana": "トレンティーノ"
+  },
+  "Moscato d'Asti": {
+   "nameJa": "モスカート・ダスティ",
+   "readingKana": "モスカート・ダスティ"
+  },
+  "Bonnes Mares": {
+   "nameJa": "ボンヌ・マール",
+   "readingKana": "ボンヌ・マール"
+  },
+  "Bergerac": {
+   "nameJa": "ベルジュラック",
+   "readingKana": "ベルジュラック"
+  },
+  "Happy Canyon of Santa Barbara": {
+   "nameJa": "ハッピー・キャニオン・オブ・サンタ・バーバラ",
+   "readingKana": "ハッピー・キャニオン・オブ・サンタ・バーバラ"
+  },
+  "Riverina": {
+   "nameJa": "リヴェリーナ",
+   "readingKana": "リヴェリーナ"
+  },
+  "Shenandoah Valley": {
+   "nameJa": "シェナンドー・ヴァレー",
+   "readingKana": "シェナンドー・ヴァレー"
+  },
+  "Elqui Valley": {
+   "nameJa": "エルキ・ヴァレー",
+   "readingKana": "エルキ・ヴァレー"
+  },
+  "Mazis-Chambertin": {
+   "nameJa": "マジ・シャンベルタン",
+   "readingKana": "マジ・シャンベルタン"
+  },
+  "Coteaux du Layon": {
+   "nameJa": "コトー・デュ・レイヨン",
+   "readingKana": "コトー・デュ・レイヨン"
+  },
+  "Ribeira Sacra": {
+   "nameJa": "リベイラ・サクラ",
+   "readingKana": "リベイラ・サクラ"
+  },
+  "Thermenregion": {
+   "nameJa": "テルメンリージョン",
+   "readingKana": "テルメンリージョン"
+  },
+  "Rapel Valley": {
+   "nameJa": "ラペル・ヴァレー",
+   "readingKana": "ラペル・ヴァレー"
+  },
+  "Etna Bianco": {
+   "nameJa": "エトナ・ビアンコ",
+   "readingKana": "エトナ・ビアンコ"
+  },
+  "Naramata Bench": {
+   "nameJa": "ナラマタ・ベンチ",
+   "readingKana": "ナラマタ・ベンチ"
+  },
+  "Rutherglen": {
+   "nameJa": "ラザグレン",
+   "readingKana": "ラザグレン"
+  },
+  "Cannonau di Sardegna": {
+   "nameJa": "カンノナウ・ディ・サルデーニャ",
+   "readingKana": "カンノナウ・ディ・サルデーニャ"
+  },
+  "Lussac-Saint-Emilion": {
+   "nameJa": "リュサック・サンテミリオン",
+   "readingKana": "リュサック・サンテミリオン"
+  },
+  "Gimblett Gravels": {
+   "nameJa": "ギンブレット・グラヴェルズ",
+   "readingKana": "ギンブレット・グラヴェルズ"
+  },
+  "Coteaux d'Aix-en-Provence": {
+   "nameJa": "コトー・デクス・アン・プロヴァンス",
+   "readingKana": "コトー・デクス・アン・プロヴァンス"
+  },
+  "Ribeiro": {
+   "nameJa": "リベイロ",
+   "readingKana": "リベイロ"
+  },
+  "Macon-Villages": {
+   "nameJa": "マコン・ヴィラージュ",
+   "readingKana": "マコン・ヴィラージュ"
+  },
+  "Great Southern": {
+   "nameJa": "グレート・サザン",
+   "readingKana": "グレート・サザン"
+  },
+  "Niagara-on-the-Lake": {
+   "nameJa": "ナイアガラ・オン・ザ・レイク",
+   "readingKana": "ナイアガラ・オン・ザ・レイク"
+  },
+  "Isola dei Nuraghi": {
+   "nameJa": "イゾラ・デイ・ヌラーギ",
+   "readingKana": "イゾラ・デイ・ヌラーギ"
+  },
+  "Cafayate": {
+   "nameJa": "カファジャテ",
+   "readingKana": "カファジャテ"
+  },
+  "Nebbiolo d'Alba": {
+   "nameJa": "ネッビオーロ・ダルバ",
+   "readingKana": "ネッビオーロ・ダルバ"
+  },
+  "Cotes du Roussillon-Villages": {
+   "nameJa": "コート・デュ・ルーション・ヴィラージュ",
+   "readingKana": "コート・デュ・ルーション・ヴィラージュ"
+  },
+  "Calistoga": {
+   "nameJa": "カリストガ",
+   "readingKana": "カリストガ"
+  },
+  "Saint-Julien": {
+   "nameJa": "サン・ジュリアン",
+   "readingKana": "サン・ジュリアン"
+  },
+  "Chorey-les-Beaune": {
+   "nameJa": "ショレイ・レ・ボーヌ",
+   "readingKana": "ショレイ・レ・ボーヌ"
+  },
+  "Utiel-Requena": {
+   "nameJa": "ウティエル・レケナ",
+   "readingKana": "ウティエル・レケナ"
+  },
+  "Oak Knoll District": {
+   "nameJa": "オーク・ノール・ディストリクト",
+   "readingKana": "オーク・ノール・ディストリクト"
+  },
+  "Le Mesnil-sur-Oger": {
+   "nameJa": "ル・メニル・シュル・オジェ",
+   "readingKana": "ル・メニル・シュル・オジェ"
+  },
+  "Fronsac": {
+   "nameJa": "フロンサック",
+   "readingKana": "フロンサック"
+  },
+  "Vino Nobile di Montepulciano": {
+   "nameJa": "ヴィーノ・ノービレ・ディ・モンテプルチャーノ",
+   "readingKana": "ヴィーノ・ノービレ・ディ・モンテプルチャーノ"
+  },
+  "Beamsville Bench": {
+   "nameJa": "ビームズヴィル・ベンチ",
+   "readingKana": "ビームズヴィル・ベンチ"
+  },
+  "Friuli Isonzo": {
+   "nameJa": "フリウリ・イゾンツォ",
+   "readingKana": "フリウリ・イゾンツォ"
+  },
+  "Chambertin-Clos de Beze": {
+   "nameJa": "シャンベルタン・クロ・ド・ベーズ",
+   "readingKana": "シャンベルタン・クロ・ド・ベーズ"
+  },
+  "Arbois Pupillin": {
+   "nameJa": "アルボワ・ピュピヤン",
+   "readingKana": "アルボワ・ピュピヤン"
+  },
+  "Leyda Valley": {
+   "nameJa": "レイダ・ヴァレー",
+   "readingKana": "レイダ・ヴァレー"
+  },
+  "Irpinia": {
+   "nameJa": "イルピーニア",
+   "readingKana": "イルピーニア"
+  },
+  "Alicante": {
+   "nameJa": "アリカンテ",
+   "readingKana": "アリカンテ"
+  },
+  "Santorini": {
+   "nameJa": "サントリーニ",
+   "readingKana": "サントリーニ"
+  },
+  "Vire-Clesse": {
+   "nameJa": "ヴィレ・クレッセ",
+   "readingKana": "ヴィレ・クレッセ"
+  },
+  "Saint Chinian": {
+   "nameJa": "サン・シニアン",
+   "readingKana": "サン・シニアン"
+  },
+  "Limari Valley": {
+   "nameJa": "リマリ・ヴァレー",
+   "readingKana": "リマリ・ヴァレー"
+  },
+  "Spring Mountain District": {
+   "nameJa": "スプリング・マウンテン・ディストリクト",
+   "readingKana": "スプリング・マウンテン・ディストリクト"
+  },
+  "Constantia": {
+   "nameJa": "コンスタンシア",
+   "readingKana": "コンスタンシア"
+  },
+  "Prince Edward County": {
+   "nameJa": "プリンス・エドワード・カウンティ",
+   "readingKana": "プリンス・エドワード・カウンティ"
+  },
+  "Knights Valley": {
+   "nameJa": "ナイツ・ヴァレー",
+   "readingKana": "ナイツ・ヴァレー"
+  },
+  "Bardolino": {
+   "nameJa": "バルドリーノ",
+   "readingKana": "バルドリーノ"
+  },
+  "Aglianico del Vulture": {
+   "nameJa": "アリアーニコ・デル・ヴルトゥーレ",
+   "readingKana": "アリアーニコ・デル・ヴルトゥーレ"
+  },
+  "Taurasi": {
+   "nameJa": "タウラージ",
+   "readingKana": "タウラージ"
+  }
+ },
+ "producers": {
+  "Chateau Margaux": {
+   "nameJa": "シャトー・マルゴー",
+   "readingKana": "シャトーマルゴー"
+  },
+  "Chateau Lafite Rothschild": {
+   "nameJa": "シャトー・ラフィット・ロートシルト",
+   "readingKana": "シャトーラフィットロートシルト"
+  },
+  "Chateau Latour": {
+   "nameJa": "シャトー・ラトゥール",
+   "readingKana": "シャトーラトゥール"
+  },
+  "Chateau Mouton Rothschild": {
+   "nameJa": "シャトー・ムートン・ロートシルト",
+   "readingKana": "シャトームートンロートシルト"
+  },
+  "Chateau Haut-Brion": {
+   "nameJa": "シャトー・オー・ブリオン",
+   "readingKana": "シャトーオーブリオン"
+  },
+  "Chateau d'Yquem": {
+   "nameJa": "シャトー・ディケム",
+   "readingKana": "シャトーディケム"
+  },
+  "Petrus": {
+   "nameJa": "ペトリュス",
+   "readingKana": "ペトリュス"
+  },
+  "Chateau Cheval Blanc": {
+   "nameJa": "シャトー・シュヴァル・ブラン",
+   "readingKana": "シャトーシュヴァルブラン"
+  },
+  "Chateau Ausone": {
+   "nameJa": "シャトー・オーゾンヌ",
+   "readingKana": "シャトーオーゾンヌ"
+  },
+  "Chateau Angelus": {
+   "nameJa": "シャトー・アンジェリュス",
+   "readingKana": "シャトーアンジェリュス"
+  },
+  "Chateau Pavie": {
+   "nameJa": "シャトー・パヴィ",
+   "readingKana": "シャトーパヴィ"
+  },
+  "Pavie": {
+   "nameJa": "シャトー・パヴィ",
+   "readingKana": "シャトーパヴィ"
+  },
+  "Chateau La Mission Haut-Brion": {
+   "nameJa": "シャトー・ラ・ミッション・オー・ブリオン",
+   "readingKana": "シャトーラミッションオーブリオン"
+  },
+  "Chateau Palmer": {
+   "nameJa": "シャトー・パルメ",
+   "readingKana": "シャトーパルメ"
+  },
+  "Chateau Leoville Las Cases": {
+   "nameJa": "シャトー・レオヴィル・ラス・カーズ",
+   "readingKana": "シャトーレオヴィルラスカーズ"
+  },
+  "Chateau Leoville Barton": {
+   "nameJa": "シャトー・レオヴィル・バルトン",
+   "readingKana": "シャトーレオヴィルバルトン"
+  },
+  "Chateau Leoville Poyferre": {
+   "nameJa": "シャトー・レオヴィル・ポワフェレ",
+   "readingKana": "シャトーレオヴィルポワフェレ"
+  },
+  "Chateau Pichon Longueville Comtesse de Lalande": {
+   "nameJa": "シャトー・ピション・ロングヴィル・コンテス・ド・ラランド",
+   "readingKana": "シャトーピションロングヴィルコンテスドラランド"
+  },
+  "Chateau Cos d'Estournel": {
+   "nameJa": "シャトー・コス・デストゥルネル",
+   "readingKana": "シャトーコスデストゥルネル"
+  },
+  "Chateau Montrose": {
+   "nameJa": "シャトー・モンローズ",
+   "readingKana": "シャトーモンローズ"
+  },
+  "Chateau Calon Segur": {
+   "nameJa": "シャトー・カロン・セギュール",
+   "readingKana": "シャトーカロンセギュール"
+  },
+  "Chateau Lynch-Bages": {
+   "nameJa": "シャトー・ランシュ・バージュ",
+   "readingKana": "シャトーランシュバージュ"
+  },
+  "Chateau Pontet-Canet": {
+   "nameJa": "シャトー・ポンテ・カネ",
+   "readingKana": "シャトーポンテカネ"
+  },
+  "Chateau Grand-Puy-Lacoste": {
+   "nameJa": "シャトー・グラン・ピュイ・ラコスト",
+   "readingKana": "シャトーグランピュイラコスト"
+  },
+  "Chateau Batailley": {
+   "nameJa": "シャトー・バタイエ",
+   "readingKana": "シャトーバタイエ"
+  },
+  "Chateau Beychevelle": {
+   "nameJa": "シャトー・ベイシュヴェル",
+   "readingKana": "シャトーベイシュヴェル"
+  },
+  "Chateau Branaire-Ducru": {
+   "nameJa": "シャトー・ブラネール・デュクリュ",
+   "readingKana": "シャトーブラネールデュクリュ"
+  },
+  "Chateau Gruaud Larose": {
+   "nameJa": "シャトー・グリュオ・ラローズ",
+   "readingKana": "シャトーグリュオラローズ"
+  },
+  "Chateau Lagrange": {
+   "nameJa": "シャトー・ラグランジュ",
+   "readingKana": "シャトーラグランジュ"
+  },
+  "Chateau Talbot": {
+   "nameJa": "シャトー・タルボ",
+   "readingKana": "シャトータルボ"
+  },
+  "Chateau Giscours": {
+   "nameJa": "シャトー・ジスクール",
+   "readingKana": "シャトージスクール"
+  },
+  "Chateau Brane-Cantenac": {
+   "nameJa": "シャトー・ブラーヌ・カントナック",
+   "readingKana": "シャトーブラーヌカントナック"
+  },
+  "Chateau Cantenac Brown": {
+   "nameJa": "シャトー・カントナック・ブラウン",
+   "readingKana": "シャトーカントナックブラウン"
+  },
+  "Chateau Rauzan-Segla": {
+   "nameJa": "シャトー・ローザン・セグラ",
+   "readingKana": "シャトーローザンセグラ"
+  },
+  "Chateau Lascombes": {
+   "nameJa": "シャトー・ラスコンブ",
+   "readingKana": "シャトーラスコンブ"
+  },
+  "Chateau Malescot St. Exupery": {
+   "nameJa": "シャトー・マレスコ・サン・テグジュペリ",
+   "readingKana": "シャトーマレスコサンテグジュペリ"
+  },
+  "Chateau d'Issan": {
+   "nameJa": "シャトー・ディッサン",
+   "readingKana": "シャトーディッサン"
+  },
+  "Chateau La Lagune": {
+   "nameJa": "シャトー・ラ・ラギューヌ",
+   "readingKana": "シャトーララギューヌ"
+  },
+  "Chateau Haut-Bailly": {
+   "nameJa": "シャトー・オー・バイィ",
+   "readingKana": "シャトーオーバイィ"
+  },
+  "Chateau Pape Clement": {
+   "nameJa": "シャトー・パプ・クレマン",
+   "readingKana": "シャトーパプクレマン"
+  },
+  "Chateau Smith Haut Lafitte": {
+   "nameJa": "シャトー・スミス・オー・ラフィット",
+   "readingKana": "シャトースミスオーラフィット"
+  },
+  "Domaine de Chevalier": {
+   "nameJa": "ドメーヌ・ド・シュヴァリエ",
+   "readingKana": "ドメーヌドシュヴァリエ"
+  },
+  "Chateau Carbonnieux": {
+   "nameJa": "シャトー・カルボニュー",
+   "readingKana": "シャトーカルボニュー"
+  },
+  "Chateau Figeac": {
+   "nameJa": "シャトー・フィジャック",
+   "readingKana": "シャトーフィジャック"
+  },
+  "Chateau Canon": {
+   "nameJa": "シャトー・カノン",
+   "readingKana": "シャトーカノン"
+  },
+  "Chateau La Gaffeliere": {
+   "nameJa": "シャトー・ラ・ガフリエール",
+   "readingKana": "シャトーラガフリエール"
+  },
+  "Chateau Troplong Mondot": {
+   "nameJa": "シャトー・トロロン・モンド",
+   "readingKana": "シャトートロロンモンド"
+  },
+  "Chateau Valandraud": {
+   "nameJa": "シャトー・ヴァランドロー",
+   "readingKana": "シャトーヴァランドロー"
+  },
+  "Le Pin": {
+   "nameJa": "ル・パン",
+   "readingKana": "ルパン"
+  },
+  "Chateau Trotanoy": {
+   "nameJa": "シャトー・トロタノワ",
+   "readingKana": "シャトートロタノワ"
+  },
+  "Chateau L'Evangile": {
+   "nameJa": "シャトー・レヴァンジル",
+   "readingKana": "シャトーレヴァンジル"
+  },
+  "Chateau La Conseillante": {
+   "nameJa": "シャトー・ラ・コンセイヤント",
+   "readingKana": "シャトーラコンセイヤント"
+  },
+  "Vieux Chateau Certan": {
+   "nameJa": "ヴュー・シャトー・セルタン",
+   "readingKana": "ヴューシャトーセルタン"
+  },
+  "Chateau Clinet": {
+   "nameJa": "シャトー・クリネ",
+   "readingKana": "シャトークリネ"
+  },
+  "Chateau L'Eglise-Clinet": {
+   "nameJa": "シャトー・レグリーズ・クリネ",
+   "readingKana": "シャトーレグリーズクリネ"
+  },
+  "Chateau Suduiraut": {
+   "nameJa": "シャトー・シュデュイロー",
+   "readingKana": "シャトーシュデュイロー"
+  },
+  "Chateau Rieussec": {
+   "nameJa": "シャトー・リューセック",
+   "readingKana": "シャトーリューセック"
+  },
+  "Chateau Climens": {
+   "nameJa": "シャトー・クリマン",
+   "readingKana": "シャトークリマン"
+  },
+  "Chateau Guiraud": {
+   "nameJa": "シャトー・ギロー",
+   "readingKana": "シャトーギロー"
+  },
+  "Baron Philippe de Rothschild": {
+   "nameJa": "バロン・フィリップ・ド・ロートシルト",
+   "readingKana": "バロンフィリップドロートシルト"
+  },
+  "Ducru-Beaucaillou": {
+   "nameJa": "シャトー・デュクリュ・ボーカイユ",
+   "readingKana": "シャトーデュクリュボーカイユ"
+  },
+  "Chateau Pichon Baron": {
+   "nameJa": "シャトー・ピション・バロン",
+   "readingKana": "シャトーピションバロン"
+  },
+  "Chateau Malartic Lagraviere": {
+   "nameJa": "シャトー・マラルティック・ラグラヴィエール",
+   "readingKana": "シャトーマラルティックラグラヴィエール"
+  },
+  "Clos Fourtet": {
+   "nameJa": "クロ・フルテ",
+   "readingKana": "クロフルテ"
+  },
+  "Chateau Canon la Gaffeliere": {
+   "nameJa": "シャトー・カノン・ラ・ガフリエール",
+   "readingKana": "シャトーカノンラガフリエール"
+  },
+  "La Mondotte": {
+   "nameJa": "ラ・モンドット",
+   "readingKana": "ラモンドット"
+  },
+  "Chateau de Rayne Vigneau": {
+   "nameJa": "シャトー・ド・レーヌ・ヴィニョー",
+   "readingKana": "シャトードレーヌヴィニョー"
+  },
+  "Chateau Doisy Daene": {
+   "nameJa": "シャトー・ドワジー・デーヌ",
+   "readingKana": "シャトードワジーデーヌ"
+  },
+  "Domaine de la Romanee-Conti": {
+   "nameJa": "ドメーヌ・ド・ラ・ロマネ・コンティ",
+   "readingKana": "ドメーヌドラロマネコンティ"
+  },
+  "Maison Leroy": {
+   "nameJa": "メゾン・ルロワ",
+   "readingKana": "メゾンルロワ"
+  },
+  "Domaine Leroy": {
+   "nameJa": "ドメーヌ・ルロワ",
+   "readingKana": "ドメーヌルロワ"
+  },
+  "Domaine Leflaive": {
+   "nameJa": "ドメーヌ・ルフレーヴ",
+   "readingKana": "ドメーヌルフレーヴ"
+  },
+  "Olivier Leflaive": {
+   "nameJa": "オリヴィエ・ルフレーヴ",
+   "readingKana": "オリヴィエルフレーヴ"
+  },
+  "Domaine Armand Rousseau": {
+   "nameJa": "ドメーヌ・アルマン・ルソー",
+   "readingKana": "ドメーヌアルマンルソー"
+  },
+  "Domaine Georges Roumier": {
+   "nameJa": "ドメーヌ・ジョルジュ・ルーミエ",
+   "readingKana": "ドメーヌジョルジュルーミエ"
+  },
+  "Domaine Comte Georges de Vogue": {
+   "nameJa": "ドメーヌ・コント・ジョルジュ・ド・ヴォギュエ",
+   "readingKana": "ドメーヌコントジョルジュドヴォギュエ"
+  },
+  "Domaine Dujac": {
+   "nameJa": "ドメーヌ・デュジャック",
+   "readingKana": "ドメーヌデュジャック"
+  },
+  "Domaine Ponsot": {
+   "nameJa": "ドメーヌ・ポンソ",
+   "readingKana": "ドメーヌポンソ"
+  },
+  "Laurent Ponsot": {
+   "nameJa": "ローラン・ポンソ",
+   "readingKana": "ローランポンソ"
+  },
+  "Jacques-Frederic Mugnier": {
+   "nameJa": "ジャック・フレデリック・ミュニエ",
+   "readingKana": "ジャックフレデリックミュニエ"
+  },
+  "Domaine Anne Gros": {
+   "nameJa": "ドメーヌ・アンヌ・グロ",
+   "readingKana": "ドメーヌアンヌグロ"
+  },
+  "Domaine Anne-Francoise Gros": {
+   "nameJa": "ドメーヌ・アンヌ・フランソワーズ・グロ",
+   "readingKana": "ドメーヌアンヌフランソワーズグロ"
+  },
+  "Domaine Michel Gros": {
+   "nameJa": "ドメーヌ・ミシェル・グロ",
+   "readingKana": "ドメーヌミシェルグロ"
+  },
+  "Hubert Lignier": {
+   "nameJa": "ユベール・リニエ",
+   "readingKana": "ユベールリニエ"
+  },
+  "Domaine Denis Mortet": {
+   "nameJa": "ドメーヌ・ドニ・モルテ",
+   "readingKana": "ドメーヌドニモルテ"
+  },
+  "Domaine Arlaud": {
+   "nameJa": "ドメーヌ・アルロー",
+   "readingKana": "ドメーヌアルロー"
+  },
+  "Domaine Bruno Clair": {
+   "nameJa": "ドメーヌ・ブリュノ・クレール",
+   "readingKana": "ドメーヌブリュノクレール"
+  },
+  "Geantet-Pansiot": {
+   "nameJa": "ジャンテ・パンショ",
+   "readingKana": "ジャンテパンショ"
+  },
+  "Domaine Fourrier": {
+   "nameJa": "ドメーヌ・フーリエ",
+   "readingKana": "ドメーヌフーリエ"
+  },
+  "Dugat-Py": {
+   "nameJa": "デュガ・ピィ",
+   "readingKana": "デュガピィ"
+  },
+  "Perrot-Minot": {
+   "nameJa": "ペロ・ミノ",
+   "readingKana": "ペロミノ"
+  },
+  "Domaine Jean Grivot": {
+   "nameJa": "ドメーヌ・ジャン・グリヴォ",
+   "readingKana": "ドメーヌジャングリヴォ"
+  },
+  "Domaine Henri Gouges": {
+   "nameJa": "ドメーヌ・アンリ・グージュ",
+   "readingKana": "ドメーヌアンリグージュ"
+  },
+  "Domaine Robert Chevillon": {
+   "nameJa": "ドメーヌ・ロベール・シュヴィヨン",
+   "readingKana": "ドメーヌロベールシュヴィヨン"
+  },
+  "Emmanuel Rouget": {
+   "nameJa": "エマニュエル・ルジェ",
+   "readingKana": "エマニュエルルジェ"
+  },
+  "Domaine Sylvain Cathiard": {
+   "nameJa": "ドメーヌ・シルヴァン・カティアール",
+   "readingKana": "ドメーヌシルヴァンカティアール"
+  },
+  "Comte Armand": {
+   "nameJa": "コント・アルマン",
+   "readingKana": "コントアルマン"
+  },
+  "Domaine Marquis d'Angerville": {
+   "nameJa": "ドメーヌ・マルキ・ダンジェルヴィル",
+   "readingKana": "ドメーヌマルキダンジェルヴィル"
+  },
+  "Domaine Michel Lafarge": {
+   "nameJa": "ドメーヌ・ミシェル・ラファルジュ",
+   "readingKana": "ドメーヌミシェルラファルジュ"
+  },
+  "Domaine de Montille": {
+   "nameJa": "ドメーヌ・ド・モンティーユ",
+   "readingKana": "ドメーヌドモンティーユ"
+  },
+  "Domaine des Comtes Lafon": {
+   "nameJa": "ドメーヌ・デ・コント・ラフォン",
+   "readingKana": "ドメーヌデコントラフォン"
+  },
+  "Coche-Dury": {
+   "nameJa": "コシュ・デュリ",
+   "readingKana": "コシュデュリ"
+  },
+  "Vincent Dauvissat": {
+   "nameJa": "ヴァンサン・ドーヴィサ",
+   "readingKana": "ヴァンサンドーヴィサ"
+  },
+  "William Fevre": {
+   "nameJa": "ウィリアム・フェーヴル",
+   "readingKana": "ウィリアムフェーヴル"
+  },
+  "Patrick Piuze": {
+   "nameJa": "パトリック・ピウズ",
+   "readingKana": "パトリックピウズ"
+  },
+  "Pierre-Yves Colin-Morey": {
+   "nameJa": "ピエール・イヴ・コラン・モレ",
+   "readingKana": "ピエールイヴコランモレ"
+  },
+  "Marc Colin et Fils": {
+   "nameJa": "マルク・コラン・エ・フィス",
+   "readingKana": "マルクコランエフィス"
+  },
+  "Paul Pillot": {
+   "nameJa": "ポール・ピヨ",
+   "readingKana": "ポールピヨ"
+  },
+  "Henri Boillot": {
+   "nameJa": "アンリ・ボワイヨ",
+   "readingKana": "アンリボワイヨ"
+  },
+  "Domaine Louis Boillot": {
+   "nameJa": "ドメーヌ・ルイ・ボワイヨ",
+   "readingKana": "ドメーヌルイボワイヨ"
+  },
+  "Jean-Claude Ramonet": {
+   "nameJa": "ジャン・クロード・ラモネ",
+   "readingKana": "ジャンクロードラモネ"
+  },
+  "Bernard Moreau": {
+   "nameJa": "ベルナール・モロー",
+   "readingKana": "ベルナールモロー"
+  },
+  "Etienne Sauzet": {
+   "nameJa": "エティエンヌ・ソゼ",
+   "readingKana": "エティエンヌソゼ"
+  },
+  "Francois Carillon": {
+   "nameJa": "フランソワ・カリヨン",
+   "readingKana": "フランソワカリヨン"
+  },
+  "Michel Niellon": {
+   "nameJa": "ミシェル・ニーロン",
+   "readingKana": "ミシェルニーロン"
+  },
+  "Vincent Girardin": {
+   "nameJa": "ヴァンサン・ジラルダン",
+   "readingKana": "ヴァンサンジラルダン"
+  },
+  "Bouchard Pere et Fils": {
+   "nameJa": "ブシャール・ペール・エ・フィス",
+   "readingKana": "ブシャールペールエフィス"
+  },
+  "Maison Louis Jadot": {
+   "nameJa": "メゾン・ルイ・ジャド",
+   "readingKana": "メゾンルイジャド"
+  },
+  "Louis Latour": {
+   "nameJa": "ルイ・ラトゥール",
+   "readingKana": "ルイラトゥール"
+  },
+  "Maison Louis Latour": {
+   "nameJa": "メゾン・ルイ・ラトゥール",
+   "readingKana": "メゾンルイラトゥール"
+  },
+  "Joseph Drouhin": {
+   "nameJa": "ジョセフ・ドルーアン",
+   "readingKana": "ジョセフドルーアン"
+  },
+  "Domaine Faiveley": {
+   "nameJa": "ドメーヌ・フェヴレ",
+   "readingKana": "ドメーヌフェヴレ"
+  },
+  "Albert Bichot": {
+   "nameJa": "アルベール・ビショー",
+   "readingKana": "アルベールビショー"
+  },
+  "Nicolas Potel": {
+   "nameJa": "ニコラ・ポテル",
+   "readingKana": "ニコラポテル"
+  },
+  "Dominique Laurent": {
+   "nameJa": "ドミニク・ローラン",
+   "readingKana": "ドミニクローラン"
+  },
+  "Lucien Le Moine": {
+   "nameJa": "ルシアン・ル・モワンヌ",
+   "readingKana": "ルシアンルモワンヌ"
+  },
+  "Benjamin Leroux": {
+   "nameJa": "バンジャマン・ルルー",
+   "readingKana": "バンジャマンルルー"
+  },
+  "Philippe Pacalet": {
+   "nameJa": "フィリップ・パカレ",
+   "readingKana": "フィリップパカレ"
+  },
+  "Prieure Roch": {
+   "nameJa": "プリウレ・ロック",
+   "readingKana": "プリウレロック"
+  },
+  "Thibault Liger-Belair": {
+   "nameJa": "ティボー・リジェ・ベレール",
+   "readingKana": "ティボーリジェベレール"
+  },
+  "Domaine de la Vougeraie": {
+   "nameJa": "ドメーヌ・ド・ラ・ヴージュレ",
+   "readingKana": "ドメーヌドラヴージュレ"
+  },
+  "Domaine Roulot": {
+   "nameJa": "ドメーヌ・ルーロ",
+   "readingKana": "ドメーヌルーロ"
+  },
+  "Arnaud Ente": {
+   "nameJa": "アルノー・アント",
+   "readingKana": "アルノーアント"
+  },
+  "Verget": {
+   "nameJa": "ヴェルジェ",
+   "readingKana": "ヴェルジェ"
+  },
+  "Guffens-Heynen": {
+   "nameJa": "ギュファン・エネン",
+   "readingKana": "ギュファンエネン"
+  },
+  "Chateau de Meursault": {
+   "nameJa": "シャトー・ド・ムルソー",
+   "readingKana": "シャトードムルソー"
+  },
+  "Frederic Magnien": {
+   "nameJa": "フレデリック・マニャン",
+   "readingKana": "フレデリックマニャン"
+  },
+  "Maison Roche de Bellene": {
+   "nameJa": "メゾン・ロッシュ・ド・ベレーヌ",
+   "readingKana": "メゾンロッシュドベレーヌ"
+  },
+  "La Chablisienne": {
+   "nameJa": "ラ・シャブリジェンヌ",
+   "readingKana": "ラシャブリジェンヌ"
+  },
+  "Jean-Marc Brocard": {
+   "nameJa": "ジャン・マルク・ブロカール",
+   "readingKana": "ジャンマルクブロカール"
+  },
+  "Domaine Laroche": {
+   "nameJa": "ドメーヌ・ラロッシュ",
+   "readingKana": "ドメーヌラロッシュ"
+  },
+  "Jean Foillard": {
+   "nameJa": "ジャン・フォワイヤール",
+   "readingKana": "ジャンフォワイヤール"
+  },
+  "Domaine Meo Camuzet": {
+   "nameJa": "ドメーヌ・メオ・カミュゼ",
+   "readingKana": "ドメーヌメオカミュゼ"
+  },
+  "Meo Camuzet Frere et Soeurs": {
+   "nameJa": "メオ・カミュゼ・フレール・エ・スール",
+   "readingKana": "メオカミュゼフレールエスール"
+  },
+  "Domaine Francois Raveneau": {
+   "nameJa": "ドメーヌ・フランソワ・ラヴノー",
+   "readingKana": "ドメーヌフランソワラヴノー"
+  },
+  "Domaine Bernard Bonin": {
+   "nameJa": "ドメーヌ・ベルナール・ボナン",
+   "readingKana": "ドメーヌベルナールボナン"
+  },
+  "M. et C. Lapierre": {
+   "nameJa": "エム・エ・セー・ラピエール",
+   "readingKana": "エムエセーラピエール"
+  },
+  "E. Guigal": {
+   "nameJa": "イー・ギガル",
+   "readingKana": "イーギガル"
+  },
+  "M. Chapoutier": {
+   "nameJa": "エム・シャプティエ",
+   "readingKana": "エムシャプティエ"
+  },
+  "Paul Jaboulet Aine": {
+   "nameJa": "ポール・ジャブレ・エネ",
+   "readingKana": "ポールジャブレエネ"
+  },
+  "Delas": {
+   "nameJa": "ドゥラス",
+   "readingKana": "ドゥラス"
+  },
+  "Domaine Jean-Louis Chave": {
+   "nameJa": "ドメーヌ・ジャン・ルイ・シャーヴ",
+   "readingKana": "ドメーヌジャンルイシャーヴ"
+  },
+  "Auguste Clape": {
+   "nameJa": "オーギュスト・クラープ",
+   "readingKana": "オーギュストクラープ"
+  },
+  "Alain Voge": {
+   "nameJa": "アラン・ヴォージュ",
+   "readingKana": "アランヴォージュ"
+  },
+  "Thierry Allemand": {
+   "nameJa": "ティエリー・アルマン",
+   "readingKana": "ティエリーアルマン"
+  },
+  "Pierre Gonon": {
+   "nameJa": "ピエール・ゴノン",
+   "readingKana": "ピエールゴノン"
+  },
+  "Stephane Ogier": {
+   "nameJa": "ステファン・オジェ",
+   "readingKana": "ステファンオジェ"
+  },
+  "Yves Cuilleron": {
+   "nameJa": "イヴ・キュイユロン",
+   "readingKana": "イヴキュイユロン"
+  },
+  "Francois Villard": {
+   "nameJa": "フランソワ・ヴィラール",
+   "readingKana": "フランソワヴィラール"
+  },
+  "Pierre Gaillard": {
+   "nameJa": "ピエール・ガイヤール",
+   "readingKana": "ピエールガイヤール"
+  },
+  "Domaine Georges Vernay": {
+   "nameJa": "ドメーヌ・ジョルジュ・ヴェルネ",
+   "readingKana": "ドメーヌジョルジュヴェルネ"
+  },
+  "Domaine Jamet": {
+   "nameJa": "ドメーヌ・ジャメ",
+   "readingKana": "ドメーヌジャメ"
+  },
+  "Domaine du Pegau": {
+   "nameJa": "ドメーヌ・デュ・ペゴー",
+   "readingKana": "ドメーヌデュペゴー"
+  },
+  "Famille Perrin": {
+   "nameJa": "ファミーユ・ペラン",
+   "readingKana": "ファミーユペラン"
+  },
+  "Chateau Rayas": {
+   "nameJa": "シャトー・ラヤス",
+   "readingKana": "シャトーラヤス"
+  },
+  "Clos des Papes": {
+   "nameJa": "クロ・デ・パプ",
+   "readingKana": "クロデパプ"
+  },
+  "Domaine de la Janasse": {
+   "nameJa": "ドメーヌ・ド・ラ・ジャナス",
+   "readingKana": "ドメーヌドラジャナス"
+  },
+  "Vieux Telegraphe": {
+   "nameJa": "ヴュー・テレグラフ",
+   "readingKana": "ヴューテレグラフ"
+  },
+  "Gerard Bertrand": {
+   "nameJa": "ジェラール・ベルトラン",
+   "readingKana": "ジェラールベルトラン"
+  },
+  "Domaine de la Grange des Peres": {
+   "nameJa": "ドメーヌ・ド・ラ・グランジュ・デ・ペール",
+   "readingKana": "ドメーヌドラグランジュデペール"
+  },
+  "Mas de Daumas Gassac": {
+   "nameJa": "マス・ド・ドーマ・ガサック",
+   "readingKana": "マスドドーマガサック"
+  },
+  "Domaine Tempier": {
+   "nameJa": "ドメーヌ・タンピエ",
+   "readingKana": "ドメーヌタンピエ"
+  },
+  "Chateau d'Esclans": {
+   "nameJa": "シャトー・デスクラン",
+   "readingKana": "シャトーデスクラン"
+  },
+  "Minuty": {
+   "nameJa": "ミニュティ",
+   "readingKana": "ミニュティ"
+  },
+  "Thierry Germain (Roches Neuves)": {
+   "nameJa": "ティエリー・ジェルマン・ロッシュ・ヌーヴ",
+   "readingKana": "ティエリージェルマンロッシュヌーヴ"
+  },
+  "Domaine A. Clape": {
+   "nameJa": "ドメーヌ・アー・クラープ",
+   "readingKana": "ドメーヌアークラープ"
+  },
+  "Moet & Chandon": {
+   "nameJa": "モエ・エ・シャンドン",
+   "readingKana": "モエエシャンドン"
+  },
+  "Veuve Clicquot": {
+   "nameJa": "ヴーヴ・クリコ",
+   "readingKana": "ヴーヴクリコ"
+  },
+  "Krug": {
+   "nameJa": "クリュッグ",
+   "readingKana": "クリュッグ"
+  },
+  "Dom Perignon": {
+   "nameJa": "ドン・ペリニヨン",
+   "readingKana": "ドンペリニヨン"
+  },
+  "Louis Roederer": {
+   "nameJa": "ルイ・ロデレール",
+   "readingKana": "ルイロデレール"
+  },
+  "Laurent Perrier": {
+   "nameJa": "ローラン・ペリエ",
+   "readingKana": "ローランペリエ"
+  },
+  "Billecart-Salmon": {
+   "nameJa": "ビルカール・サルモン",
+   "readingKana": "ビルカールサルモン"
+  },
+  "Bollinger": {
+   "nameJa": "ボランジェ",
+   "readingKana": "ボランジェ"
+  },
+  "Pol Roger": {
+   "nameJa": "ポル・ロジェ",
+   "readingKana": "ポルロジェ"
+  },
+  "Taittinger": {
+   "nameJa": "テタンジェ",
+   "readingKana": "テタンジェ"
+  },
+  "Pommery": {
+   "nameJa": "ポメリー",
+   "readingKana": "ポメリー"
+  },
+  "Ruinart": {
+   "nameJa": "ルイナール",
+   "readingKana": "ルイナール"
+  },
+  "Perrier Jouet": {
+   "nameJa": "ペリエ・ジュエ",
+   "readingKana": "ペリエジュエ"
+  },
+  "Charles Heidsieck": {
+   "nameJa": "シャルル・エドシック",
+   "readingKana": "シャルルエドシック"
+  },
+  "Piper Heidsieck": {
+   "nameJa": "パイパー・エドシック",
+   "readingKana": "パイパーエドシック"
+  },
+  "Lanson": {
+   "nameJa": "ランソン",
+   "readingKana": "ランソン"
+  },
+  "Nicolas Feuillatte": {
+   "nameJa": "ニコラ・フィアット",
+   "readingKana": "ニコラフィアット"
+  },
+  "Jacquesson": {
+   "nameJa": "ジャクソン",
+   "readingKana": "ジャクソン"
+  },
+  "Salon": {
+   "nameJa": "サロン",
+   "readingKana": "サロン"
+  },
+  "Delamotte": {
+   "nameJa": "ドラモット",
+   "readingKana": "ドラモット"
+  },
+  "Gosset": {
+   "nameJa": "ゴッセ",
+   "readingKana": "ゴッセ"
+  },
+  "Henriot": {
+   "nameJa": "アンリオ",
+   "readingKana": "アンリオ"
+  },
+  "Deutz": {
+   "nameJa": "ドゥーツ",
+   "readingKana": "ドゥーツ"
+  },
+  "Ayala": {
+   "nameJa": "アヤラ",
+   "readingKana": "アヤラ"
+  },
+  "Bruno Paillard": {
+   "nameJa": "ブリュノ・パイヤール",
+   "readingKana": "ブリュノパイヤール"
+  },
+  "Philipponnat": {
+   "nameJa": "フィリポナ",
+   "readingKana": "フィリポナ"
+  },
+  "Drappier": {
+   "nameJa": "ドラピエ",
+   "readingKana": "ドラピエ"
+  },
+  "Alfred Gratien": {
+   "nameJa": "アルフレッド・グラシアン",
+   "readingKana": "アルフレッドグラシアン"
+  },
+  "Pierre Peters": {
+   "nameJa": "ピエール・ペテルス",
+   "readingKana": "ピエールペテルス"
+  },
+  "Jacques Selosse": {
+   "nameJa": "ジャック・セロス",
+   "readingKana": "ジャックセロス"
+  },
+  "Egly-Ouriet": {
+   "nameJa": "エグリ・ウーリエ",
+   "readingKana": "エグリウーリエ"
+  },
+  "Cedric Bouchard": {
+   "nameJa": "セドリック・ブシャール",
+   "readingKana": "セドリックブシャール"
+  },
+  "Vilmart & Cie": {
+   "nameJa": "ヴィルマール",
+   "readingKana": "ヴィルマール"
+  },
+  "Agrapart & Fils": {
+   "nameJa": "アグラパール・エ・フィス",
+   "readingKana": "アグラパールエフィス"
+  },
+  "Larmandier-Bernier": {
+   "nameJa": "ラルマンディエ・ベルニエ",
+   "readingKana": "ラルマンディエベルニエ"
+  },
+  "Henri Giraud": {
+   "nameJa": "アンリ・ジロー",
+   "readingKana": "アンリジロー"
+  },
+  "Duval Leroy": {
+   "nameJa": "デュヴァル・ルロワ",
+   "readingKana": "デュヴァルルロワ"
+  },
+  "Armand de Brignac": {
+   "nameJa": "アルマン・ド・ブリニャック",
+   "readingKana": "アルマンドブリニャック"
+  },
+  "G.H. Mumm": {
+   "nameJa": "ジェー・アッシュ・マム",
+   "readingKana": "ジェーアッシュマム"
+  },
+  "Pierre Gimonnet & Fils": {
+   "nameJa": "ピエール・ジモネ・エ・フィス",
+   "readingKana": "ピエールジモネエフィス"
+  },
+  "Vouette et Sorbee": {
+   "nameJa": "ヴエット・エ・ソルベ",
+   "readingKana": "ヴエットエソルベ"
+  },
+  "Trimbach": {
+   "nameJa": "トリンバック",
+   "readingKana": "トリンバック"
+  },
+  "Hugel": {
+   "nameJa": "ヒューゲル",
+   "readingKana": "ヒューゲル"
+  },
+  "Domaine Zind Humbrecht": {
+   "nameJa": "ドメーヌ・ツィント・フンブレヒト",
+   "readingKana": "ドメーヌツィントフンブレヒト"
+  },
+  "Domaine Weinbach": {
+   "nameJa": "ドメーヌ・ヴァインバック",
+   "readingKana": "ドメーヌヴァインバック"
+  },
+  "Domaine Marcel Deiss": {
+   "nameJa": "ドメーヌ・マルセル・ダイス",
+   "readingKana": "ドメーヌマルセルダイス"
+  },
+  "Albert Boxler": {
+   "nameJa": "アルベール・ボクスレ",
+   "readingKana": "アルベールボクスレ"
+  },
+  "Domaine Ostertag": {
+   "nameJa": "ドメーヌ・オステルターグ",
+   "readingKana": "ドメーヌオステルターグ"
+  },
+  "Domaine Huet": {
+   "nameJa": "ドメーヌ・ユエ",
+   "readingKana": "ドメーヌユエ"
+  },
+  "Clos Rougeard": {
+   "nameJa": "クロ・ルージャール",
+   "readingKana": "クロルージャール"
+  },
+  "Domaine Guiberteau": {
+   "nameJa": "ドメーヌ・ギベルトー",
+   "readingKana": "ドメーヌギベルトー"
+  },
+  "Francois Chidaine": {
+   "nameJa": "フランソワ・シダーヌ",
+   "readingKana": "フランソワシダーヌ"
+  },
+  "Nicolas Joly": {
+   "nameJa": "ニコラ・ジョリー",
+   "readingKana": "ニコラジョリー"
+  },
+  "Pascal Cotat": {
+   "nameJa": "パスカル・コタ",
+   "readingKana": "パスカルコタ"
+  },
+  "Francois Cotat": {
+   "nameJa": "フランソワ・コタ",
+   "readingKana": "フランソワコタ"
+  },
+  "Domaine Vacheron": {
+   "nameJa": "ドメーヌ・ヴァシュロン",
+   "readingKana": "ドメーヌヴァシュロン"
+  },
+  "Alphonse Mellot": {
+   "nameJa": "アルフォンス・メロ",
+   "readingKana": "アルフォンスメロ"
+  },
+  "Henri Bourgeois": {
+   "nameJa": "アンリ・ブルジョワ",
+   "readingKana": "アンリブルジョワ"
+  },
+  "Pascal Jolivet": {
+   "nameJa": "パスカル・ジョリヴェ",
+   "readingKana": "パスカルジョリヴェ"
+  },
+  "Ladoucette": {
+   "nameJa": "ラドゥセット",
+   "readingKana": "ラドゥセット"
+  },
+  "Domaine Didier Dagueneau": {
+   "nameJa": "ドメーヌ・ディディエ・ダグノー",
+   "readingKana": "ドメーヌディディエダグノー"
+  },
+  "Anne et Jean-Francois Ganevat": {
+   "nameJa": "アンヌ・エ・ジャン・フランソワ・ガヌヴァ",
+   "readingKana": "アンヌエジャンフランソワガヌヴァ"
+  },
+  "Jean-Francois Ganevat": {
+   "nameJa": "ジャン・フランソワ・ガヌヴァ",
+   "readingKana": "ジャンフランソワガヌヴァ"
+  },
+  "Benedicte & Stephane Tissot": {
+   "nameJa": "ベネディクト・エ・ステファン・ティソ",
+   "readingKana": "ベネディクトエステファンティソ"
+  },
+  "Jacques Puffeney": {
+   "nameJa": "ジャック・ピュフェネ",
+   "readingKana": "ジャックピュフェネ"
+  },
+  "Pierre Overnoy": {
+   "nameJa": "ピエール・オヴェルノワ",
+   "readingKana": "ピエールオヴェルノワ"
+  },
+  "Antinori": {
+   "nameJa": "アンティノリ",
+   "readingKana": "アンティノリ"
+  },
+  "Gaja": {
+   "nameJa": "ガヤ",
+   "readingKana": "ガヤ"
+  },
+  "Tenuta San Guido": {
+   "nameJa": "テヌータ・サン・グイード",
+   "readingKana": "テヌータサングイード"
+  },
+  "Ornellaia": {
+   "nameJa": "オルネライア",
+   "readingKana": "オルネライア"
+  },
+  "Masseto": {
+   "nameJa": "マッセート",
+   "readingKana": "マッセート"
+  },
+  "Frescobaldi": {
+   "nameJa": "フレスコバルディ",
+   "readingKana": "フレスコバルディ"
+  },
+  "Castello Banfi": {
+   "nameJa": "カステッロ・バンフィ",
+   "readingKana": "カステッロバンフィ"
+  },
+  "Biondi-Santi": {
+   "nameJa": "ビオンディ・サンティ",
+   "readingKana": "ビオンディサンティ"
+  },
+  "Poggio di Sotto": {
+   "nameJa": "ポッジョ・ディ・ソット",
+   "readingKana": "ポッジョディソット"
+  },
+  "Casanova di Neri": {
+   "nameJa": "カサノヴァ・ディ・ネリ",
+   "readingKana": "カサノヴァディネリ"
+  },
+  "Il Poggione": {
+   "nameJa": "イル・ポッジョーネ",
+   "readingKana": "イルポッジョーネ"
+  },
+  "Altesino": {
+   "nameJa": "アルテジーノ",
+   "readingKana": "アルテジーノ"
+  },
+  "Valdicava": {
+   "nameJa": "ヴァルディカーヴァ",
+   "readingKana": "ヴァルディカーヴァ"
+  },
+  "Mastrojanni": {
+   "nameJa": "マストロヤンニ",
+   "readingKana": "マストロヤンニ"
+  },
+  "Castello di Ama": {
+   "nameJa": "カステッロ・ディ・アマ",
+   "readingKana": "カステッロディアマ"
+  },
+  "Felsina": {
+   "nameJa": "フェルシナ",
+   "readingKana": "フェルシナ"
+  },
+  "Fontodi": {
+   "nameJa": "フォントディ",
+   "readingKana": "フォントディ"
+  },
+  "Castello di Monsanto": {
+   "nameJa": "カステッロ・ディ・モンサント",
+   "readingKana": "カステッロディモンサント"
+  },
+  "Querciabella": {
+   "nameJa": "クエルチャベッラ",
+   "readingKana": "クエルチャベッラ"
+  },
+  "Barone Ricasoli": {
+   "nameJa": "バローネ・リカーゾリ",
+   "readingKana": "バローネリカーゾリ"
+  },
+  "Montevertine": {
+   "nameJa": "モンテヴェルティーネ",
+   "readingKana": "モンテヴェルティーネ"
+  },
+  "Tua Rita": {
+   "nameJa": "トゥア・リータ",
+   "readingKana": "トゥアリータ"
+  },
+  "Le Macchiole": {
+   "nameJa": "レ・マッキオーレ",
+   "readingKana": "レマッキオーレ"
+  },
+  "Tenuta Tignanello (Antinori)": {
+   "nameJa": "テヌータ・ティニャネッロ",
+   "readingKana": "テヌータティニャネッロ"
+  },
+  "Bruno Giacosa": {
+   "nameJa": "ブルーノ・ジャコーザ",
+   "readingKana": "ブルーノジャコーザ"
+  },
+  "Giacomo Conterno": {
+   "nameJa": "ジャコモ・コンテルノ",
+   "readingKana": "ジャコモコンテルノ"
+  },
+  "Roberto Voerzio": {
+   "nameJa": "ロベルト・ヴォエルツィオ",
+   "readingKana": "ロベルトヴォエルツィオ"
+  },
+  "Luciano Sandrone": {
+   "nameJa": "ルチアーノ・サンドローネ",
+   "readingKana": "ルチアーノサンドローネ"
+  },
+  "Paolo Scavino": {
+   "nameJa": "パオロ・スカヴィーノ",
+   "readingKana": "パオロスカヴィーノ"
+  },
+  "Vietti": {
+   "nameJa": "ヴィエッティ",
+   "readingKana": "ヴィエッティ"
+  },
+  "Elio Altare": {
+   "nameJa": "エリオ・アルターレ",
+   "readingKana": "エリオアルターレ"
+  },
+  "Domenico Clerico": {
+   "nameJa": "ドメニコ・クレリコ",
+   "readingKana": "ドメニコクレリコ"
+  },
+  "Pio Cesare": {
+   "nameJa": "ピオ・チェーザレ",
+   "readingKana": "ピオチェーザレ"
+  },
+  "Ceretto": {
+   "nameJa": "チェレット",
+   "readingKana": "チェレット"
+  },
+  "Prunotto": {
+   "nameJa": "プルノット",
+   "readingKana": "プルノット"
+  },
+  "Elvio Cogno": {
+   "nameJa": "エルヴィオ・コーニョ",
+   "readingKana": "エルヴィオコーニョ"
+  },
+  "Giuseppe Rinaldi": {
+   "nameJa": "ジュゼッペ・リナルディ",
+   "readingKana": "ジュゼッペリナルディ"
+  },
+  "Bartolo Mascarello": {
+   "nameJa": "バルトーロ・マスカレッロ",
+   "readingKana": "バルトーロマスカレッロ"
+  },
+  "Comm. G.B. Burlotto": {
+   "nameJa": "ジー・ビー・ブルロット",
+   "readingKana": "ジービーブルロット"
+  },
+  "Produttori del Barbaresco": {
+   "nameJa": "プロドゥットーリ・デル・バルバレスコ",
+   "readingKana": "プロドゥットーリデルバルバレスコ"
+  },
+  "La Spinetta": {
+   "nameJa": "ラ・スピネッタ",
+   "readingKana": "ラスピネッタ"
+  },
+  "Braida": {
+   "nameJa": "ブライダ",
+   "readingKana": "ブライダ"
+  },
+  "Michele Chiarlo": {
+   "nameJa": "ミケーレ・キアーロ",
+   "readingKana": "ミケーレキアーロ"
+  },
+  "Allegrini": {
+   "nameJa": "アレグリーニ",
+   "readingKana": "アレグリーニ"
+  },
+  "Masi": {
+   "nameJa": "マージ",
+   "readingKana": "マージ"
+  },
+  "Bertani": {
+   "nameJa": "ベルターニ",
+   "readingKana": "ベルターニ"
+  },
+  "Zenato": {
+   "nameJa": "ゼナート",
+   "readingKana": "ゼナート"
+  },
+  "Tommasi": {
+   "nameJa": "トンマージ",
+   "readingKana": "トンマージ"
+  },
+  "Pieropan": {
+   "nameJa": "ピエロパン",
+   "readingKana": "ピエロパン"
+  },
+  "Nino Franco": {
+   "nameJa": "ニーノ・フランコ",
+   "readingKana": "ニーノフランコ"
+  },
+  "Bellavista": {
+   "nameJa": "ベッラヴィスタ",
+   "readingKana": "ベッラヴィスタ"
+  },
+  "Berlucchi": {
+   "nameJa": "ベルルッキ",
+   "readingKana": "ベルルッキ"
+  },
+  "Livio Felluga": {
+   "nameJa": "リヴィオ・フェッルーガ",
+   "readingKana": "リヴィオフェッルーガ"
+  },
+  "Jermann": {
+   "nameJa": "イエルマン",
+   "readingKana": "イエルマン"
+  },
+  "Gravner": {
+   "nameJa": "グラヴナー",
+   "readingKana": "グラヴナー"
+  },
+  "Radikon": {
+   "nameJa": "ラディコン",
+   "readingKana": "ラディコン"
+  },
+  "Planeta": {
+   "nameJa": "プラネータ",
+   "readingKana": "プラネータ"
+  },
+  "Donnafugata": {
+   "nameJa": "ドンナフガータ",
+   "readingKana": "ドンナフガータ"
+  },
+  "Occhipinti": {
+   "nameJa": "オッキピンティ",
+   "readingKana": "オッキピンティ"
+  },
+  "Tenuta delle Terre Nere": {
+   "nameJa": "テヌータ・デッレ・テッレ・ネーレ",
+   "readingKana": "テヌータデッレテッレネーレ"
+  },
+  "Graci": {
+   "nameJa": "グラーチ",
+   "readingKana": "グラーチ"
+  },
+  "Mastroberardino": {
+   "nameJa": "マストロベラルディーノ",
+   "readingKana": "マストロベラルディーノ"
+  },
+  "Quintodecimo": {
+   "nameJa": "クイントデーチモ",
+   "readingKana": "クイントデーチモ"
+  },
+  "Ciro Picariello": {
+   "nameJa": "チーロ・ピカリエッロ",
+   "readingKana": "チーロピカリエッロ"
+  },
+  "Tormaresca": {
+   "nameJa": "トルマレスカ",
+   "readingKana": "トルマレスカ"
+  },
+  "Masciarelli": {
+   "nameJa": "マシャレッリ",
+   "readingKana": "マシャレッリ"
+  },
+  "Emidio Pepe": {
+   "nameJa": "エミディオ・ペペ",
+   "readingKana": "エミディオペペ"
+  },
+  "Valentini": {
+   "nameJa": "ヴァレンティーニ",
+   "readingKana": "ヴァレンティーニ"
+  },
+  "Tiberio": {
+   "nameJa": "ティベーリオ",
+   "readingKana": "ティベーリオ"
+  },
+  "Soldera Case Basse": {
+   "nameJa": "ソルデラ・カーゼ・バッセ",
+   "readingKana": "ソルデラカーゼバッセ"
+  },
+  "Poderi Aldo Conterno": {
+   "nameJa": "ポデーリ・アルド・コンテルノ",
+   "readingKana": "ポデーリアルドコンテルノ"
+  },
+  "Giuseppe Mascarello e Figlio": {
+   "nameJa": "ジュゼッペ・マスカレッロ・エ・フィーリオ",
+   "readingKana": "ジュゼッペマスカレッロエフィーリオ"
+  },
+  "Ca' Del Bosco": {
+   "nameJa": "カ・デル・ボスコ",
+   "readingKana": "カデルボスコ"
+  },
+  "Feudi San Gregorio": {
+   "nameJa": "フェウディ・サン・グレゴーリオ",
+   "readingKana": "フェウディサングレゴーリオ"
+  },
+  "Azienda Agricola Frank Cornelissen": {
+   "nameJa": "フランク・コーネリッセン",
+   "readingKana": "フランクコーネリッセン"
+  },
+  "Marco de Bartoli": {
+   "nameJa": "マルコ・デ・バルトーリ",
+   "readingKana": "マルコデバルトーリ"
+  },
+  "Vega Sicilia": {
+   "nameJa": "ベガ・シシリア",
+   "readingKana": "ベガシシリア"
+  },
+  "Dominio de Pingus": {
+   "nameJa": "ドミニオ・デ・ピングス",
+   "readingKana": "ドミニオデピングス"
+  },
+  "Alvaro Palacios": {
+   "nameJa": "アルバロ・パラシオス",
+   "readingKana": "アルバロパラシオス"
+  },
+  "Clos Mogador": {
+   "nameJa": "クロス・モガドール",
+   "readingKana": "クロスモガドール"
+  },
+  "Clos Erasmus": {
+   "nameJa": "クロス・エラスムス",
+   "readingKana": "クロスエラスムス"
+  },
+  "Torres": {
+   "nameJa": "トーレス",
+   "readingKana": "トーレス"
+  },
+  "Gramona": {
+   "nameJa": "グラモーナ",
+   "readingKana": "グラモーナ"
+  },
+  "Recaredo": {
+   "nameJa": "レカレド",
+   "readingKana": "レカレド"
+  },
+  "Raventos i Blanc": {
+   "nameJa": "ラベントス・イ・ブラン",
+   "readingKana": "ラベントスイブラン"
+  },
+  "Codorniu": {
+   "nameJa": "コドルニウ",
+   "readingKana": "コドルニウ"
+  },
+  "Freixenet": {
+   "nameJa": "フレシネ",
+   "readingKana": "フレシネ"
+  },
+  "R. Lopez de Heredia": {
+   "nameJa": "ロペス・デ・レディア",
+   "readingKana": "ロペスデレディア"
+  },
+  "La Rioja Alta": {
+   "nameJa": "ラ・リオハ・アルタ",
+   "readingKana": "ラリオハアルタ"
+  },
+  "Marques de Riscal": {
+   "nameJa": "マルケス・デ・リスカル",
+   "readingKana": "マルケスデリスカル"
+  },
+  "Marques de Murrieta": {
+   "nameJa": "マルケス・デ・ムリエータ",
+   "readingKana": "マルケスデムリエータ"
+  },
+  "Muga": {
+   "nameJa": "ムガ",
+   "readingKana": "ムガ"
+  },
+  "Remelluri": {
+   "nameJa": "レメリューリ",
+   "readingKana": "レメリューリ"
+  },
+  "Roda": {
+   "nameJa": "ロダ",
+   "readingKana": "ロダ"
+  },
+  "Artadi": {
+   "nameJa": "アルタディ",
+   "readingKana": "アルタディ"
+  },
+  "Remirez de Ganuza": {
+   "nameJa": "レミレス・デ・ガヌサ",
+   "readingKana": "レミレスデガヌサ"
+  },
+  "Benjamin Romeo": {
+   "nameJa": "ベンハミン・ロメオ",
+   "readingKana": "ベンハミンロメオ"
+  },
+  "Contador": {
+   "nameJa": "コンタドール",
+   "readingKana": "コンタドール"
+  },
+  "Finca Allende": {
+   "nameJa": "フィンカ・アジェンデ",
+   "readingKana": "フィンカアジェンデ"
+  },
+  "Ramon Bilbao": {
+   "nameJa": "ラモン・ビルバオ",
+   "readingKana": "ラモンビルバオ"
+  },
+  "Aalto": {
+   "nameJa": "アアルト",
+   "readingKana": "アアルト"
+  },
+  "Emilio Moro": {
+   "nameJa": "エミリオ・モロ",
+   "readingKana": "エミリオモロ"
+  },
+  "Tinto Pesquera": {
+   "nameJa": "ティント・ペスケーラ",
+   "readingKana": "ティントペスケーラ"
+  },
+  "Hacienda Monasterio": {
+   "nameJa": "アシエンダ・モナステリオ",
+   "readingKana": "アシエンダモナステリオ"
+  },
+  "Pago de los Capellanes": {
+   "nameJa": "パゴ・デ・ロス・カペジャネス",
+   "readingKana": "パゴデロスカペジャネス"
+  },
+  "Arzuaga": {
+   "nameJa": "アルスアガ",
+   "readingKana": "アルスアガ"
+  },
+  "Abadia Retuerta": {
+   "nameJa": "アバディア・レトゥエルタ",
+   "readingKana": "アバディアレトゥエルタ"
+  },
+  "Numanthia": {
+   "nameJa": "ヌマンシア",
+   "readingKana": "ヌマンシア"
+  },
+  "Descendientes de J. Palacios": {
+   "nameJa": "デセンディエンテス・デ・ホタ・パラシオス",
+   "readingKana": "デセンディエンテスデホタパラシオス"
+  },
+  "Raul Perez": {
+   "nameJa": "ラウル・ペレス",
+   "readingKana": "ラウルペレス"
+  },
+  "CVNE": {
+   "nameJa": "クネ",
+   "readingKana": "クネ"
+  },
+  "Juve Y Camps": {
+   "nameJa": "ジュベ・イ・カンプス",
+   "readingKana": "ジュベイカンプス"
+  },
+  "Can Rafols Dels Caus": {
+   "nameJa": "カン・ラフォルス・デルス・カウス",
+   "readingKana": "カンラフォルスデルスカウス"
+  },
+  "Terroir Al Limit": {
+   "nameJa": "テロワール・アル・リミット",
+   "readingKana": "テロワールアルリミット"
+  },
+  "Opus One": {
+   "nameJa": "オーパス・ワン",
+   "readingKana": "オーパスワン"
+  },
+  "Screaming Eagle": {
+   "nameJa": "スクリーミング・イーグル",
+   "readingKana": "スクリーミングイーグル"
+  },
+  "Kenzo": {
+   "nameJa": "ケンゾー・エステート",
+   "readingKana": "ケンゾーエステート"
+  },
+  "Harlan Estate": {
+   "nameJa": "ハーラン・エステート",
+   "readingKana": "ハーランエステート"
+  },
+  "Hundred Acre": {
+   "nameJa": "ハンドレッド・エーカー",
+   "readingKana": "ハンドレッドエーカー"
+  },
+  "Sine Qua Non": {
+   "nameJa": "シネ・クア・ノン",
+   "readingKana": "シネクアノン"
+  },
+  "Kistler": {
+   "nameJa": "キスラー",
+   "readingKana": "キスラー"
+  },
+  "Kongsgaard": {
+   "nameJa": "コングスガード",
+   "readingKana": "コングスガード"
+  },
+  "Aubert": {
+   "nameJa": "オーベール",
+   "readingKana": "オーベール"
+  },
+  "Peter Michael": {
+   "nameJa": "ピーター・マイケル",
+   "readingKana": "ピーターマイケル"
+  },
+  "Caymus": {
+   "nameJa": "ケイマス",
+   "readingKana": "ケイマス"
+  },
+  "Silver Oak": {
+   "nameJa": "シルヴァー・オーク",
+   "readingKana": "シルヴァーオーク"
+  },
+  "Stag's Leap Wine Cellars": {
+   "nameJa": "スタッグス・リープ・ワイン・セラーズ",
+   "readingKana": "スタッグスリープワインセラーズ"
+  },
+  "Shafer": {
+   "nameJa": "シェーファー",
+   "readingKana": "シェーファー"
+  },
+  "Dominus Estate": {
+   "nameJa": "ドミナス・エステート",
+   "readingKana": "ドミナスエステート"
+  },
+  "Joseph Phelps": {
+   "nameJa": "ジョセフ・フェルプス",
+   "readingKana": "ジョセフフェルプス"
+  },
+  "Robert Mondavi Winery": {
+   "nameJa": "ロバート・モンダヴィ・ワイナリー",
+   "readingKana": "ロバートモンダヴィワイナリー"
+  },
+  "Beringer": {
+   "nameJa": "ベリンジャー",
+   "readingKana": "ベリンジャー"
+  },
+  "Duckhorn Vineyards": {
+   "nameJa": "ダックホーン・ヴィンヤーズ",
+   "readingKana": "ダックホーンヴィンヤーズ"
+  },
+  "Far Niente": {
+   "nameJa": "ファー・ニエンテ",
+   "readingKana": "ファーニエンテ"
+  },
+  "Heitz Cellar": {
+   "nameJa": "ハイツ・セラー",
+   "readingKana": "ハイツセラー"
+  },
+  "Chateau Montelena": {
+   "nameJa": "シャトー・モンテレーナ",
+   "readingKana": "シャトーモンテレーナ"
+  },
+  "Grgich Hills Estate": {
+   "nameJa": "ガーギッチ・ヒルズ・エステート",
+   "readingKana": "ガーギッチヒルズエステート"
+  },
+  "Stags' Leap Winery": {
+   "nameJa": "スタッグス・リープ・ワイナリー",
+   "readingKana": "スタッグスリープワイナリー"
+  },
+  "Frog's Leap": {
+   "nameJa": "フロッグス・リープ",
+   "readingKana": "フロッグスリープ"
+  },
+  "Ridge": {
+   "nameJa": "リッジ",
+   "readingKana": "リッジ"
+  },
+  "Mount Eden Vineyards": {
+   "nameJa": "マウント・エデン・ヴィンヤーズ",
+   "readingKana": "マウントエデンヴィンヤーズ"
+  },
+  "Calera": {
+   "nameJa": "カレラ",
+   "readingKana": "カレラ"
+  },
+  "Au Bon Climat": {
+   "nameJa": "オー・ボン・クリマ",
+   "readingKana": "オーボンクリマ"
+  },
+  "Sea Smoke": {
+   "nameJa": "シー・スモーク",
+   "readingKana": "シースモーク"
+  },
+  "Brewer-Clifton": {
+   "nameJa": "ブルーワー・クリフトン",
+   "readingKana": "ブルーワークリフトン"
+  },
+  "Sandhi": {
+   "nameJa": "サンディ",
+   "readingKana": "サンディ"
+  },
+  "Domaine de la Cote": {
+   "nameJa": "ドメーヌ・ド・ラ・コート",
+   "readingKana": "ドメーヌドラコート"
+  },
+  "Alban Vineyards": {
+   "nameJa": "アルバン・ヴィンヤーズ",
+   "readingKana": "アルバンヴィンヤーズ"
+  },
+  "Saxum": {
+   "nameJa": "サクサム",
+   "readingKana": "サクサム"
+  },
+  "L'Aventure": {
+   "nameJa": "ラヴァンチュール",
+   "readingKana": "ラヴァンチュール"
+  },
+  "Tablas Creek": {
+   "nameJa": "タブラス・クリーク",
+   "readingKana": "タブラスクリーク"
+  },
+  "Turley": {
+   "nameJa": "ターリー",
+   "readingKana": "ターリー"
+  },
+  "Williams Selyem": {
+   "nameJa": "ウィリアムズ・セリエム",
+   "readingKana": "ウィリアムズセリエム"
+  },
+  "Kosta Browne": {
+   "nameJa": "コスタ・ブラウン",
+   "readingKana": "コスタブラウン"
+  },
+  "DuMOL": {
+   "nameJa": "デュモル",
+   "readingKana": "デュモル"
+  },
+  "Merry Edwards": {
+   "nameJa": "メリー・エドワーズ",
+   "readingKana": "メリーエドワーズ"
+  },
+  "Littorai": {
+   "nameJa": "リトライ",
+   "readingKana": "リトライ"
+  },
+  "Hirsch": {
+   "nameJa": "ハーシュ",
+   "readingKana": "ハーシュ"
+  },
+  "Failla": {
+   "nameJa": "ファイラ",
+   "readingKana": "ファイラ"
+  },
+  "Arnot Roberts": {
+   "nameJa": "アーノット・ロバーツ",
+   "readingKana": "アーノットロバーツ"
+  },
+  "Roederer Estate": {
+   "nameJa": "ロデレール・エステート",
+   "readingKana": "ロデレールエステート"
+  },
+  "Schramsberg": {
+   "nameJa": "シュラムスバーグ",
+   "readingKana": "シュラムスバーグ"
+  },
+  "Domaine Carneros": {
+   "nameJa": "ドメーヌ・カーネロス",
+   "readingKana": "ドメーヌカーネロス"
+  },
+  "Chandon": {
+   "nameJa": "シャンドン",
+   "readingKana": "シャンドン"
+  },
+  "Argyle": {
+   "nameJa": "アーガイル",
+   "readingKana": "アーガイル"
+  },
+  "Domaine Drouhin Oregon": {
+   "nameJa": "ドメーヌ・ドルーアン・オレゴン",
+   "readingKana": "ドメーヌドルーアンオレゴン"
+  },
+  "Beaux Freres": {
+   "nameJa": "ボー・フレール",
+   "readingKana": "ボーフレール"
+  },
+  "Domaine Serene": {
+   "nameJa": "ドメーヌ・セレーヌ",
+   "readingKana": "ドメーヌセレーヌ"
+  },
+  "Antica Terra": {
+   "nameJa": "アンティカ・テッラ",
+   "readingKana": "アンティカテッラ"
+  },
+  "Penfolds": {
+   "nameJa": "ペンフォールズ",
+   "readingKana": "ペンフォールズ"
+  },
+  "Henschke": {
+   "nameJa": "ヘンチキ",
+   "readingKana": "ヘンチキ"
+  },
+  "Torbreck": {
+   "nameJa": "トーブレック",
+   "readingKana": "トーブレック"
+  },
+  "Two Hands": {
+   "nameJa": "トゥー・ハンズ",
+   "readingKana": "トゥーハンズ"
+  },
+  "d'Arenberg": {
+   "nameJa": "ダーレンベルグ",
+   "readingKana": "ダーレンベルグ"
+  },
+  "Yalumba": {
+   "nameJa": "ヤルンバ",
+   "readingKana": "ヤルンバ"
+  },
+  "De Bortoli": {
+   "nameJa": "デ・ボルトリ",
+   "readingKana": "デボルトリ"
+  },
+  "Tyrrell's": {
+   "nameJa": "ティレルズ",
+   "readingKana": "ティレルズ"
+  },
+  "Brokenwood": {
+   "nameJa": "ブロークンウッド",
+   "readingKana": "ブロークンウッド"
+  },
+  "Mount Pleasant": {
+   "nameJa": "マウント・プレザント",
+   "readingKana": "マウントプレザント"
+  },
+  "Yarra Yering": {
+   "nameJa": "ヤラ・イェリング",
+   "readingKana": "ヤライェリング"
+  },
+  "Giant Steps": {
+   "nameJa": "ジャイアント・ステップス",
+   "readingKana": "ジャイアントステップス"
+  },
+  "Oakridge": {
+   "nameJa": "オークリッジ",
+   "readingKana": "オークリッジ"
+  },
+  "Bass Phillip": {
+   "nameJa": "バス・フィリップ",
+   "readingKana": "バスフィリップ"
+  },
+  "By Farr": {
+   "nameJa": "バイ・ファー",
+   "readingKana": "バイファー"
+  },
+  "Cloudy Bay": {
+   "nameJa": "クラウディー・ベイ",
+   "readingKana": "クラウディーベイ"
+  },
+  "Villa Maria": {
+   "nameJa": "ヴィラ・マリア",
+   "readingKana": "ヴィラマリア"
+  },
+  "Brancott Estate": {
+   "nameJa": "ブランコット・エステート",
+   "readingKana": "ブランコットエステート"
+  },
+  "Oyster Bay": {
+   "nameJa": "オイスター・ベイ",
+   "readingKana": "オイスターベイ"
+  },
+  "Kim Crawford": {
+   "nameJa": "キム・クロフォード",
+   "readingKana": "キムクロフォード"
+  },
+  "Saint Clair": {
+   "nameJa": "セント・クレア",
+   "readingKana": "セントクレア"
+  },
+  "Matua": {
+   "nameJa": "マトゥア",
+   "readingKana": "マトゥア"
+  },
+  "Babich": {
+   "nameJa": "バビッチ",
+   "readingKana": "バビッチ"
+  },
+  "Kumeu River": {
+   "nameJa": "クメウ・リバー",
+   "readingKana": "クメウリバー"
+  },
+  "Te Mata": {
+   "nameJa": "テ・マタ",
+   "readingKana": "テマタ"
+  },
+  "Craggy Range": {
+   "nameJa": "クラギー・レンジ",
+   "readingKana": "クラギーレンジ"
+  },
+  "Church Road": {
+   "nameJa": "チャーチ・ロード",
+   "readingKana": "チャーチロード"
+  },
+  "Vidal": {
+   "nameJa": "ヴィダル",
+   "readingKana": "ヴィダル"
+  },
+  "Concha Y Toro": {
+   "nameJa": "コンチャ・イ・トロ",
+   "readingKana": "コンチャイトロ"
+  },
+  "Sena": {
+   "nameJa": "セーニャ",
+   "readingKana": "セーニャ"
+  },
+  "Errazuriz": {
+   "nameJa": "エラスリス",
+   "readingKana": "エラスリス"
+  },
+  "Vinedo Chadwick": {
+   "nameJa": "ビニェド・チャドウィック",
+   "readingKana": "ビニェドチャドウィック"
+  },
+  "Montes": {
+   "nameJa": "モンテス",
+   "readingKana": "モンテス"
+  },
+  "Casa Lapostolle": {
+   "nameJa": "カーサ・ラポストール",
+   "readingKana": "カーサラポストール"
+  },
+  "Clos Apalta": {
+   "nameJa": "クロス・アパルタ",
+   "readingKana": "クロスアパルタ"
+  },
+  "Santa Rita": {
+   "nameJa": "サンタ・リタ",
+   "readingKana": "サンタリタ"
+  },
+  "Emiliana": {
+   "nameJa": "エミリアーナ",
+   "readingKana": "エミリアーナ"
+  },
+  "Matetic": {
+   "nameJa": "マテティック",
+   "readingKana": "マテティック"
+  },
+  "Casa Marin": {
+   "nameJa": "カーサ・マリン",
+   "readingKana": "カーサマリン"
+  },
+  "De Martino": {
+   "nameJa": "デ・マルティーノ",
+   "readingKana": "デマルティーノ"
+  },
+  "Catena Zapata": {
+   "nameJa": "カテナ・サパータ",
+   "readingKana": "カテナサパータ"
+  },
+  "Familia Zuccardi": {
+   "nameJa": "ファミリア・ズッカルディ",
+   "readingKana": "ファミリアズッカルディ"
+  },
+  "Trapiche": {
+   "nameJa": "トラピチェ",
+   "readingKana": "トラピチェ"
+  },
+  "Norton": {
+   "nameJa": "ノートン",
+   "readingKana": "ノートン"
+  },
+  "Salentein": {
+   "nameJa": "サレンテイン",
+   "readingKana": "サレンテイン"
+  },
+  "Rutini": {
+   "nameJa": "ルティーニ",
+   "readingKana": "ルティーニ"
+  },
+  "Achaval Ferrer": {
+   "nameJa": "アチャバル・フェレール",
+   "readingKana": "アチャバルフェレール"
+  },
+  "Vina Cobos": {
+   "nameJa": "ビーニャ・コボス",
+   "readingKana": "ビーニャコボス"
+  },
+  "Susana Balbo": {
+   "nameJa": "スサーナ・バルボ",
+   "readingKana": "スサーナバルボ"
+  },
+  "Terrazas de los Andes": {
+   "nameJa": "テラザス・デ・ロス・アンデス",
+   "readingKana": "テラザスデロスアンデス"
+  },
+  "Clos de Los Siete": {
+   "nameJa": "クロス・デ・ロス・シエテ",
+   "readingKana": "クロスデロスシエテ"
+  },
+  "El Esteco": {
+   "nameJa": "エル・エステコ",
+   "readingKana": "エルエステコ"
+  },
+  "Colome": {
+   "nameJa": "コロメ",
+   "readingKana": "コロメ"
+  },
+  "Kaiken": {
+   "nameJa": "カイケン",
+   "readingKana": "カイケン"
+  },
+  "Luigi Bosca": {
+   "nameJa": "ルイジ・ボスカ",
+   "readingKana": "ルイジボスカ"
+  },
+  "Dona Paula": {
+   "nameJa": "ドニャ・パウラ",
+   "readingKana": "ドニャパウラ"
+  },
+  "Trivento": {
+   "nameJa": "トリベント",
+   "readingKana": "トリベント"
+  },
+  "Humberto Canale": {
+   "nameJa": "ウンベルト・カナーレ",
+   "readingKana": "ウンベルトカナーレ"
+  },
+  "Markus Molitor": {
+   "nameJa": "マルクス・モリトール",
+   "readingKana": "マルクスモリトール"
+  },
+  "Joh. Jos. Prum": {
+   "nameJa": "ヨハン・ヨゼフ・プリュム",
+   "readingKana": "ヨハンヨゼフプリュム"
+  },
+  "Keller": {
+   "nameJa": "ケラー",
+   "readingKana": "ケラー"
+  },
+  "Von Schubert": {
+   "nameJa": "フォン・シューベルト",
+   "readingKana": "フォンシューベルト"
+  },
+  "Donnhoff": {
+   "nameJa": "デーンホフ",
+   "readingKana": "デーンホフ"
+  },
+  "Egon Muller": {
+   "nameJa": "エゴン・ミュラー",
+   "readingKana": "エゴンミュラー"
+  },
+  "Dr. Loosen": {
+   "nameJa": "ドクター・ローゼン",
+   "readingKana": "ドクターローゼン"
+  },
+  "Willi Schaefer": {
+   "nameJa": "ヴィリ・シェーファー",
+   "readingKana": "ヴィリシェーファー"
+  },
+  "Fritz Haag": {
+   "nameJa": "フリッツ・ハーク",
+   "readingKana": "フリッツハーク"
+  },
+  "Forstmeister Geltz Zilliken": {
+   "nameJa": "フォルストマイスター・ゲルツ・ツィリケン",
+   "readingKana": "フォルストマイスターゲルツツィリケン"
+  },
+  "Schloss Lieser": {
+   "nameJa": "シュロス・リーザー",
+   "readingKana": "シュロスリーザー"
+  },
+  "Weingut Robert Weil": {
+   "nameJa": "ヴァイングート・ロバート・ヴァイル",
+   "readingKana": "ヴァイングートロバートヴァイル"
+  },
+  "von Winning": {
+   "nameJa": "フォン・ヴィニング",
+   "readingKana": "フォンヴィニング"
+  },
+  "Reichsrat von Buhl": {
+   "nameJa": "ライヒスラート・フォン・ブール",
+   "readingKana": "ライヒスラートフォンブール"
+  },
+  "Dr. Burklin-Wolf": {
+   "nameJa": "ドクター・ビュルクリン・ヴォルフ",
+   "readingKana": "ドクタービュルクリンヴォルフ"
+  },
+  "Georg Breuer": {
+   "nameJa": "ゲオルク・ブロイヤー",
+   "readingKana": "ゲオルクブロイヤー"
+  },
+  "Wittmann": {
+   "nameJa": "ヴィットマン",
+   "readingKana": "ヴィットマン"
+  },
+  "Kunstler": {
+   "nameJa": "キュンストラー",
+   "readingKana": "キュンストラー"
+  },
+  "Schloss Johannisberg": {
+   "nameJa": "シュロス・ヨハニスベルグ",
+   "readingKana": "シュロスヨハニスベルグ"
+  },
+  "Weinlaubenhof Kracher": {
+   "nameJa": "ヴァインラウベンホーフ・クラッハー",
+   "readingKana": "ヴァインラウベンホーフクラッハー"
+  },
+  "Domane Wachau": {
+   "nameJa": "ドメーネ・ヴァッハウ",
+   "readingKana": "ドメーネヴァッハウ"
+  },
+  "Brundlmayer": {
+   "nameJa": "ブリュンドルマイヤー",
+   "readingKana": "ブリュンドルマイヤー"
+  },
+  "Schloss Gobelsburg": {
+   "nameJa": "シュロス・ゴベルスブルグ",
+   "readingKana": "シュロスゴベルスブルグ"
+  },
+  "Weingut Knoll": {
+   "nameJa": "ヴァイングート・クノール",
+   "readingKana": "ヴァイングートクノール"
+  },
+  "Franz Hirtzberger": {
+   "nameJa": "フランツ・ヒルツベルガー",
+   "readingKana": "フランツヒルツベルガー"
+  },
+  "Nikolaihof": {
+   "nameJa": "ニコライホーフ",
+   "readingKana": "ニコライホーフ"
+  },
+  "Niepoort": {
+   "nameJa": "ニーポート",
+   "readingKana": "ニーポート"
+  },
+  "Lustau": {
+   "nameJa": "ルスタウ",
+   "readingKana": "ルスタウ"
+  },
+  "Jose Maria da Fonseca": {
+   "nameJa": "ジョゼ・マリア・ダ・フォンセカ",
+   "readingKana": "ジョゼマリアダフォンセカ"
+  },
+  "Fonseca": {
+   "nameJa": "フォンセカ",
+   "readingKana": "フォンセカ"
+  },
+  "Taylor's": {
+   "nameJa": "テイラーズ",
+   "readingKana": "テイラーズ"
+  },
+  "Graham's": {
+   "nameJa": "グラハムズ",
+   "readingKana": "グラハムズ"
+  },
+  "Dow's": {
+   "nameJa": "ダウズ",
+   "readingKana": "ダウズ"
+  },
+  "Warre's": {
+   "nameJa": "ウォーレズ",
+   "readingKana": "ウォーレズ"
+  },
+  "Cockburn's": {
+   "nameJa": "コックバーンズ",
+   "readingKana": "コックバーンズ"
+  },
+  "Sandeman": {
+   "nameJa": "サンデマン",
+   "readingKana": "サンデマン"
+  },
+  "Quinta do Noval": {
+   "nameJa": "キンタ・ド・ノヴァル",
+   "readingKana": "キンタドノヴァル"
+  },
+  "Ramos Pinto": {
+   "nameJa": "ラモス・ピント",
+   "readingKana": "ラモスピント"
+  },
+  "Ferreira": {
+   "nameJa": "フェレイラ",
+   "readingKana": "フェレイラ"
+  },
+  "Quinta do Crasto": {
+   "nameJa": "キンタ・ド・クラスト",
+   "readingKana": "キンタドクラスト"
+  },
+  "Quinta do Vale Meao": {
+   "nameJa": "キンタ・ド・ヴァーレ・メアン",
+   "readingKana": "キンタドヴァーレメアン"
+  },
+  "Quinta do Vesuvio": {
+   "nameJa": "キンタ・ド・ヴェスヴィオ",
+   "readingKana": "キンタドヴェスヴィオ"
+  },
+  "Quinta de la Rosa": {
+   "nameJa": "キンタ・デ・ラ・ロサ",
+   "readingKana": "キンタデラロサ"
+  },
+  "Mateus": {
+   "nameJa": "マテウス",
+   "readingKana": "マテウス"
+  },
+  "Anselmo Mendes": {
+   "nameJa": "アンセルモ・メンデス",
+   "readingKana": "アンセルモメンデス"
+  },
+  "Soalheiro": {
+   "nameJa": "ソアリェイロ",
+   "readingKana": "ソアリェイロ"
+  },
+  "Filipa Pato": {
+   "nameJa": "フィリパ・パト",
+   "readingKana": "フィリパパト"
+  },
+  "Luis Pato": {
+   "nameJa": "ルイス・パト",
+   "readingKana": "ルイスパト"
+  },
+  "Esporao": {
+   "nameJa": "エスポラン",
+   "readingKana": "エスポラン"
+  },
+  "Joao Portugal Ramos": {
+   "nameJa": "ジョアン・ポルトガル・ラモス",
+   "readingKana": "ジョアンポルトガルラモス"
+  },
+  "Kanonkop": {
+   "nameJa": "カノンコップ",
+   "readingKana": "カノンコップ"
+  },
+  "Meerlust": {
+   "nameJa": "メアラスト",
+   "readingKana": "メアラスト"
+  },
+  "Rustenberg": {
+   "nameJa": "ラステンバーグ",
+   "readingKana": "ラステンバーグ"
+  },
+  "Vergelegen": {
+   "nameJa": "ヴェルゲレゲン",
+   "readingKana": "ヴェルゲレゲン"
+  },
+  "Thelema": {
+   "nameJa": "セレマ",
+   "readingKana": "セレマ"
+  },
+  "Ernie Els": {
+   "nameJa": "アーニー・エルス",
+   "readingKana": "アーニーエルス"
+  },
+  "La Motte": {
+   "nameJa": "ラ・モット",
+   "readingKana": "ラモット"
+  },
+  "Graham Beck": {
+   "nameJa": "グラハム・ベック",
+   "readingKana": "グラハムベック"
+  },
+  "Klein Constantia": {
+   "nameJa": "クライン・コンスタンシア",
+   "readingKana": "クラインコンスタンシア"
+  },
+  "Groot Constantia": {
+   "nameJa": "グルート・コンスタンシア",
+   "readingKana": "グルートコンスタンシア"
+  },
+  "Chateau Mercian": {
+   "nameJa": "シャトー・メルシャン",
+   "readingKana": "シャトーメルシャン"
+  },
+  "Takahiko": {
+   "nameJa": "ドメーヌ・タカヒコ",
+   "readingKana": "ドメーヌタカヒコ"
+  },
+  "Domaine Takahiko": {
+   "nameJa": "ドメーヌ・タカヒコ",
+   "readingKana": "ドメーヌタカヒコ"
+  },
+  "Kondo": {
+   "nameJa": "近藤ヴィンヤード",
+   "readingKana": "コンドウヴィンヤード"
+  },
+  "Takeda Winery": {
+   "nameJa": "タケダワイナリー",
+   "readingKana": "タケダワイナリー"
+  },
+  "Villa d'Est": {
+   "nameJa": "ヴィラデスト",
+   "readingKana": "ヴィラデスト"
+  },
+  "Grace Wine": {
+   "nameJa": "グレイスワイン",
+   "readingKana": "グレイスワイン"
+  },
+  "Beau Paysage Tsugane": {
+   "nameJa": "ボーペイサージュ・ツガネ",
+   "readingKana": "ボーペイサージュツガネ"
+  },
+  "Domaine Nakajima": {
+   "nameJa": "ドメーヌ・ナカジマ",
+   "readingKana": "ドメーヌナカジマ"
+  },
+  "Nakazawa Vineyard": {
+   "nameJa": "ナカザワヴィンヤード",
+   "readingKana": "ナカザワヴィンヤード"
+  },
+  "Coco Farm": {
+   "nameJa": "ココ・ファーム・ワイナリー",
+   "readingKana": "ココファームワイナリー"
+  },
+  "Kido": {
+   "nameJa": "城戸ワイナリー",
+   "readingKana": "キドワイナリー"
+  },
+  "Oyamada": {
+   "nameJa": "ドメーヌ・オヤマダ",
+   "readingKana": "ドメーヌオヤマダ"
+  },
+  "Tomi No Oka Winery": {
+   "nameJa": "登美の丘ワイナリー",
+   "readingKana": "トミノオカワイナリー"
+  },
+  "Mie Ikeno": {
+   "nameJa": "ミエ・イケノ",
+   "readingKana": "ミエイケノ"
+  },
+  "Domaine Yui": {
+   "nameJa": "ドメーヌ・ユイ",
+   "readingKana": "ドメーヌユイ"
+  },
+  "Suntory": {
+   "nameJa": "サントリー",
+   "readingKana": "サントリー"
+  },
+  "Katsunuma": {
+   "nameJa": "勝沼醸造",
+   "readingKana": "カツヌマジョウゾウ"
+  },
+  "Adega Vinicola D'Aruga": {
+   "nameJa": "アルガブランカ",
+   "readingKana": "アルガブランカ"
+  },
+  "Chanter (Diamond Winery)": {
+   "nameJa": "ダイヤモンド酒造",
+   "readingKana": "ダイヤモンドシュゾウ"
+  },
+  "De Montille & Hokkaido": {
+   "nameJa": "ド・モンティーユ・アンド・ホッカイドウ",
+   "readingKana": "ドモンティーユアンドホッカイドウ"
+  },
+  "Ulysse Collin": {
+   "nameJa": "ユリス・コラン",
+   "readingKana": "ユリスコラン"
+  },
+  "Isole e Olena": {
+   "nameJa": "イゾレ・エ・オレーナ",
+   "readingKana": "イゾレエオレーナ"
+  },
+  "Cuilleron": {
+   "nameJa": "キュイユロン",
+   "readingKana": "キュイユロン"
+  },
+  "Willi Brundlmayer": {
+   "nameJa": "ヴィリ・ブリュンドルマイヤー",
+   "readingKana": "ヴィリブリュンドルマイヤー"
+  },
+  "Mount Pleasant (McWilliams)": {
+   "nameJa": "マウント・プレザント",
+   "readingKana": "マウントプレザント"
+  },
+  "Domaine Paul Pillot": {
+   "nameJa": "ドメーヌ・ポール・ピヨ",
+   "readingKana": "ドメーヌポールピヨ"
+  },
+  "Domaine Michel Niellon": {
+   "nameJa": "ドメーヌ・ミシェル・ニーロン",
+   "readingKana": "ドメーヌミシェルニーロン"
+  },
+  "Domaine Bernard Moreau": {
+   "nameJa": "ドメーヌ・ベルナール・モロー",
+   "readingKana": "ドメーヌベルナールモロー"
+  },
+  "Domaine Jean Louis Chave": {
+   "nameJa": "ドメーヌ・ジャン・ルイ・シャーヴ",
+   "readingKana": "ドメーヌジャンルイシャーヴ"
+  },
+  "Dominus": {
+   "nameJa": "ドミナス",
+   "readingKana": "ドミナス"
+  },
+  "Robert Mondavi": {
+   "nameJa": "ロバート・モンダヴィ",
+   "readingKana": "ロバートモンダヴィ"
+  },
+  "Domaine Louis Jadot": {
+   "nameJa": "ドメーヌ・ルイ・ジャド",
+   "readingKana": "ドメーヌルイジャド"
+  },
+  "Joseph Faiveley": {
+   "nameJa": "ジョセフ・フェヴレ",
+   "readingKana": "ジョセフフェヴレ"
+  },
+  "Domaine Louis Latour": {
+   "nameJa": "ドメーヌ・ルイ・ラトゥール",
+   "readingKana": "ドメーヌルイラトゥール"
+  },
+  "Esprit Leflaive": {
+   "nameJa": "エスプリ・ルフレーヴ",
+   "readingKana": "エスプリルフレーヴ"
+  },
+  "Valentin Leflaive": {
+   "nameJa": "ヴァランタン・ルフレーヴ",
+   "readingKana": "ヴァランタンルフレーヴ"
+  },
+  "Domaines Leflaive": {
+   "nameJa": "ドメーヌ・ルフレーヴ",
+   "readingKana": "ドメーヌルフレーヴ"
+  },
+  "Jean-Marc Roulot": {
+   "nameJa": "ジャン・マルク・ルーロ",
+   "readingKana": "ジャンマルクルーロ"
+  },
+  "Domaine Overnoy": {
+   "nameJa": "ドメーヌ・オヴェルノワ",
+   "readingKana": "ドメーヌオヴェルノワ"
+  }
+ },
+ "varieties": {
+  "Pinot Noir": {
+   "nameJa": "ピノ・ノワール",
+   "readingKana": "ピノノワール"
+  },
+  "Chardonnay": {
+   "nameJa": "シャルドネ",
+   "readingKana": "シャルドネ"
+  },
+  "Riesling": {
+   "nameJa": "リースリング",
+   "readingKana": "リースリング"
+  },
+  "Cabernet Sauvignon": {
+   "nameJa": "カベルネ・ソーヴィニヨン",
+   "readingKana": "カベルネソーヴィニヨン"
+  },
+  "Sauvignon Blanc": {
+   "nameJa": "ソーヴィニヨン・ブラン",
+   "readingKana": "ソーヴィニヨンブラン"
+  },
+  "Syrah": {
+   "nameJa": "シラー",
+   "readingKana": "シラー"
+  },
+  "Shiraz": {
+   "nameJa": "シラーズ",
+   "readingKana": "シラーズ"
+  },
+  "Merlot": {
+   "nameJa": "メルロー",
+   "readingKana": "メルロー"
+  },
+  "Malbec": {
+   "nameJa": "マルベック",
+   "readingKana": "マルベック"
+  },
+  "Pinot Gris": {
+   "nameJa": "ピノ・グリ",
+   "readingKana": "ピノグリ"
+  },
+  "Gewurztraminer": {
+   "nameJa": "ゲヴュルツトラミネール",
+   "readingKana": "ゲヴュルツトラミネール"
+  },
+  "Grenache": {
+   "nameJa": "グルナッシュ",
+   "readingKana": "グルナッシュ"
+  },
+  "Cabernet Franc": {
+   "nameJa": "カベルネ・フラン",
+   "readingKana": "カベルネフラン"
+  },
+  "Viognier": {
+   "nameJa": "ヴィオニエ",
+   "readingKana": "ヴィオニエ"
+  },
+  "Zinfandel": {
+   "nameJa": "ジンファンデル",
+   "readingKana": "ジンファンデル"
+  },
+  "Barbera": {
+   "nameJa": "バルベーラ",
+   "readingKana": "バルベーラ"
+  },
+  "Gruner Veltliner": {
+   "nameJa": "グリューナー・ヴェルトリーナー",
+   "readingKana": "グリューナーヴェルトリーナー"
+  },
+  "Pinot Grigio": {
+   "nameJa": "ピノ・グリージョ",
+   "readingKana": "ピノグリージョ"
+  },
+  "Tempranillo": {
+   "nameJa": "テンプラニーリョ",
+   "readingKana": "テンプラニーリョ"
+  },
+  "Chenin Blanc": {
+   "nameJa": "シュナン・ブラン",
+   "readingKana": "シュナンブラン"
+  },
+  "Semillon": {
+   "nameJa": "セミヨン",
+   "readingKana": "セミヨン"
+  },
+  "Nebbiolo": {
+   "nameJa": "ネッビオーロ",
+   "readingKana": "ネッビオーロ"
+  },
+  "Spatburgunder": {
+   "nameJa": "シュペートブルグンダー",
+   "readingKana": "シュペートブルグンダー"
+  },
+  "Sangiovese": {
+   "nameJa": "サンジョヴェーゼ",
+   "readingKana": "サンジョヴェーゼ"
+  },
+  "Muscat": {
+   "nameJa": "マスカット",
+   "readingKana": "マスカット"
+  },
+  "Pinot Blanc": {
+   "nameJa": "ピノ・ブラン",
+   "readingKana": "ピノブラン"
+  },
+  "Aligote": {
+   "nameJa": "アリゴテ",
+   "readingKana": "アリゴテ"
+  },
+  "Carmenere": {
+   "nameJa": "カルメネール",
+   "readingKana": "カルメネール"
+  },
+  "Montepulciano": {
+   "nameJa": "モンテプルチアーノ",
+   "readingKana": "モンテプルチアーノ"
+  },
+  "Petit Verdot": {
+   "nameJa": "プティ・ヴェルド",
+   "readingKana": "プティヴェルド"
+  },
+  "Albarino": {
+   "nameJa": "アルバリーニョ",
+   "readingKana": "アルバリーニョ"
+  },
+  "Mourvedre": {
+   "nameJa": "ムールヴェードル",
+   "readingKana": "ムールヴェードル"
+  },
+  "Moscato": {
+   "nameJa": "モスカート",
+   "readingKana": "モスカート"
+  },
+  "Petite Sirah": {
+   "nameJa": "プティ・シラー",
+   "readingKana": "プティシラー"
+  },
+  "Primitivo": {
+   "nameJa": "プリミティーヴォ",
+   "readingKana": "プリミティーヴォ"
+  },
+  "Vermentino": {
+   "nameJa": "ヴェルメンティーノ",
+   "readingKana": "ヴェルメンティーノ"
+  },
+  "Garnacha": {
+   "nameJa": "ガルナッチャ",
+   "readingKana": "ガルナッチャ"
+  },
+  "Weissburgunder": {
+   "nameJa": "ヴァイスブルグンダー",
+   "readingKana": "ヴァイスブルグンダー"
+  },
+  "Gamay": {
+   "nameJa": "ガメイ",
+   "readingKana": "ガメイ"
+  },
+  "Pinotage": {
+   "nameJa": "ピノタージュ",
+   "readingKana": "ピノタージュ"
+  },
+  "Dolcetto": {
+   "nameJa": "ドルチェット",
+   "readingKana": "ドルチェット"
+  },
+  "Blaufrankisch": {
+   "nameJa": "ブラウフレンキッシュ",
+   "readingKana": "ブラウフレンキッシュ"
+  },
+  "Aglianico": {
+   "nameJa": "アリアニコ",
+   "readingKana": "アリアニコ"
+  },
+  "Sylvaner": {
+   "nameJa": "シルヴァーナー",
+   "readingKana": "シルヴァーナー"
+  },
+  "Roussanne": {
+   "nameJa": "ルーサンヌ",
+   "readingKana": "ルーサンヌ"
+  },
+  "Malvasia": {
+   "nameJa": "マルヴァジア",
+   "readingKana": "マルヴァジア"
+  },
+  "Nero d'Avola": {
+   "nameJa": "ネーロ・ダーヴォラ",
+   "readingKana": "ネーロダーヴォラ"
+  },
+  "Zweigelt": {
+   "nameJa": "ツヴァイゲルト",
+   "readingKana": "ツヴァイゲルト"
+  },
+  "Verdejo": {
+   "nameJa": "ヴェルデホ",
+   "readingKana": "ヴェルデホ"
+  },
+  "Fiano": {
+   "nameJa": "フィアーノ",
+   "readingKana": "フィアーノ"
+  },
+  "Carignan": {
+   "nameJa": "カリニャン",
+   "readingKana": "カリニャン"
+  },
+  "Cinsault": {
+   "nameJa": "サンソー",
+   "readingKana": "サンソー"
+  },
+  "Auxerrois": {
+   "nameJa": "オーセロワ",
+   "readingKana": "オーセロワ"
+  },
+  "Arneis": {
+   "nameJa": "アルネイス",
+   "readingKana": "アルネイス"
+  },
+  "Carinena": {
+   "nameJa": "カリニェーナ",
+   "readingKana": "カリニェーナ"
+  },
+  "Pinot Nero": {
+   "nameJa": "ピノ・ネーロ",
+   "readingKana": "ピノネーロ"
+  },
+  "Savagnin": {
+   "nameJa": "サヴァニャン",
+   "readingKana": "サヴァニャン"
+  },
+  "Grauburgunder": {
+   "nameJa": "グラウブルグンダー",
+   "readingKana": "グラウブルグンダー"
+  },
+  "Meunier": {
+   "nameJa": "ムニエ",
+   "readingKana": "ムニエ"
+  },
+  "Marsanne": {
+   "nameJa": "マルサンヌ",
+   "readingKana": "マルサンヌ"
+  },
+  "Tannat": {
+   "nameJa": "タナ",
+   "readingKana": "タナ"
+  },
+  "Alicante": {
+   "nameJa": "アリカンテ",
+   "readingKana": "アリカンテ"
+  },
+  "Touriga Nacional": {
+   "nameJa": "トゥリガ・ナショナル",
+   "readingKana": "トゥリガナショナル"
+  },
+  "Mencia": {
+   "nameJa": "メンシア",
+   "readingKana": "メンシア"
+  },
+  "Verdicchio": {
+   "nameJa": "ヴェルディッキオ",
+   "readingKana": "ヴェルディッキオ"
+  },
+  "Monastrell": {
+   "nameJa": "モナストレル",
+   "readingKana": "モナストレル"
+  },
+  "Lagrein": {
+   "nameJa": "ラグレイン",
+   "readingKana": "ラグレイン"
+  },
+  "Trebbiano": {
+   "nameJa": "トレッビアーノ",
+   "readingKana": "トレッビアーノ"
+  },
+  "Grillo": {
+   "nameJa": "グリッロ",
+   "readingKana": "グリッロ"
+  },
+  "Grenache Blanc": {
+   "nameJa": "グルナッシュ・ブラン",
+   "readingKana": "グルナッシュブラン"
+  },
+  "Silvaner": {
+   "nameJa": "ジルヴァーナー",
+   "readingKana": "ジルヴァーナー"
+  },
+  "Negroamaro": {
+   "nameJa": "ネグロアマーロ",
+   "readingKana": "ネグロアマーロ"
+  },
+  "Greco": {
+   "nameJa": "グレーコ",
+   "readingKana": "グレーコ"
+  },
+  "Moscatel": {
+   "nameJa": "モスカテル",
+   "readingKana": "モスカテル"
+  },
+  "Bacchus": {
+   "nameJa": "バッカス",
+   "readingKana": "バッカス"
+  },
+  "Godello": {
+   "nameJa": "ゴデーリョ",
+   "readingKana": "ゴデーリョ"
+  },
+  "Falanghina": {
+   "nameJa": "ファランギーナ",
+   "readingKana": "ファランギーナ"
+  },
+  "Trousseau": {
+   "nameJa": "トルソー",
+   "readingKana": "トルソー"
+  },
+  "Friulano": {
+   "nameJa": "フリウラーノ",
+   "readingKana": "フリウラーノ"
+  },
+  "Scheurebe": {
+   "nameJa": "ショイレーベ",
+   "readingKana": "ショイレーベ"
+  },
+  "Furmint": {
+   "nameJa": "フルミント",
+   "readingKana": "フルミント"
+  },
+  "Alvarinho": {
+   "nameJa": "アルヴァリーニョ",
+   "readingKana": "アルヴァリーニョ"
+  },
+  "Picpoul": {
+   "nameJa": "ピクプール",
+   "readingKana": "ピクプール"
+  },
+  "Graciano": {
+   "nameJa": "グラシアーノ",
+   "readingKana": "グラシアーノ"
+  },
+  "Lambrusco": {
+   "nameJa": "ランブルスコ",
+   "readingKana": "ランブルスコ"
+  },
+  "Pinot Bianco": {
+   "nameJa": "ピノ・ビアンコ",
+   "readingKana": "ピノビアンコ"
+  },
+  "Pedro Ximenez": {
+   "nameJa": "ペドロ・ヒメネス",
+   "readingKana": "ペドロヒメネス"
+  },
+  "Welschriesling": {
+   "nameJa": "ヴェルシュリースリング",
+   "readingKana": "ヴェルシュリースリング"
+  },
+  "Saperavi": {
+   "nameJa": "サペラヴィ",
+   "readingKana": "サペラヴィ"
+  },
+  "Lemberger": {
+   "nameJa": "レンベルガー",
+   "readingKana": "レンベルガー"
+  },
+  "Pinot Meunier": {
+   "nameJa": "ピノ・ムニエ",
+   "readingKana": "ピノムニエ"
+  },
+  "Cesanese": {
+   "nameJa": "チェザネーゼ",
+   "readingKana": "チェザネーゼ"
+  },
+  "Assyrtiko": {
+   "nameJa": "アシルティコ",
+   "readingKana": "アシルティコ"
+  },
+  "Petit Manseng": {
+   "nameJa": "プティ・マンサン",
+   "readingKana": "プティマンサン"
+  },
+  "Refosco": {
+   "nameJa": "レフォスコ",
+   "readingKana": "レフォスコ"
+  },
+  "Durif": {
+   "nameJa": "デュリフ",
+   "readingKana": "デュリフ"
+  },
+  "St Laurent": {
+   "nameJa": "ザンクト・ラウレント",
+   "readingKana": "ザンクトラウレント"
+  },
+  "Grenache Noir": {
+   "nameJa": "グルナッシュ・ノワール",
+   "readingKana": "グルナッシュノワール"
+  },
+  "Bobal": {
+   "nameJa": "ボバル",
+   "readingKana": "ボバル"
+  },
+  "Arinto": {
+   "nameJa": "アリント",
+   "readingKana": "アリント"
+  },
+  "Catarratto": {
+   "nameJa": "カタラット",
+   "readingKana": "カタラット"
+  },
+  "Colombard": {
+   "nameJa": "コロンバール",
+   "readingKana": "コロンバール"
+  },
+  "Solaris": {
+   "nameJa": "ソラリス",
+   "readingKana": "ソラリス"
+  },
+  "Morillon": {
+   "nameJa": "モリヨン",
+   "readingKana": "モリヨン"
+  },
+  "Dornfelder": {
+   "nameJa": "ドルンフェルダー",
+   "readingKana": "ドルンフェルダー"
+  },
+  "Viura": {
+   "nameJa": "ビウラ",
+   "readingKana": "ビウラ"
+  },
+  "Poulsard": {
+   "nameJa": "プールサール",
+   "readingKana": "プールサール"
+  },
+  "Chasselas": {
+   "nameJa": "シャスラ",
+   "readingKana": "シャスラ"
+  },
+  "Ortega": {
+   "nameJa": "オルテガ",
+   "readingKana": "オルテガ"
+  },
+  "Macabeo": {
+   "nameJa": "マカベオ",
+   "readingKana": "マカベオ"
+  },
+  "Kerner": {
+   "nameJa": "ケルナー",
+   "readingKana": "ケルナー"
+  },
+  "Cortese": {
+   "nameJa": "コルテーゼ",
+   "readingKana": "コルテーゼ"
+  },
+  "Freisa": {
+   "nameJa": "フレイザ",
+   "readingKana": "フレイザ"
+  },
+  "Teroldego": {
+   "nameJa": "テロルデゴ",
+   "readingKana": "テロルデゴ"
+  },
+  "Loureiro": {
+   "nameJa": "ロウレイロ",
+   "readingKana": "ロウレイロ"
+  },
+  "Nerello Mascalese": {
+   "nameJa": "ネレッロ・マスカレーゼ",
+   "readingKana": "ネレッロマスカレーゼ"
+  },
+  "Rkatsiteli": {
+   "nameJa": "ルカツィテリ",
+   "readingKana": "ルカツィテリ"
+  },
+  "Alicante Bouschet": {
+   "nameJa": "アリカンテ・ブーシェ",
+   "readingKana": "アリカンテブーシェ"
+  },
+  "Malvazija": {
+   "nameJa": "マルヴァジヤ",
+   "readingKana": "マルヴァジヤ"
+  },
+  "Cinsaut": {
+   "nameJa": "サンソー",
+   "readingKana": "サンソー"
+  }
+ },
+ "colors": {
+  "red": {
+   "nameJa": "赤ワイン",
+   "readingKana": "アカワイン"
+  },
+  "white": {
+   "nameJa": "白ワイン",
+   "readingKana": "シロワイン"
+  },
+  "sparkling": {
+   "nameJa": "スパークリングワイン",
+   "readingKana": "スパークリングワイン"
+  },
+  "rose": {
+   "nameJa": "ロゼワイン",
+   "readingKana": "ロゼワイン"
+  },
+  "fortified": {
+   "nameJa": "酒精強化ワイン",
+   "readingKana": "シュセイキョウカワイン"
+  },
+  "other": {
+   "nameJa": "その他",
+   "readingKana": "ソノタ"
+  }
+ },
+ "classifications": {
+  "Premier Cru": {
+   "nameJa": "プルミエ・クリュ",
+   "readingKana": "プルミエクリュ"
+  },
+  "Grand Cru": {
+   "nameJa": "グラン・クリュ",
+   "readingKana": "グランクリュ"
+  },
+  "Erste Lage": {
+   "nameJa": "エルステ・ラーゲ",
+   "readingKana": "エルステラーゲ"
+  },
+  "Grand Cru Classe": {
+   "nameJa": "グラン・クリュ・クラッセ",
+   "readingKana": "グランクリュクラッセ"
+  },
+  "2eme Cru Classe": {
+   "nameJa": "ドゥージエム・クリュ・クラッセ",
+   "readingKana": "ドゥージエムクリュクラッセ"
+  },
+  "Cru Classe": {
+   "nameJa": "クリュ・クラッセ",
+   "readingKana": "クリュクラッセ"
+  },
+  "Premier Cru Classe": {
+   "nameJa": "プルミエ・クリュ・クラッセ",
+   "readingKana": "プルミエクリュクラッセ"
+  },
+  "5eme Cru Classe": {
+   "nameJa": "サンキエム・クリュ・クラッセ",
+   "readingKana": "サンキエムクリュクラッセ"
+  },
+  "Premier Grand Cru Classe B": {
+   "nameJa": "プルミエ・グラン・クリュ・クラッセB",
+   "readingKana": "プルミエグランクリュクラッセビー"
+  },
+  "3eme Cru Classe": {
+   "nameJa": "トロワジエム・クリュ・クラッセ",
+   "readingKana": "トロワジエムクリュクラッセ"
+  },
+  "4eme Cru Classe": {
+   "nameJa": "カトリエム・クリュ・クラッセ",
+   "readingKana": "カトリエムクリュクラッセ"
+  },
+  "Premier Grand Cru Classe A": {
+   "nameJa": "プルミエ・グラン・クリュ・クラッセA",
+   "readingKana": "プルミエグランクリュクラッセエー"
+  },
+  "Premier Cru Superieur": {
+   "nameJa": "プルミエ・クリュ・シュペリュール",
+   "readingKana": "プルミエクリュシュペリュール"
+  }
+ },
+ "styles": {
+  "Sparkling": {
+   "nameJa": "スパークリングワイン",
+   "readingKana": "スパークリングワイン"
+  },
+  "Port": {
+   "nameJa": "ポートワイン",
+   "readingKana": "ポートワイン"
+  },
+  "Madeira": {
+   "nameJa": "マデイラワイン",
+   "readingKana": "マデイラワイン"
+  },
+  "Sherry": {
+   "nameJa": "シェリー",
+   "readingKana": "シェリー"
+  },
+  "Vin Doux Naturel": {
+   "nameJa": "ヴァン・ドゥー・ナチュレル",
+   "readingKana": "ヴァンドゥーナチュレル"
+  },
+  "Marsala": {
+   "nameJa": "マルサラワイン",
+   "readingKana": "マルサラワイン"
+  },
+  "Moscatel de Setubal": {
+   "nameJa": "モスカテル・デ・セトゥーバル",
+   "readingKana": "モスカテルデセトゥーバル"
+  },
+  "Rutherglen": {
+   "nameJa": "ラザグレン",
+   "readingKana": "ラザグレン"
+  },
+  "Montilla-Moriles": {
+   "nameJa": "モンティージャ・モリーレス",
+   "readingKana": "モンティージャモリーレス"
+  }
+ },
+ "countries": {
+  "FR": {
+   "nameJa": "フランス",
+   "readingKana": "フランス"
+  },
+  "US": {
+   "nameJa": "アメリカ",
+   "readingKana": "アメリカ"
+  },
+  "IT": {
+   "nameJa": "イタリア",
+   "readingKana": "イタリア"
+  },
+  "AU": {
+   "nameJa": "オーストラリア",
+   "readingKana": "オーストラリア"
+  },
+  "ES": {
+   "nameJa": "スペイン",
+   "readingKana": "スペイン"
+  },
+  "DE": {
+   "nameJa": "ドイツ",
+   "readingKana": "ドイツ"
+  },
+  "ZA": {
+   "nameJa": "南アフリカ",
+   "readingKana": "ミナミアフリカ"
+  },
+  "PT": {
+   "nameJa": "ポルトガル",
+   "readingKana": "ポルトガル"
+  },
+  "AR": {
+   "nameJa": "アルゼンチン",
+   "readingKana": "アルゼンチン"
+  },
+  "NZ": {
+   "nameJa": "ニュージーランド",
+   "readingKana": "ニュージーランド"
+  },
+  "AT": {
+   "nameJa": "オーストリア",
+   "readingKana": "オーストリア"
+  },
+  "CL": {
+   "nameJa": "チリ",
+   "readingKana": "チリ"
+  },
+  "CA": {
+   "nameJa": "カナダ",
+   "readingKana": "カナダ"
+  },
+  "CH": {
+   "nameJa": "スイス",
+   "readingKana": "スイス"
+  },
+  "GB": {
+   "nameJa": "イギリス",
+   "readingKana": "イギリス"
+  },
+  "LU": {
+   "nameJa": "ルクセンブルク",
+   "readingKana": "ルクセンブルク"
+  },
+  "MX": {
+   "nameJa": "メキシコ",
+   "readingKana": "メキシコ"
+  },
+  "GR": {
+   "nameJa": "ギリシャ",
+   "readingKana": "ギリシャ"
+  },
+  "HU": {
+   "nameJa": "ハンガリー",
+   "readingKana": "ハンガリー"
+  },
+  "SI": {
+   "nameJa": "スロベニア",
+   "readingKana": "スロベニア"
+  },
+  "LB": {
+   "nameJa": "レバノン",
+   "readingKana": "レバノン"
+  },
+  "IL": {
+   "nameJa": "イスラエル",
+   "readingKana": "イスラエル"
+  },
+  "GE": {
+   "nameJa": "ジョージア",
+   "readingKana": "ジョージア"
+  },
+  "MD": {
+   "nameJa": "モルドバ",
+   "readingKana": "モルドバ"
+  },
+  "HR": {
+   "nameJa": "クロアチア",
+   "readingKana": "クロアチア"
+  },
+  "CN": {
+   "nameJa": "中国",
+   "readingKana": "チュウゴク"
+  },
+  "JP": {
+   "nameJa": "日本",
+   "readingKana": "ニホン"
+  },
+  "DK": {
+   "nameJa": "デンマーク",
+   "readingKana": "デンマーク"
+  },
+  "BG": {
+   "nameJa": "ブルガリア",
+   "readingKana": "ブルガリア"
+  },
+  "UA": {
+   "nameJa": "ウクライナ",
+   "readingKana": "ウクライナ"
+  },
+  "UY": {
+   "nameJa": "ウルグアイ",
+   "readingKana": "ウルグアイ"
+  },
+  "RO": {
+   "nameJa": "ルーマニア",
+   "readingKana": "ルーマニア"
+  },
+  "MA": {
+   "nameJa": "モロッコ",
+   "readingKana": "モロッコ"
+  },
+  "SK": {
+   "nameJa": "スロバキア",
+   "readingKana": "スロバキア"
+  },
+  "BR": {
+   "nameJa": "ブラジル",
+   "readingKana": "ブラジル"
+  },
+  "AM": {
+   "nameJa": "アルメニア",
+   "readingKana": "アルメニア"
+  },
+  "NL": {
+   "nameJa": "オランダ",
+   "readingKana": "オランダ"
+  },
+  "MK": {
+   "nameJa": "北マケドニア",
+   "readingKana": "キタマケドニア"
+  },
+  "BE": {
+   "nameJa": "ベルギー",
+   "readingKana": "ベルギー"
+  },
+  "CZ": {
+   "nameJa": "チェコ",
+   "readingKana": "チェコ"
+  },
+  "CY": {
+   "nameJa": "キプロス",
+   "readingKana": "キプロス"
+  },
+  "TR": {
+   "nameJa": "トルコ",
+   "readingKana": "トルコ"
+  },
+  "RS": {
+   "nameJa": "セルビア",
+   "readingKana": "セルビア"
+  },
+  "TH": {
+   "nameJa": "タイ",
+   "readingKana": "タイ"
+  },
+  "PE": {
+   "nameJa": "ペルー",
+   "readingKana": "ペルー"
+  },
+  "BA": {
+   "nameJa": "ボスニア・ヘルツェゴビナ",
+   "readingKana": "ボスニアヘルツェゴビナ"
+  },
+  "MT": {
+   "nameJa": "マルタ",
+   "readingKana": "マルタ"
+  },
+  "IN": {
+   "nameJa": "インド",
+   "readingKana": "インド"
+  },
+  "SE": {
+   "nameJa": "スウェーデン",
+   "readingKana": "スウェーデン"
+  },
+  "PL": {
+   "nameJa": "ポーランド",
+   "readingKana": "ポーランド"
+  },
+  "SY": {
+   "nameJa": "シリア",
+   "readingKana": "シリア"
+  },
+  "HK": {
+   "nameJa": "香港",
+   "readingKana": "ホンコン"
+  },
+  "TN": {
+   "nameJa": "チュニジア",
+   "readingKana": "チュニジア"
+  },
+  "RU": {
+   "nameJa": "ロシア",
+   "readingKana": "ロシア"
+  },
+  "BT": {
+   "nameJa": "ブータン",
+   "readingKana": "ブータン"
+  },
+  "ME": {
+   "nameJa": "モンテネグロ",
+   "readingKana": "モンテネグロ"
+  },
+  "ID": {
+   "nameJa": "インドネシア",
+   "readingKana": "インドネシア"
+  },
+  "EC": {
+   "nameJa": "エクアドル",
+   "readingKana": "エクアドル"
+  },
+  "AL": {
+   "nameJa": "アルバニア",
+   "readingKana": "アルバニア"
+  }
+ }
+}

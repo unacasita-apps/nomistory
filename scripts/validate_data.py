@@ -13,6 +13,7 @@
   既存最大連番より大きいこと（削除済みIDの再利用防止）
 - overlay正本と data/sake.json の上乗せ項目（readingKana / aliases /
   description / products）の一致
+- wine overlay正本と data/wine.json の japaneseNames の一致、辞書キーの実在
 - whisky overlay正本と data/whisky.json の上乗せ項目（nameJa /
   brandNameJa / readingKana / aliases）の一致、日本銘柄 nameJa の存在
 """
@@ -189,6 +190,21 @@ def main() -> int:
               f"brands {len(w_overlay.get('brandEntries', []))}, "
               f"brandNameJa {w_stats['with_brand_name_ja']}/{len(whisky_doc['items'])}, "
               f"nameJa {w_stats['with_name_ja']}")
+    # wine overlay正本と data/wine.json の japaneseNames の一致
+    wine_overlay_path = next((p for p in (ROOT / "overlay" / "wine-overlay.json",
+                                          ROOT / "data" / "overlay" / "wine-overlay.json")
+                              if p.exists()), None)
+    if wine_overlay_path is not None:
+        wine_overlay = json.loads(wine_overlay_path.read_text(encoding="utf-8"))
+        wine_doc = json.loads((ROOT / "data" / "wine.json").read_text(encoding="utf-8"))
+        dict_names = ("regions", "subRegions", "producers", "varieties",
+                      "colors", "classifications", "styles", "countries")
+        expected = {name: wine_overlay.get(name, {}) for name in dict_names}
+        if wine_doc.get("japaneseNames") != expected:
+            errors.append("wine: japaneseNames differs from overlay/wine-overlay.json "
+                          "(run scripts/apply_overlay.py)")
+        print("wine overlay: " + ", ".join(
+            f"{name} {len(expected[name])}" for name in dict_names))
     if errors:
         print("NG:", *errors, sep="\n  ")
         return 1
