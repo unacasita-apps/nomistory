@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.24.6",
-  "generatedAt": "2026-12-24T08:42:17Z",
+  "dataVersion": "2026.12.24.7",
+  "generatedAt": "2026-12-24T11:10:05Z",
   "minAppVersion": "1.0.0",
   "files": [
     {
@@ -23,10 +23,10 @@
     {
       "genre": "whisky",
       "path": "data/whisky.json",
-      "sha256": "3b72b0ff1e6e0ca52894e0d3e3c227f222bf86fb6b5fc924d4ea35542ab8b63c",
-      "sizeBytes": 1413194,
+      "sha256": "efc185c6a621e8f5001a67d3fa42106050a4d6856e279cf2a119a61e3cc6b397",
+      "sizeBytes": 1791372,
       "itemCount": 4340,
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     }
   ]
 }
