@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""生成済み辞書JSONとmanifestの整合性検証。
+
+- JSON妥当性、schemaVersion、genre
+- id の一意性と形式 (<genre>:<sourceId>)
+- name 必須
+- manifest の sha256 / sizeBytes / itemCount と実ファイルの一致
+- 商品IF（2026-12-24確定）: products[] の項目・specs項目名の固定、
+  未投入の任意項目（description / image / note / specs）はキー省略
+  （空文字・空オブジェクト禁止。image省略＝noimage）
+- 商品ID（2026-12-24確定）: 全商品に不変ID <ブランドID>:product:<連番>
+  が必須で、ブランド一致・全体で一意。overlay の nextProductSeq は
+  既存最大連番より大きいこと（削除済みIDの再利用防止）
+- overlay正本と data/sake.json の上乗せ項目（readingKana / aliases /
+  description / products）の一致
+"""
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+PRODUCT_KEYS = {"id", "name", "readingKana", "description", "image", "note",
+                "specs", "source", "verifiedAt"}
+PRODUCT_ID_RE = re.compile(r"^(sake:[^:]+):product:([1-9][0-9]*)$")
+MERGE_FIELDS = ("readingKana", "aliases", "description", "products")
+# specs項目名は固定（overlay/sake-overlay.json の productSchema.specsKeys と一致させる）
+SPECS_KEYS = {
+    # 日本酒
+    "sakeType", "polishingRatio", "abv", "alcohol", "sakeMeterValue",
+    "acidity", "rice", "yeast", "method", "volumeMl",
+    # ワイン
+    "grapeVarieties", "classification", "color",
+    # ウイスキー
+    "ageYears", "peatLevel", "caskType",
+}
+
+
+def check_products(products, where, errors, brand_id=None, seen_ids=None):
+    """商品IF検証。件数サマリを返す。"""
+    stats = {"products": 0, "specs": 0, "description": 0, "image": 0, "with_id": 0}
+    for p in products or []:
+        stats["products"] += 1
+        pid = p.get("id")
+        m = PRODUCT_ID_RE.match(pid) if isinstance(pid, str) else None
+        if not m:
+            errors.append(f"{where}: product id missing/bad format: {pid!r} ({p.get('name')})")
+        else:
+            stats["with_id"] += 1
+            if brand_id is not None and m.group(1) != brand_id:
+                errors.append(f"{where}: product id brand mismatch: {pid} != {brand_id}")
+            if seen_ids is not None:
+                if pid in seen_ids:
+                    errors.append(f"{where}: duplicate product id: {pid}")
+                seen_ids.add(pid)
+        unknown = set(p) - PRODUCT_KEYS
+        if unknown:
+            errors.append(f"{where}: unknown product keys {sorted(unknown)}: {p.get('name')}")
+        if not (p.get("name") or "").strip():
+            errors.append(f"{where}: product without name")
+        if "readingKana" not in p:
+            errors.append(f"{where}: product without readingKana key: {p.get('name')}")
+        for key in ("description", "image", "note"):
+            if key in p:
+                stats[key] = stats.get(key, 0) + 1 if key in stats else 1
+                if not isinstance(p[key], str) or not p[key].strip():
+                    errors.append(f"{where}: product {key} must be non-empty string "
+                                  f"(omit key when unset): {p.get('name')}")
+        if "specs" in p:
+            stats["specs"] += 1
+            specs = p["specs"]
+            if not isinstance(specs, dict) or not specs:
+                errors.append(f"{where}: product specs must be non-empty object "
+                              f"(omit key when empty): {p.get('name')}")
+            else:
+                unknown_specs = set(specs) - SPECS_KEYS
+                if unknown_specs:
+                    errors.append(f"{where}: unknown specs keys {sorted(unknown_specs)}: {p.get('name')}")
+                for k, v in specs.items():
+                    if v is None or (isinstance(v, str) and not v.strip()):
+                        errors.append(f"{where}: specs.{k} is empty (omit key): {p.get('name')}")
+    return stats
+
+
+def main() -> int:
+    errors = []
+    manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+    sake_items = None
+    for entry in manifest["files"]:
+        path = ROOT / entry["path"]
+        data = path.read_bytes()
+        if hashlib.sha256(data).hexdigest() != entry["sha256"]:
+            errors.append(f"{entry['path']}: sha256 mismatch")
+        if len(data) != entry["sizeBytes"]:
+            errors.append(f"{entry['path']}: sizeBytes mismatch")
+        doc = json.loads(data.decode("utf-8"))
+        if doc["genre"] != entry["genre"]:
+            errors.append(f"{entry['path']}: genre mismatch")
+        if doc["schemaVersion"] != manifest["schemaVersion"]:
+            errors.append(f"{entry['path']}: schemaVersion mismatch")
+        items = doc["items"]
+        if len(items) != entry["itemCount"]:
+            errors.append(f"{entry['path']}: itemCount mismatch")
+        ids = [i["id"] for i in items]
+        if len(ids) != len(set(ids)):
+            errors.append(f"{entry['path']}: duplicate ids")
+        for item in items:
+            if not item.get("name"):
+                errors.append(f"{entry['path']}: item without name: {item.get('id')}")
+                break
+            if not item["id"].startswith(entry["genre"] + ":"):
+                errors.append(f"{entry['path']}: bad id format: {item['id']}")
+                break
+        print(f"{entry['genre']}: {len(items)} items, {len(data)} bytes, gzip目安はREADME参照")
+        totals = {"products": 0, "specs": 0, "description": 0, "image": 0, "with_id": 0}
+        seen_product_ids = set()
+        if entry["genre"] == "sake":
+            sake_items = items
+        for item in items:
+            for k, v in check_products(item.get("products"),
+                                       f"{entry['path']}:{item.get('id')}", errors,
+                                       brand_id=item.get("id"),
+                                       seen_ids=seen_product_ids).items():
+                totals[k] = totals.get(k, 0) + v
+        if totals["products"]:
+            print(f"  products: {totals['products']} (id {totals['with_id']}, "
+                  f"specs {totals['specs']}, description {totals['description']}, "
+                  f"image {totals['image']})")
+    # overlay正本も同じ商品IFで検証し、data/sake.json との一致を確認する
+    # (ローカル控えは overlay/、GitHub リポジトリ内は data/overlay/)
+    overlay_path = next((p for p in (ROOT / "overlay" / "sake-overlay.json",
+                                     ROOT / "data" / "overlay" / "sake-overlay.json")
+                         if p.exists()), None)
+    if overlay_path is not None:
+        overlay = json.loads(overlay_path.read_text(encoding="utf-8"))
+        totals = {"products": 0, "specs": 0, "description": 0, "image": 0, "with_id": 0}
+        seen_product_ids = set()
+        sake_by_id = {i["id"]: i for i in sake_items} if sake_items else {}
+        for e in overlay.get("entries", []):
+            brand_id = e.get("brandId")
+            for k, v in check_products(e.get("products"),
+                                       f"overlay:{brand_id}", errors,
+                                       brand_id=brand_id,
+                                       seen_ids=seen_product_ids).items():
+                totals[k] = totals.get(k, 0) + v
+            seqs = [int(PRODUCT_ID_RE.match(p["id"]).group(2))
+                    for p in e.get("products") or []
+                    if isinstance(p.get("id"), str) and PRODUCT_ID_RE.match(p["id"])]
+            next_seq = e.get("nextProductSeq")
+            if not isinstance(next_seq, int) or next_seq <= max(seqs, default=0):
+                errors.append(f"overlay:{brand_id}: nextProductSeq {next_seq!r} "
+                              f"must be > max product seq {max(seqs, default=0)}")
+            item = sake_by_id.get(brand_id)
+            if item is None:
+                errors.append(f"overlay:{brand_id}: brand not in data/sake.json")
+            else:
+                for field in MERGE_FIELDS:
+                    if item.get(field) != e.get(field):
+                        errors.append(f"overlay:{brand_id}: {field} differs from "
+                                      f"data/sake.json (run scripts/apply_overlay.py)")
+        print(f"overlay: {len(overlay.get('entries', []))} entries, "
+              f"products {totals['products']} (id {totals['with_id']}, "
+              f"specs {totals['specs']}, description {totals['description']}, "
+              f"image {totals['image']})")
+    if errors:
+        print("NG:", *errors, sep="\n  ")
+        return 1
+    print("OK: all files valid")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
