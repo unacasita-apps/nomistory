@@ -1,7 +1,49 @@
 {
  "schemaVersion": 1,
  "genre": "sake",
- "note": "自前上乗せ辞書。さけのわブランドIDに、読み・別名・商品名を出典付きで足す。事実の名称のみ、説明文・画像は入れない。",
+ "note": "自前上乗せ辞書。さけのわブランドIDに、読み・別名・商品名・仕様・自作説明文を出典付きで足す。説明文は転載不可・事実ベースで自作する。画像は許諾取得済みラベル画像のみ（無許諾画像禁止、未投入はnoimage）。",
+ "productSchema": {
+  "decidedAt": "2026-12-24",
+  "note": "商品1件（products[]要素）の確定IF（2026-12-24つぐ決定）。未投入の任意項目はキー自体を省略する（空文字・空オブジェクトを持たない）。description / image も同じで、imageが無い商品はnoimage表示。readingKanaのみ既存契約として常時持ち、未確認は空文字（既存29件）。",
+  "fields": {
+   "name": "商品名（必須）",
+   "readingKana": "読み（カタカナ）",
+   "description": "商品単位の自作説明文1〜2行。事実ベース、転載不可。ブランド単位のdescriptionとは別物。任意・未投入はキー省略",
+   "image": "写真パス（将来用）。任意・未投入はキー省略＝noimage。辞書データに入れるのは許諾取得済みラベル画像のみで、無許諾画像は禁止。ユーザー自分の写真はアプリ側ローカル添付とし辞書データには入れない",
+   "note": "短い注記。任意・未投入はキー省略",
+   "specs": "仕様。任意・空ならキー省略。項目名は下記で固定し、空欄項目は持たない",
+   "source": "出典URL等（既存）",
+   "verifiedAt": "確認日（既存）"
+  },
+  "specsKeys": {
+   "sake": {
+    "sakeType": "特定名称",
+    "polishingRatio": "精米歩合（%）",
+    "abv": "度数（数値）",
+    "alcohol": "度数の文字列表記（範囲表記等。既存9件、新規は原則abv）",
+    "sakeMeterValue": "日本酒度",
+    "acidity": "酸度",
+    "rice": "原料米",
+    "yeast": "酵母",
+    "method": "製法",
+    "volumeMl": "容量（ml）"
+   },
+   "wine": {
+    "grapeVarieties": "品種（配列）",
+    "classification": "格付け",
+    "color": "色",
+    "abv": "度数（数値）",
+    "volumeMl": "容量（ml）"
+   },
+   "whisky": {
+    "ageYears": "年数",
+    "peatLevel": "ピート",
+    "caskType": "樽",
+    "abv": "度数（数値）",
+    "volumeMl": "容量（ml）"
+   }
+  }
+ },
  "entries": [
   {
    "brandId": "sake:109",
@@ -1135,21 +1177,18 @@
     {
      "name": "インプレッション",
      "readingKana": "インプレッション",
-     "specs": {},
      "source": "https://banshaku-zukan.com/2026/12/20/zaku-ho-megumi-miyabi/（蔵元公式情報を引用・照合した二次情報含む）",
      "verifiedAt": "2026-12-24"
     },
     {
      "name": "MONAD",
      "readingKana": "モナド",
-     "specs": {},
      "source": "https://banshaku-zukan.com/2026/12/20/zaku-ho-megumi-miyabi/（蔵元公式情報を引用・照合した二次情報含む）",
      "verifiedAt": "2026-12-24"
     },
     {
      "name": "なぐわし",
      "readingKana": "ナグワシ",
-     "specs": {},
      "source": "https://banshaku-zukan.com/2026/12/20/zaku-ho-megumi-miyabi/（蔵元公式情報を引用・照合した二次情報含む）",
      "verifiedAt": "2026-12-24"
     },
@@ -1507,7 +1546,6 @@
     {
      "name": "芳",
      "readingKana": "カオリ",
-     "specs": {},
      "source": "https://nippon-osake.com/houou-biden/（蔵元公式情報を引用・照合した二次情報含む）",
      "verifiedAt": "2026-12-24"
     },
@@ -2540,7 +2578,6 @@
      "name": "human",
      "readingKana": "ヒューマン",
      "note": "現行扱い要再確認",
-     "specs": {},
      "source": "https://sipory.jp/blog/kuheiji-guide（蔵元公式情報を引用・照合した二次情報含む）",
      "verifiedAt": "2026-12-24"
     }
@@ -3036,14 +3073,12 @@
     {
      "name": "花朝月夕",
      "readingKana": "カチョウゲッセキ",
-     "specs": {},
      "source": "https://nippon-osake.com/yuki-no-bosha/（蔵元公式情報を引用・照合した二次情報含む）",
      "verifiedAt": "2026-12-24"
     },
     {
      "name": "聴雪",
      "readingKana": "チョウセツ",
-     "specs": {},
      "source": "https://nippon-osake.com/yuki-no-bosha/（蔵元公式情報を引用・照合した二次情報含む）",
      "verifiedAt": "2026-12-24"
     },
@@ -3328,7 +3363,6 @@
     {
      "name": "Anastasia Green",
      "readingKana": "アナスタシアグリーン",
-     "specs": {},
      "source": "http://sake-sin.com/kurabetsu/koueigiku.html（蔵元公式で全項目は確認できず、販売店・二次情報/AI知識ベース含む）",
      "verifiedAt": "2026-12-24"
     },
@@ -3751,7 +3785,6 @@
      "name": "ろまん",
      "readingKana": "ロマン",
      "note": "ろまんシリーズの総称として既存登録を保持",
-     "specs": {},
      "source": "https://www.saketime.jp/brands/1496/ (公式未確認: 蔵元公式商品ページを検索で特定できず)",
      "verifiedAt": "2026-12-24"
     },
@@ -4021,7 +4054,6 @@
      "name": "Jr.",
      "readingKana": "ジュニア",
      "note": "Jr.シリーズの総称として既存登録を保持",
-     "specs": {},
      "source": "https://www.kigawaya.com/sake/kudoki/ (公式未確認: 蔵元公式商品一覧を特定できず、取扱店表示で確認)",
      "verifiedAt": "2026-12-24"
     },
@@ -4532,7 +4564,6 @@
      "name": "59Takachiyo",
      "readingKana": "ゴジュウキュウタカチヨ",
      "note": "シリーズ総称として既存登録を保持。読みをゴクから修正",
-     "specs": {},
      "source": "https://www.syusendo-horiichi.co.jp/SHOP/12294.html (公式未確認: 正規取扱店表示で確認)",
      "verifiedAt": "2026-12-24"
     },
@@ -4809,7 +4840,6 @@
      "name": "3粒",
      "readingKana": "サンツブ",
      "note": "精米歩合50%以上の帯を示す総称として既存登録を保持",
-     "specs": {},
      "source": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B6%BA%E9%85%92%E9%80%A0 (公式未確認: 公式オンラインストア由来の二次情報で確認)",
      "verifiedAt": "2026-12-24"
     },
@@ -4817,7 +4847,6 @@
      "name": "2粒",
      "readingKana": "フタツブ",
      "note": "精米歩合30〜49%の帯を示す総称として既存登録を保持",
-     "specs": {},
      "source": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B6%BA%E9%85%92%E9%80%A0 (公式未確認: 公式オンラインストア由来の二次情報で確認)",
      "verifiedAt": "2026-12-24"
     },
@@ -4825,7 +4854,6 @@
      "name": "1粒",
      "readingKana": "ヒトツブ",
      "note": "精米歩合29%以下の帯を示す総称として既存登録を保持",
-     "specs": {},
      "source": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B6%BA%E9%85%92%E9%80%A0 (公式未確認: 公式オンラインストア由来の二次情報で確認)",
      "verifiedAt": "2026-12-24"
     },
@@ -4891,7 +4919,6 @@
      "name": "3粒 夏のおとずれ",
      "readingKana": "サンツブ ナツノオトズレ",
      "note": "夏季限定",
-     "specs": {},
      "source": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B6%BA%E9%85%92%E9%80%A0 (公式未確認: 公式オンラインストア由来の二次情報で確認)",
      "verifiedAt": "2026-12-24"
     },
@@ -4899,7 +4926,6 @@
      "name": "3粒 冬のおとずれ",
      "readingKana": "サンツブ フユノオトズレ",
      "note": "冬季限定",
-     "specs": {},
      "source": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B6%BA%E9%85%92%E9%80%A0 (公式未確認: 公式オンラインストア由来の二次情報で確認)",
      "verifiedAt": "2026-12-24"
     }
@@ -6998,7 +7024,6 @@
     {
      "name": "シャキッと辛口",
      "readingKana": "シャキットカラクチ",
-     "specs": {},
      "source": "https://tedorigawa.com/news/ (吉田酒造店公式ニュース)",
      "verifiedAt": "2026-12-24",
      "note": "公式個別仕様未確認"
@@ -7006,7 +7031,6 @@
     {
      "name": "名流",
      "readingKana": "メイリュウ",
-     "specs": {},
      "source": "https://tedorigawa.com/news/ (吉田酒造店公式ニュース)",
      "verifiedAt": "2026-12-24",
      "note": "公式個別仕様未確認"
@@ -7084,7 +7108,6 @@
     {
      "name": "守破離",
      "readingKana": "シュハリ",
-     "specs": {},
      "source": "https://matsumotoshuzo.com/sawaya/",
      "verifiedAt": "2026-12-24",
      "note": "シリーズ名。個別商品は酒米違いで下記に登録"
@@ -7437,7 +7460,6 @@
     {
      "name": "掬水",
      "readingKana": "キクスイ",
-     "specs": {},
      "source": "大信州酒造公式 https://www.daishinsyu.com/ (検索スニペット経由; 個別仕様は公式未確認分あり)",
      "verifiedAt": "2026-12-24",
      "note": "公式個別確認未了"
@@ -7445,7 +7467,6 @@
     {
      "name": "香月",
      "readingKana": "コウヅキ",
-     "specs": {},
      "source": "大信州酒造公式 https://www.daishinsyu.com/ (検索スニペット経由; 個別仕様は公式未確認分あり)",
      "verifiedAt": "2026-12-24",
      "note": "シリーズ名。個別は下記"
@@ -8242,7 +8263,6 @@
     {
      "name": "超吟 Vintage",
      "readingKana": "チョウギン ヴィンテージ",
-     "specs": {},
      "source": "https://www.born.co.jp/product/product_drink/rei/",
      "verifiedAt": "2026-12-24"
     },
@@ -8327,21 +8347,18 @@
     {
      "name": "地球",
      "readingKana": "チキュウ",
-     "specs": {},
      "source": "https://www.born.co.jp/product/product_drink/rei/",
      "verifiedAt": "2026-12-24"
     },
     {
      "name": "吉平",
      "readingKana": "キチベエ",
-     "specs": {},
      "source": "https://www.born.co.jp/product/product_drink/rei/",
      "verifiedAt": "2026-12-24"
     },
     {
      "name": "艶",
      "readingKana": "ツヤ",
-     "specs": {},
      "source": "https://www.born.co.jp/product/product_drink/rei/",
      "verifiedAt": "2026-12-24"
     },
@@ -8840,7 +8857,6 @@
     {
      "name": "FIVE",
      "readingKana": "ファイブ",
-     "specs": {},
      "source": "https://www.gokyo.shop/view/category/all?page=2&sort=price",
      "verifiedAt": "2026-12-24",
      "note": "公式表記は「五(five)」シリーズ。色違いの個別商品は下記"
@@ -9201,7 +9217,6 @@
     {
      "name": "霧の香",
      "readingKana": "キリノカ",
-     "specs": {},
      "source": "佐浦公式 https://www.urakasumi.com/ (個別仕様は二次引用経由)",
      "verifiedAt": "2026-12-24",
      "note": "公式個別確認未了"
@@ -9308,7 +9323,6 @@
     {
      "name": "夏純",
      "readingKana": "ナツジュン",
-     "specs": {},
      "source": "https://tenzan.co.jp/shichida-brand/",
      "verifiedAt": "2026-12-24",
      "note": "既存商品。公式商品ページでの仕様は未確認"
@@ -9648,7 +9662,6 @@
     {
      "name": "しろみき",
      "readingKana": "シロミキ",
-     "specs": {},
      "source": "https://www.harushika.com/fs/harushika/c/all/1?sort=04",
      "verifiedAt": "2026-12-24",
      "note": "既存商品。公式での現行確認は未了"
@@ -10083,7 +10096,6 @@
     {
      "name": "辛々",
      "readingKana": "カラカラ",
-     "specs": {},
      "source": "https://www.jizakeyakodama.com/取扱銘柄のご案内/関西/篠峯-櫛羅/",
      "verifiedAt": "2026-12-24",
      "note": "既存商品。公式・取扱店での現行名確認は未了"
@@ -10768,7 +10780,6 @@
     {
      "name": "SHIRO",
      "readingKana": "シロ",
-     "specs": {},
      "source": "https://www.sakejump.com/ja/events/2026tokyo/kamikawataisetsu",
      "verifiedAt": "2026-12-24"
     },
@@ -11289,7 +11300,6 @@
     {
      "name": "Link 8888",
      "readingKana": "",
-     "specs": {},
      "source": "https://shop.sakeoh.com/collections/_masudasyuzouten/%E7%89%B9%E5%AE%9A%E5%90%8D%E7%A7%B0_%E7%B4%94%E7%B1%B3%E7%B3%BB+%E9%8A%98%E6%9F%84_%E6%BA%80%E5%AF%BF%E6%B3%89",
      "verifiedAt": "2026-12-24",
      "note": "既存商品。公式・取扱店での現行確認は未了"
@@ -11484,14 +11494,12 @@
     {
      "name": "ひめぜん梅",
      "readingKana": "ヒメゼンウメ",
-     "specs": {},
      "source": "https://ec.ichinokura.co.jp/collections/300ml",
      "verifiedAt": "2026-12-24"
     },
     {
      "name": "ひめぜん柚子",
      "readingKana": "ヒメゼンユズ",
-     "specs": {},
      "source": "https://ec.ichinokura.co.jp/collections/300ml",
      "verifiedAt": "2026-12-24"
     },
