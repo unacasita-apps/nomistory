@@ -9,7 +9,7 @@ Cloudflare Pages は 1ファイル 25MiB 上限のため、生 wine.json (約45M
 出力:  dist/manifest.json
        dist/data/<dataVersion>/<genre>.json.gz   (バージョン付きパス = immutable キャッシュ可)
        dist/licenses/*.md
-       dist/_headers, dist/index.html
+       dist/_headers, dist/index.html, dist/privacy-policy/index.html, dist/support/index.html
 
 dist/manifest.json の files[] 項目:
   genre, path, encoding="gzip",
@@ -113,6 +113,12 @@ def main() -> int:
     }
     (DIST / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    for page in ("privacy-policy", "support"):
+        src = ROOT / page / "index.html"
+        if src.exists():
+            (DIST / page).mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(src, DIST / page / "index.html")
+            print(f"{page}/index.html")
     (DIST / "_headers").write_text(HEADERS, encoding="utf-8")
     (DIST / "index.html").write_text(INDEX_HTML, encoding="utf-8")
     print(f"dist/manifest.json: dataVersion={version}")
