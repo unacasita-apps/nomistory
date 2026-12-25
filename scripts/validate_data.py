@@ -182,6 +182,18 @@ def main() -> int:
         if expected != whisky_doc:
             errors.append("whisky overlay differs from data/whisky.json "
                           "(run scripts/apply_overlay.py)")
+        # 重複除外: 除外IDが items に無く、idAliases が overlay と一致すること
+        expected_aliases = {e["excludedId"]: e["canonicalId"]
+                            for e in w_overlay.get("duplicateExclusions", [])}
+        if whisky_doc.get("idAliases", {}) != expected_aliases:
+            errors.append("whisky idAliases differs from overlay duplicateExclusions")
+        whisky_ids = {i["id"] for i in whisky_doc["items"]}
+        leaked = set(expected_aliases) & whisky_ids
+        if leaked:
+            errors.append(f"whisky duplicate-excluded ids still in items: {sorted(leaked)}")
+        missing_canonical = set(expected_aliases.values()) - whisky_ids
+        if missing_canonical:
+            errors.append(f"whisky canonical ids missing: {sorted(missing_canonical)}")
         jp_items = [i for i in whisky_doc["items"] if i.get("country") == "JP"]
         jp_without = [i["id"] for i in jp_items if not i.get("nameJa")]
         if jp_without:
