@@ -18,7 +18,10 @@
   brandNameJa / readingKana / aliases）の一致、日本銘柄 nameJa の存在
 - 重複チェック（2026-12-25 つぐ決定、データアップ時必須）:
   nameJa の重複（ジャンル内）と、同一ブランド内の商品名重複を
-  エラーにする。name の重複は別蔵元・別瓶詰めがあり得るため対象外
+  エラーにする。日本酒は商品名＝ブランド名（検索で同名2件になる）
+  と、同名＋同蔵元＋同都道府県（真の重複疑い）もエラーにする。
+  同名でも蔵元・都道府県が違うものは別銘柄として許容し、件数を
+  表示する（検索結果では蔵元・都道府県で区別表示する前提）
 - 既存ID削除チェック（同上、データアップ時必須）:
   --previous-dir に前版データ（data/<genre>.json を含むディレクトリ）
   を渡すと、前版にあったID（銘柄ID・商品ID）が次版で消えていないか
@@ -177,6 +180,40 @@ def main() -> int:
                                   f"product name {pname!r} x{count}")
             current_product_ids.update(
                 pr["id"] for pr in item.get("products") or [] if pr.get("id"))
+            # 日本酒: 商品名＝ブランド名は検索で同名2件になるため禁止。
+            # 特定名称等を付けた商品名にするか、ブランド自体と同一なら
+            # 商品エントリを持たない（除外は duplicateExclusions に記録）
+            if entry["genre"] == "sake":
+                for pr in item.get("products") or []:
+                    if pr.get("name") == item.get("name"):
+                        errors.append(
+                            f"{entry['path']}:{item['id']}: product name "
+                            f"equals brand name {pr['name']!r} ({pr.get('id')})")
+        if entry["genre"] == "sake":
+            # 同名銘柄: 同蔵元＋同都道府県は真の重複疑いとして止める。
+            # 蔵元・都道府県が違う同名は別銘柄（男山・菊水等）として許容
+            by_name = collections.defaultdict(list)
+            for i in items:
+                by_name[i["name"]].append(i)
+            dup_groups = {k: v for k, v in by_name.items() if len(v) > 1}
+            for name, group in sorted(dup_groups.items()):
+                keys = [(i.get("brewery") or "", i.get("prefecture")
+                         or i.get("region") or "") for i in group]
+                for key, count in collections.Counter(keys).items():
+                    if count > 1:
+                        dup_ids = [i["id"] for i in group
+                                   if (i.get("brewery") or "",
+                                       i.get("prefecture")
+                                       or i.get("region") or "") == key]
+                        errors.append(
+                            f"{entry['path']}: duplicate sake brand "
+                            f"{name!r} brewery={key[0]!r} "
+                            f"prefecture={key[1]!r} x{count}: {dup_ids}")
+            if dup_groups:
+                print(f"sake: same-name brand groups {len(dup_groups)} "
+                      f"({sum(len(v) for v in dup_groups.values())} items, "
+                      f"distinct brewery/prefecture; search must show "
+                      f"brewery and prefecture)")
         for item in items:
             if not item.get("name"):
                 errors.append(f"{entry['path']}: item without name: {item.get('id')}")
@@ -302,14 +339,19 @@ def main() -> int:
                 print(f"{genre}: id deletion check OK "
                       f"(previous {len(prev)}, approved exclusions "
                       f"{len(allowed)})")
-        removed_products = previous_product_ids - current_product_ids
+        removed_products = (previous_product_ids - current_product_ids
+                            - approved)
         if removed_products:
             errors.append(
                 f"sake products: existing product ids removed "
-                f"({len(removed_products)}): {sorted(removed_products)[:20]}")
+                f"without approval ({len(removed_products)}): "
+                f"{sorted(removed_products)[:20]}")
         else:
+            allowed_products = ((previous_product_ids
+                                 - current_product_ids) & approved)
             print(f"sake products: id deletion check OK "
-                  f"(previous {len(previous_product_ids)})")
+                  f"(previous {len(previous_product_ids)}, approved "
+                  f"exclusions {len(allowed_products)})")
     else:
         print("注意: 既存ID削除チェック未実施。"
               "データアップ時は --previous-dir <前版> 必須")
