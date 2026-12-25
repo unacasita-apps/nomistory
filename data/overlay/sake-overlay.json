@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "genre": "sake",
- "note": "自前上乗せ辞書。さけのわブランドIDに、読み・別名・商品名・仕様・自作説明文を出典付きで足す。説明文は転載不可・事実ベースで自作する。画像は許諾取得済みラベル画像のみ（無許諾画像禁止、未投入はnoimage）。",
+ "note": "自前上乗せ辞書。さけのわブランドIDに、読み・別名・商品名・仕様・自作説明文を出典付きで足す。説明文は転載不可・事実ベースで自作する。画像は許諾取得済みラベル画像のみ（無許諾画像禁止、未投入はnoimage）。 / 2026-12-25: 商品名＝ブランド名20件を整理（18件は特定名称等を付けた商品名へ改名し仕様維持、2件はブランド自体と同一のため商品エントリ除外。除外IDは再利用しない）。",
  "productSchema": {
   "decidedAt": "2026-12-24",
   "note": "商品1件（products[]要素）の確定IF（2026-12-24つぐ決定）。idとnameは必須。未投入の任意項目はキー自体を省略する（空文字・空オブジェクトを持たない）。description / image も同じで、imageが無い商品はnoimage表示。readingKanaのみ既存契約として常時持ち、未確認は空文字（既存29件）。",
@@ -16310,8 +16310,8 @@
    "products": [
     {
      "id": "sake:67218:product:1",
-     "name": "あおりんごぽむぽむ",
-     "readingKana": "アオリンゴポムポム",
+     "name": "あおりんごぽむぽむ 生酒",
+     "readingKana": "アオリンゴポムポム ナマザケ",
      "specs": {
       "abv": 7,
       "polishingRatio": 70,
@@ -26427,8 +26427,8 @@
    "products": [
     {
      "id": "sake:4024:product:1",
-     "name": "天狗のどぶろく",
-     "readingKana": "テングノドブロク",
+     "name": "天狗のどぶろく にごり酒",
+     "readingKana": "テングノドブロク ニゴリザケ",
      "specs": {
       "sakeType": "リキュール（にごり酒）",
       "abv": 14,
@@ -26454,8 +26454,8 @@
    "products": [
     {
      "id": "sake:3789:product:1",
-     "name": "凡愚",
-     "readingKana": "ボング",
+     "name": "凡愚 純米吟醸",
+     "readingKana": "ボング ジュンマイギンジョウ",
      "specs": {
       "sakeType": "純米吟醸酒",
       "rice": "山田錦",
@@ -26710,15 +26710,7 @@
    "aliases": [
     "Kankiku Doburoku Ginpachi"
    ],
-   "products": [
-    {
-     "id": "sake:3037:product:1",
-     "name": "寒菊 どぶろく 銀八",
-     "readingKana": "カンギク ドブロク ギンパチ",
-     "source": "公式未確認: https://sakelapis.com/b/101776",
-     "verifiedAt": "2026-12-24"
-    }
-   ],
+   "products": [],
    "source": "https://sake47.com/sake/",
    "verifiedAt": "2026-12-24",
    "nextProductSeq": 2
@@ -27342,8 +27334,8 @@
    "products": [
     {
      "id": "sake:321:product:1",
-     "name": "蒼天",
-     "readingKana": "ソウテン",
+     "name": "蒼天 純米吟醸",
+     "readingKana": "ソウテン ジュンマイギンジョウ",
      "specs": {
       "sakeType": "純米吟醸",
       "polishingRatio": 55,
@@ -27539,8 +27531,8 @@
    "products": [
     {
      "id": "sake:1708:product:1",
-     "name": "十右衛門",
-     "readingKana": "ジュウエモン",
+     "name": "十右衛門 純米",
+     "readingKana": "ジュウエモン ジュンマイ",
      "specs": {
       "sakeType": "純米"
      }
@@ -28175,10 +28167,13 @@
    "products": [
     {
      "id": "sake:3422:product:1",
-     "name": "鎌倉栞",
-     "readingKana": "カマクラシオリ",
-     "source": "公式未確認: https://shop.odakyu-dept.co.jp/product/list/C07/C0302",
-     "verifiedAt": "2026-12-24"
+     "name": "鎌倉栞 吟醸",
+     "readingKana": "カマクラシオリ ギンジョウ",
+     "source": "公式未確認: https://shop.odakyu-dept.co.jp/product/list/C07/C0302 / 公式未確認: 商品名・特定名称は二次情報で確認（2026-12-25）",
+     "verifiedAt": "2026-12-25",
+     "specs": {
+      "sakeType": "吟醸"
+     }
     }
    ],
    "source": "https://sakedata.jp/brands/prefectures/kanagawa",
@@ -28260,8 +28255,8 @@
    "products": [
     {
      "id": "sake:1977:product:1",
-     "name": "雨過天青",
-     "readingKana": "ウカテンセイ",
+     "name": "雨過天青 純米大吟醸",
+     "readingKana": "ウカテンセイ ジュンマイダイギンジョウ",
      "specs": {
       "sakeType": "純米大吟醸",
       "polishingRatio": 40,
@@ -29221,8 +29216,8 @@
    "products": [
     {
      "id": "sake:378:product:1",
-     "name": "嘉山",
-     "readingKana": "カヤマ",
+     "name": "嘉山 純米吟醸",
+     "readingKana": "カヤマ ジュンマイギンジョウ",
      "specs": {
       "sakeType": "純米吟醸",
       "polishingRatio": 55,
@@ -30771,8 +30766,8 @@
    "products": [
     {
      "id": "sake:486:product:1",
-     "name": "先一杯",
-     "readingKana": "マズイッパイ",
+     "name": "先一杯 純米",
+     "readingKana": "マズイッパイ ジュンマイ",
      "specs": {
       "sakeType": "純米",
       "polishingRatio": 65,
@@ -31024,8 +31019,8 @@
    "products": [
     {
      "id": "sake:2816:product:1",
-     "name": "KISS of FIRE",
-     "readingKana": "キッスオブファイア",
+     "name": "KISS of FIRE 純米大吟醸",
+     "readingKana": "キッスオブファイア ジュンマイダイギンジョウ",
      "specs": {
       "sakeType": "純米大吟醸",
       "polishingRatio": 50,
@@ -31950,8 +31945,8 @@
    "products": [
     {
      "id": "sake:3049:product:1",
-     "name": "なま生",
-     "readingKana": "ナマナマ",
+     "name": "なま生 純米",
+     "readingKana": "ナマナマ ジュンマイ",
      "specs": {
       "sakeType": "純米",
       "rice": "ひとごこち"
@@ -32197,8 +32192,8 @@
    "products": [
     {
      "id": "sake:3141:product:1",
-     "name": "Beau Michelle",
-     "readingKana": "ボーミッシェル",
+     "name": "Beau Michelle 純米吟醸",
+     "readingKana": "ボーミッシェル ジュンマイギンジョウ",
      "specs": {
       "sakeType": "純米吟醸",
       "abv": 9,
@@ -34131,10 +34126,13 @@
    "products": [
     {
      "id": "sake:2574:product:1",
-     "name": "飛騨のどぶ",
-     "readingKana": "ヒダノドブ",
-     "source": "https://www.watanabeshuzouten.com/c/sake?sort=price_low",
-     "verifiedAt": "2026-12-24"
+     "name": "飛騨のどぶ にごり酒",
+     "readingKana": "ヒダノドブ ニゴリザケ",
+     "source": "https://www.watanabeshuzouten.com/c/sake?sort=price_low / 公式未確認: 商品名・特定名称は二次情報で確認（2026-12-25）",
+     "verifiedAt": "2026-12-25",
+     "specs": {
+      "sakeType": "にごり酒"
+     }
     },
     {
      "id": "sake:2574:product:2",
@@ -34465,18 +34463,7 @@
    "aliases": [
     "KURODOSHIKANOMENUSHINSHU"
    ],
-   "products": [
-    {
-     "id": "sake:3915:product:1",
-     "name": "蔵人しかのめぬ新酒",
-     "readingKana": "クロウドシカノメヌシンシュ",
-     "specs": {
-      "method": "新酒"
-     },
-     "source": "https://sakestream.com/en/breweries/431（公式未確認）",
-     "verifiedAt": "2026-12-24"
-    }
-   ],
+   "products": [],
    "source": "https://sakestream.com/en/breweries/431",
    "verifiedAt": "2026-12-24",
    "nextProductSeq": 2,
@@ -35453,8 +35440,8 @@
    "products": [
     {
      "id": "sake:2464:product:1",
-     "name": "あらばしり",
-     "readingKana": "アラバシリ",
+     "name": "あらばしり 普通酒",
+     "readingKana": "アラバシリ フツウシュ",
      "specs": {
       "sakeType": "普通酒",
       "rice": "五百万石",
@@ -37384,10 +37371,13 @@
    "products": [
     {
      "id": "sake:3475:product:1",
-     "name": "伊勢正宗",
-     "readingKana": "イセマサムネ",
-     "source": "公式未確認: https://item.rakuten.co.jp/kikuno-co/mie-cup-9/?itemcode=kikuno-co",
-     "verifiedAt": "2026-12-24"
+     "name": "伊勢正宗 普通酒",
+     "readingKana": "イセマサムネ フツウシュ",
+     "source": "公式未確認: https://item.rakuten.co.jp/kikuno-co/mie-cup-9/?itemcode=kikuno-co / 公式未確認: 商品名・特定名称は二次情報で確認（2026-12-25）",
+     "verifiedAt": "2026-12-25",
+     "specs": {
+      "sakeType": "普通酒"
+     }
     },
     {
      "id": "sake:3475:product:2",
@@ -40355,10 +40345,13 @@
    "products": [
     {
      "id": "sake:766:product:1",
-     "name": "剣菱",
-     "readingKana": "ケンビシ",
-     "source": "公式未確認: https://sakejp.com/en/hyogo-kenbishi-en/",
-     "verifiedAt": "2026-12-24"
+     "name": "上撰 剣菱",
+     "readingKana": "ジョウセン ケンビシ",
+     "source": "公式未確認: https://sakejp.com/en/hyogo-kenbishi-en/ / 公式未確認: 商品名・特定名称は二次情報で確認（2026-12-25）",
+     "verifiedAt": "2026-12-25",
+     "specs": {
+      "sakeType": "普通酒"
+     }
     },
     {
      "id": "sake:766:product:2",
@@ -40724,8 +40717,8 @@
    "products": [
     {
      "id": "sake:88376:product:1",
-     "name": "Hakutsuru Blanc",
-     "readingKana": "ハクツル ブラン",
+     "name": "Hakutsuru Blanc 8.3%",
+     "readingKana": "ハクツル ブラン ハッテンサン パーセント",
      "specs": {
       "alcohol": "8.3%"
      },
@@ -41175,10 +41168,16 @@
    "products": [
     {
      "id": "sake:2140:product:1",
-     "name": "Ｆｕ．",
-     "readingKana": "フー",
-     "source": "公式未確認: https://sakestream.com/en/breweries/573",
-     "verifiedAt": "2026-12-24"
+     "name": "Ｆｕ． 純米",
+     "readingKana": "フー ジュンマイ",
+     "source": "公式未確認: https://sakestream.com/en/breweries/573 / 公式未確認: 商品名・特定名称は二次情報で確認（2026-12-25）",
+     "verifiedAt": "2026-12-25",
+     "specs": {
+      "sakeType": "純米",
+      "polishingRatio": 70,
+      "rice": "キヌヒカリ",
+      "abv": 8
+     }
     }
    ],
    "source": "https://sakedata.jp/brands/prefectures/hyogo",
@@ -41775,6 +41774,20 @@
    "source": "http://ja.wikipedia.org/wiki/日本酒の銘柄一覧",
    "verifiedAt": "2026-12-24",
    "nextProductSeq": 2
+  }
+ ],
+ "duplicateExclusions": [
+  {
+   "excludedId": "sake:3037:product:1",
+   "canonicalId": "sake:3037",
+   "reason": "商品名＝ブランド名で仕様情報が無く、ブランド自体と同一のため商品エントリを除外",
+   "verifiedAt": "2026-12-25"
+  },
+  {
+   "excludedId": "sake:3915:product:1",
+   "canonicalId": "sake:3915",
+   "reason": "商品名＝ブランド名で仕様は名称中の「新酒」のみのため、ブランド自体と同一として商品エントリを除外",
+   "verifiedAt": "2026-12-25"
   }
  ]
 }
