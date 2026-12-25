@@ -16,7 +16,18 @@
 - wine overlay正本と data/wine.json の japaneseNames の一致、辞書キーの実在
 - whisky overlay正本と data/whisky.json の上乗せ項目（nameJa /
   brandNameJa / readingKana / aliases）の一致、日本銘柄 nameJa の存在
+- 重複チェック（2026-12-25 つぐ決定、データアップ時必須）:
+  nameJa の重複（ジャンル内）と、同一ブランド内の商品名重複を
+  エラーにする。name の重複は別蔵元・別瓶詰めがあり得るため対象外
+- 既存ID削除チェック（同上、データアップ時必須）:
+  --previous-dir に前版データ（data/<genre>.json を含むディレクトリ）
+  を渡すと、前版にあったID（銘柄ID・商品ID）が次版で消えていないか
+  比較する。overlay の duplicateExclusions にある承認済み重複除外
+  だけ許容し、それ以外が消えていたらエラーで止める。
+  アップ前は必ず前版を退避して --previous-dir 付きで実行すること
 """
+import argparse
+import collections
 import hashlib
 import json
 import re
@@ -87,8 +98,47 @@ def check_products(products, where, errors, brand_id=None, seen_ids=None):
     return stats
 
 
+def approved_excluded_ids():
+    """overlay の duplicateExclusions（承認済み重複除外）のID集合。"""
+    ids = set()
+    for name in ("sake-overlay.json", "whisky-overlay.json", "wine-overlay.json"):
+        path = next((q for q in (ROOT / "overlay" / name,
+                                 ROOT / "data" / "overlay" / name)
+                     if q.exists()), None)
+        if path is not None:
+            overlay = json.loads(path.read_text(encoding="utf-8"))
+            ids.update(e["excludedId"]
+                       for e in overlay.get("duplicateExclusions", []))
+    return ids
+
+
+def load_previous_ids(previous_dir):
+    """前版ディレクトリからジャンル別ID集合と商品ID集合を読む。"""
+    base = Path(previous_dir)
+    result = {}
+    product_ids = set()
+    for genre in ("sake", "wine", "whisky"):
+        path = next((q for q in (base / "data" / f"{genre}.json",
+                                 base / f"{genre}.json") if q.exists()), None)
+        if path is None:
+            raise SystemExit(f"--previous-dir に {genre}.json が無い: {base}")
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        result[genre] = {i["id"] for i in doc["items"]}
+        for item in doc["items"]:
+            product_ids.update(pr["id"] for pr in item.get("products") or []
+                               if pr.get("id"))
+    return result, product_ids
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--previous-dir", default=None,
+                        help="前版データのディレクトリ。渡すと既存ID削除"
+                             "チェックを行う（データアップ時は必須）")
+    args = parser.parse_args()
     errors = []
+    current_ids = {}
+    current_product_ids = set()
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     sake_items = None
     for entry in manifest["files"]:
@@ -107,8 +157,26 @@ def main() -> int:
         if len(items) != entry["itemCount"]:
             errors.append(f"{entry['path']}: itemCount mismatch")
         ids = [i["id"] for i in items]
+        current_ids[entry["genre"]] = set(ids)
         if len(ids) != len(set(ids)):
             errors.append(f"{entry['path']}: duplicate ids")
+        # 重複チェック: nameJa が同じ銘柄が複数あれば重複疑いとして止める
+        name_ja_counts = collections.Counter(
+            i["nameJa"] for i in items if i.get("nameJa"))
+        for name_ja, count in sorted(name_ja_counts.items()):
+            if count > 1:
+                dup_ids = [i["id"] for i in items if i.get("nameJa") == name_ja]
+                errors.append(f"{entry['path']}: duplicate nameJa "
+                              f"{name_ja!r} x{count}: {dup_ids}")
+        for item in items:
+            product_names = collections.Counter(
+                pr["name"] for pr in item.get("products") or [])
+            for pname, count in sorted(product_names.items()):
+                if count > 1:
+                    errors.append(f"{entry['path']}:{item['id']}: duplicate "
+                                  f"product name {pname!r} x{count}")
+            current_product_ids.update(
+                pr["id"] for pr in item.get("products") or [] if pr.get("id"))
         for item in items:
             if not item.get("name"):
                 errors.append(f"{entry['path']}: item without name: {item.get('id')}")
@@ -182,16 +250,18 @@ def main() -> int:
         if expected != whisky_doc:
             errors.append("whisky overlay differs from data/whisky.json "
                           "(run scripts/apply_overlay.py)")
-        # 重複除外: 除外IDが items に無く、idAliases が overlay と一致すること
-        expected_aliases = {e["excludedId"]: e["canonicalId"]
-                            for e in w_overlay.get("duplicateExclusions", [])}
-        if whisky_doc.get("idAliases", {}) != expected_aliases:
-            errors.append("whisky idAliases differs from overlay duplicateExclusions")
+        # 重複除外: 除外IDが items に無く、代表IDが残っていること。
+        # idAliases は配布しない（未公開のためアプリ側寄せ対応は不要）
+        exclusions = w_overlay.get("duplicateExclusions", [])
+        excluded_ids = {e["excludedId"] for e in exclusions}
+        canonical_ids = {e["canonicalId"] for e in exclusions}
+        if "idAliases" in whisky_doc:
+            errors.append("whisky: idAliases must not be distributed")
         whisky_ids = {i["id"] for i in whisky_doc["items"]}
-        leaked = set(expected_aliases) & whisky_ids
+        leaked = excluded_ids & whisky_ids
         if leaked:
             errors.append(f"whisky duplicate-excluded ids still in items: {sorted(leaked)}")
-        missing_canonical = set(expected_aliases.values()) - whisky_ids
+        missing_canonical = canonical_ids - whisky_ids
         if missing_canonical:
             errors.append(f"whisky canonical ids missing: {sorted(missing_canonical)}")
         jp_items = [i for i in whisky_doc["items"] if i.get("country") == "JP"]
@@ -217,6 +287,32 @@ def main() -> int:
                           "(run scripts/apply_overlay.py)")
         print("wine overlay: " + ", ".join(
             f"{name} {len(expected[name])}" for name in dict_names))
+    # 既存ID削除チェック: 前版にあったIDが消えていないか
+    if args.previous_dir:
+        previous_ids, previous_product_ids = load_previous_ids(args.previous_dir)
+        approved = approved_excluded_ids()
+        for genre, prev in sorted(previous_ids.items()):
+            removed = prev - current_ids.get(genre, set()) - approved
+            if removed:
+                errors.append(
+                    f"{genre}: existing ids removed without approval "
+                    f"({len(removed)}): {sorted(removed)[:20]}")
+            else:
+                allowed = (prev - current_ids.get(genre, set())) & approved
+                print(f"{genre}: id deletion check OK "
+                      f"(previous {len(prev)}, approved exclusions "
+                      f"{len(allowed)})")
+        removed_products = previous_product_ids - current_product_ids
+        if removed_products:
+            errors.append(
+                f"sake products: existing product ids removed "
+                f"({len(removed_products)}): {sorted(removed_products)[:20]}")
+        else:
+            print(f"sake products: id deletion check OK "
+                  f"(previous {len(previous_product_ids)})")
+    else:
+        print("注意: 既存ID削除チェック未実施。"
+              "データアップ時は --previous-dir <前版> 必須")
     if errors:
         print("NG:", *errors, sep="\n  ")
         return 1

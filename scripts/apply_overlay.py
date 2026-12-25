@@ -177,11 +177,13 @@ def merge_overlay_into_whisky(doc, overlay) -> dict:
     data 側に無い場合はエラーで止める (黙って落とさない)。
 
     重複除外 (2026-12-25 つぐ決定): overlay の duplicateExclusions に
-    ある excludedId は同一商品の重複として items から除き、代表
-    canonicalId への対応を doc トップレベルの idAliases に残す。
-    記録が除外IDを参照していた場合、アプリ側は idAliases で代表IDへ
-    寄せること。再生成 (build_data.py) でも同じ除外が走るため、
-    重複は戻らない。除外IDの itemEntry は持たない。
+    ある excludedId は同一商品の重複として items から除く。アプリは
+    未公開で除外IDを参照する既存記録が無いため、代表IDへの対応表
+    (idAliases) は配布せず、アプリ側の寄せ対応も不要。再生成
+    (build_data.py) でも同じ除外が走るため、重複は戻らない。
+    除外IDの itemEntry は持たない。duplicateExclusions は、データ
+    アップ時の既存ID削除チェック (validate_data.py) で許容する
+    承認済み除外リストとしても使う。
     """
     exclusions = overlay.get("duplicateExclusions", [])
     id_aliases = {}
@@ -199,10 +201,8 @@ def merge_overlay_into_whisky(doc, overlay) -> dict:
     missing_canonical = set(id_aliases.values()) - remaining_ids
     if missing_canonical:
         raise SystemExit(f"duplicateExclusions の代表IDが data/whisky.json に無い: {sorted(missing_canonical)}")
-    if id_aliases:
-        doc["idAliases"] = dict(sorted(id_aliases.items()))
-    else:
-        doc.pop("idAliases", None)
+    # 旧版で配布していた対応表は残さない (未公開のため不要)
+    doc.pop("idAliases", None)
     dist = {e["matchDistillery"]: e for e in overlay.get("distilleryEntries", [])}
     brand = {e["matchBrand"]: e for e in overlay.get("brandEntries", [])}
     prefixes = overlay.get("namePrefixEntries", [])

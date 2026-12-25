@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.25.1",
-  "generatedAt": "2026-12-25T06:32:55Z",
+  "dataVersion": "2026.12.25.2",
+  "generatedAt": "2026-12-25T06:39:06Z",
   "minAppVersion": "1.0.0",
   "files": [
     {
@@ -10,7 +10,7 @@
       "sha256": "cb789d0eac68fd58a8fd4bbb3af0560e4e712fa006cc265ef9315b3a01ec70ca",
       "sizeBytes": 2163019,
       "itemCount": 3326,
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-25"
     },
     {
       "genre": "wine",
@@ -18,13 +18,13 @@
       "sha256": "c37b11b51d18772a87a73caf793c49c698e9fdd7cb82ee88311002f5c6f437fb",
       "sizeBytes": 45465942,
       "itemCount": 185968,
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-25"
     },
     {
       "genre": "whisky",
       "path": "data/whisky.json",
-      "sha256": "985e7482ca445d53d5a9eb0c2bc7b374f25f82f3976abfa34f1c38ce6a0d2a81",
-      "sizeBytes": 1789992,
+      "sha256": "74c38b4dfc700fb9ab3efd7134927b0390c9f6e6af77f95f99156a88472d31d1",
+      "sizeBytes": 1789894,
       "itemCount": 4337,
       "updatedAt": "2026-12-25"
     }
