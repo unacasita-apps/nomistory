@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.25.2",
-  "generatedAt": "2026-12-25T06:39:06Z",
+  "dataVersion": "2026.12.25.3",
+  "generatedAt": "2026-12-25T07:25:12Z",
   "minAppVersion": "1.0.0",
   "files": [
     {
       "genre": "sake",
       "path": "data/sake.json",
-      "sha256": "cb789d0eac68fd58a8fd4bbb3af0560e4e712fa006cc265ef9315b3a01ec70ca",
-      "sizeBytes": 2163019,
+      "sha256": "45933eec9bfd873f43c79037c143c683a7815ea87505f78d92edd5628cf46b75",
+      "sizeBytes": 2163793,
       "itemCount": 3326,
       "updatedAt": "2026-12-25"
     },
